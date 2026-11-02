@@ -79,11 +79,11 @@ Pemuka suci yang dihormati karena kedalaman iman, kekuatan mukjizat, dan pengaru
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 48** | **Divine Miracle Shower** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `55 MP` | Semua Kawan | `a.mat * 4.0 + 350` | - | 📜 `Scroll: Divine Miracle Shower` (`#523`) | Hujan mukjizat menyembuhkan seluruh party secara masif. |
-| **Lv 50** | **Grace of Sang Hyang** | `P2: Utility / Buff / Stance` | `White Magic` / `Holy` | `60 MP` | 1 Kawan | `a.mat * 8.0 + 800` | - | 📜 `Scroll: Grace of Sang Hyang` (`#524`) | Rahmat tertinggi Sang Hyang memulihkan jiwa dan raga. |
-| **Lv 52** | **Divine Exorcism** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `45 MP` | 1 Musuh | `a.mat * 4.5 - b.mdf * 0.1` | - | 📜 `Scroll: Divine Exorcism` (`#525`) | Pengusiran roh jahat berdaya serang suci mutlak. |
-| **Lv 55** | **Mass Resurrection** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `80 MP` | Semua Kawan | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Membangkitkan seluruh kawan yang gugur di medan laga. |
-| **Lv 60** | **Miracle of Rebirth** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `90 MP` | Semua Kawan | `a.mat * 5.0 + 500` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Full Party Revive + Full HP Recovery. |
+| **Lv 1** | **Divine Miracle Shower** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `55 MP` | Semua Kawan | `a.mat * 4.0 + 350` | - | 📜 `Scroll: Divine Miracle Shower` (`#523`) | Hujan mukjizat menyembuhkan seluruh party secara masif. |
+| **Lv 10** | **Grace of Sang Hyang** | `P2: Utility / Buff / Stance` | `White Magic` / `Holy` | `60 MP` | 1 Kawan | `a.mat * 8.0 + 800` | - | 📜 `Scroll: Grace of Sang Hyang` (`#524`) | Rahmat tertinggi Sang Hyang memulihkan jiwa dan raga. |
+| **Lv 20** | **Divine Exorcism** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `45 MP` | 1 Musuh | `a.mat * 4.5 - b.mdf * 0.1` | - | 📜 `Scroll: Divine Exorcism` (`#525`) | Pengusiran roh jahat berdaya serang suci mutlak. |
+| **Lv 32** | **Mass Resurrection** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `80 MP` | Semua Kawan | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Membangkitkan seluruh kawan yang gugur di medan laga. |
+| **Lv 45** | **Miracle of Rebirth** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `90 MP` | Semua Kawan | `a.mat * 5.0 + 500` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Full Party Revive + Full HP Recovery. |
 
 ---
 

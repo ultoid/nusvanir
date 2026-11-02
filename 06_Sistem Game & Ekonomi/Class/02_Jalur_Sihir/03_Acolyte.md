@@ -79,10 +79,10 @@ Pelayan muda jalan suci yang belajar menyalurkan doa, pemulihan, dan perlindunga
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 5** | **Pray** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `14 MP` | Semua Kawan | `a.mat * 1.2 + 40` | - | 📜 `Scroll: Pray` (`#509`) | Doa pemulihan lembut untuk seluruh kawan. |
-| **Lv 8** | **Purify Status** | `P2: Utility / Buff / Stance` | `White Magic` / `None` | `12 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Purify Status` (`#510`) | Menghapus 1 efek status buruk pada kawan. |
+| **Lv 1** | **Pray** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `14 MP` | Semua Kawan | `a.mat * 1.2 + 40` | - | 📜 `Scroll: Pray` (`#509`) | Doa pemulihan lembut untuk seluruh kawan. |
+| **Lv 5** | **Purify Status** | `P2: Utility / Buff / Stance` | `White Magic` / `None` | `12 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Purify Status` (`#510`) | Menghapus 1 efek status buruk pada kawan. |
 | **Lv 10** | **Healing Light** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `16 MP` | 1 Kawan | `a.mat * 3.2 + 150` | - | 📜 `Scroll: Healing Light` (`#511`) | Sinar suci memulihkan HP target secara signifikan. |
-| **Lv 15** | **Sacred Ward** | `P4: Breaker / Status Infliction` | `White Magic` / `Holy` | `18 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Sacred Ward` (`#512`) | Perisai doa: Meningkatkan MDF seluruh party +25%. |
+| **Lv 18** | **Sacred Ward** | `P4: Breaker / Status Infliction` | `White Magic` / `Holy` | `18 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Sacred Ward` (`#512`) | Perisai doa: Meningkatkan MDF seluruh party +25%. |
 
 ---
 

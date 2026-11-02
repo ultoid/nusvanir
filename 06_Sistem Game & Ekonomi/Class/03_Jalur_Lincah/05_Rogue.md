@@ -79,10 +79,10 @@ Petualang oportunis yang mengandalkan kelicikan, kecepatan, dan serangan tepat u
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 15** | **Venom Strike** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 1.8 - b.def * 0.3` | Poison (100%) | 📜 `Scroll: Venom Strike` (`#571`) | Serangan belati beracun -> Mengakibatkan Poison pasti. |
-| **Lv 22** | **Mutilate** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `24 SP` | 1 Musuh | `a.atk * 2.6 - b.def * 0.2` | Bleed (100%) | 📜 `Scroll: Mutilate` (`#572`) | Tikaman belati ganda -> Mengakibatkan Bleed. |
-| **Lv 24** | **Shadow Meld** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Shadow Meld` (`#573`) | Masuk mode Stealth: Evasion +60%, tidak dapat ditarget (1 turn). |
-| **Lv 28** | **Toxic Cascade** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `26 SP` | Semua Musuh | `a.atk * 1.6 - b.def * 0.2` | Poison (100%) | 📜 `Scroll: Toxic Cascade` (`#574`) | Tebasan berputar menebar racun -> Mengakibatkan Poison ke semua. |
+| **Lv 1** | **Venom Strike** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 1.8 - b.def * 0.3` | Poison (100%) | 📜 `Scroll: Venom Strike` (`#571`) | Serangan belati beracun -> Mengakibatkan Poison pasti. |
+| **Lv 6** | **Mutilate** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `24 SP` | 1 Musuh | `a.atk * 2.6 - b.def * 0.2` | Bleed (100%) | 📜 `Scroll: Mutilate` (`#572`) | Tikaman belati ganda -> Mengakibatkan Bleed. |
+| **Lv 12** | **Shadow Meld** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Shadow Meld` (`#573`) | Masuk mode Stealth: Evasion +60%, tidak dapat ditarget (1 turn). |
+| **Lv 22** | **Toxic Cascade** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `26 SP` | Semua Musuh | `a.atk * 1.6 - b.def * 0.2` | Poison (100%) | 📜 `Scroll: Toxic Cascade` (`#574`) | Tebasan berputar menebar racun -> Mengakibatkan Poison ke semua. |
 
 ---
 

@@ -79,11 +79,11 @@ Pejuang ganas yang membiarkan amarah dan insting perang mendorong tubuhnya melew
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 50** | **Oblivion Guillotine** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `48 SP` | 1 Musuh | `a.atk * 4.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan pemenggal maut mengabaikan 30% DEF lawan. |
-| **Lv 50** | **Berserker Frenzy** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `25 SP, 20% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Berserker Frenzy` (`#416`) | Pengorbanan darah: Korbankan 20% HP -> ATK +50% selama 3 turn. |
-| **Lv 52** | **Armor Sundering** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `45 SP` | 1 Musuh | `a.atk * 3.2 - b.def * 0.05` | Vulnerable (100%) | 📜 `Scroll: Armor Sundering` (`#417`) | Meremukkan total zirah musuh -> Mengakibatkan Vulnerable. |
-| **Lv 55** | **Cataclysm Tempest** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `52 SP` | Semua Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Cataclysm Tempest` (`#418`) | Badai kapak kehancuran menyapu seluruh medan laga. |
-| **Lv 60** | **Ragnarok World-Breaker** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman akhir dunia pembelah cakrawala. |
+| **Lv 1** | **Oblivion Guillotine** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `48 SP` | 1 Musuh | `a.atk * 4.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan pemenggal maut mengabaikan 30% DEF lawan. |
+| **Lv 10** | **Berserker Frenzy** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `25 SP, 20% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Berserker Frenzy` (`#416`) | Pengorbanan darah: Korbankan 20% HP -> ATK +50% selama 3 turn. |
+| **Lv 20** | **Armor Sundering** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `45 SP` | 1 Musuh | `a.atk * 3.2 - b.def * 0.05` | Vulnerable (100%) | 📜 `Scroll: Armor Sundering` (`#417`) | Meremukkan total zirah musuh -> Mengakibatkan Vulnerable. |
+| **Lv 32** | **Cataclysm Tempest** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `52 SP` | Semua Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Cataclysm Tempest` (`#418`) | Badai kapak kehancuran menyapu seluruh medan laga. |
+| **Lv 45** | **Ragnarok World-Breaker** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman akhir dunia pembelah cakrawala. |
 
 ---
 

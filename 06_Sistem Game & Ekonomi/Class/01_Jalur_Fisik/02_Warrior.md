@@ -79,9 +79,9 @@ Prajurit tangguh yang menempuh hidup di garis depan, mengandalkan kekuatan, daya
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 10** | **Heavy Impact** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.4` | - | 📜 `Scroll: Heavy Impact` (`#404`) | Tebasan menghujam bumi berdaya rusak masif. |
-| **Lv 12** | **War Howl** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `16 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: War Howl` (`#405`) | Raungan tempur: Meningkatkan ATK dan DEF sebesar 15% (3 turn). |
-| **Lv 15** | **Whirlwind Sweep** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `22 SP` | Semua Musuh | `a.atk * 1.5 - b.def * 0.4` | - | 📜 `Scroll: Whirlwind Sweep` (`#406`) | Putaran pedang beruntun menghantam seluruh musuh. |
+| **Lv 1** | **Heavy Impact** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.4` | - | 📜 `Scroll: Heavy Impact` (`#404`) | Tebasan menghujam bumi berdaya rusak masif. |
+| **Lv 5** | **War Howl** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `16 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: War Howl` (`#405`) | Raungan tempur: Meningkatkan ATK dan DEF sebesar 15% (3 turn). |
+| **Lv 10** | **Whirlwind Sweep** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `22 SP` | Semua Musuh | `a.atk * 1.5 - b.def * 0.4` | - | 📜 `Scroll: Whirlwind Sweep` (`#406`) | Putaran pedang beruntun menghantam seluruh musuh. |
 | **Lv 18** | **Shield Breaker** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `20 SP` | 1 Musuh | `a.atk * 1.6 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Shield Breaker` (`#407`) | Menghantam tameng musuh -> Mengakibatkan Vulnerable. |
 
 ---

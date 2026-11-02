@@ -79,11 +79,11 @@ Penjinak makhluk yang membangun ikatan dengan binatang liar dan menjadikan keper
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 50** | **Call of Lupine** | `P1: Single Target Finisher` | `Summon` / `Neutral` | `35 SP` | 1 Musuh | `a.atk * 3.2 - b.def * 0.1` | Bleed (100%) | 📜 `Scroll: Call of Lupine` (`#560`) | Komando serigala buas menerkam mangsa -> Bleed. |
-| **Lv 52** | **Falcon Strike** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `32 SP` | 1 Musuh | `a.atk * 3.0 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Falcon Strike` (`#561`) | Serangan rajawali menukik membutakan musuh -> Blind. |
-| **Lv 55** | **Wild Stride Aura** | `P3: Multi-Target AoE` | `Skill` / `None` | `30 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Wild Stride Aura` (`#562`) | Aura keliaran alam: Meningkatkan ATK dan AGI party +25%. |
-| **Lv 58** | **Behemoth Command** | `P4: Breaker / Status Infliction` | `Summon` / `Neutral` | `45 SP` | Semua Musuh | `a.atk * 3.8 - b.def * 0.1` | - | 📜 `Scroll: Behemoth Command` (`#563`) | Auman monster purba meremukkan seluruh lawan. |
-| **Lv 60** | **Wrath of the Wild Primordial** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah satwa liar primordial menginjak-injak musuh. |
+| **Lv 1** | **Call of Lupine** | `P1: Single Target Finisher` | `Summon` / `Neutral` | `35 SP` | 1 Musuh | `a.atk * 3.2 - b.def * 0.1` | Bleed (100%) | 📜 `Scroll: Call of Lupine` (`#560`) | Komando serigala buas menerkam mangsa -> Bleed. |
+| **Lv 10** | **Falcon Strike** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `32 SP` | 1 Musuh | `a.atk * 3.0 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Falcon Strike` (`#561`) | Serangan rajawali menukik membutakan musuh -> Blind. |
+| **Lv 20** | **Wild Stride Aura** | `P3: Multi-Target AoE` | `Skill` / `None` | `30 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Wild Stride Aura` (`#562`) | Aura keliaran alam: Meningkatkan ATK dan AGI party +25%. |
+| **Lv 32** | **Behemoth Command** | `P4: Breaker / Status Infliction` | `Summon` / `Neutral` | `45 SP` | Semua Musuh | `a.atk * 3.8 - b.def * 0.1` | - | 📜 `Scroll: Behemoth Command` (`#563`) | Auman monster purba meremukkan seluruh lawan. |
+| **Lv 45** | **Wrath of the Wild Primordial** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah satwa liar primordial menginjak-injak musuh. |
 
 ---
 

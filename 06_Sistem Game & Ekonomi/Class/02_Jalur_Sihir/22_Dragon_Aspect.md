@@ -79,11 +79,11 @@ Pengguna kekuatan drakonik yang membangkitkan sifat dan daya naga hingga batas a
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 50** | **Draconic Roar** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `45 MP` | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Burn (100%) | 📜 `Scroll: Draconic Roar` (`#503`) | Raungan naga purba menyemburkan kobaran api -> Burn. |
-| **Lv 52** | **Primordial Breath** | `P2: Utility / Buff / Stance` | `Black Magic` / `Electric` | `50 MP` | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Primordial Breath` (`#504`) | Hembusan napas petir naga purba -> Paralyze. |
-| **Lv 55** | **Dragon Wings Ward** | `P3: Multi-Target AoE` | `Black Magic` / `None` | `40 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Wings Ward` (`#505`) | Sayap naga memayungi party: Mengurangi seluruh damage -35%. |
-| **Lv 58** | **Draconic Awakening** | `P4: Breaker / Status Infliction` | `Black Magic` / `None` | `50 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Draconic Awakening` (`#506`) | Menjelma wujud naga: MAT & ATK +40% selama 3 turn. |
-| **Lv 60** | **Breath of the Ancient Dragon** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Fire` | `85 MP` | Semua Musuh | `a.mat * 5.8 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Semburan nafas naga purba melahap alam semesta. |
+| **Lv 1** | **Draconic Roar** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `45 MP` | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Burn (100%) | 📜 `Scroll: Draconic Roar` (`#503`) | Raungan naga purba menyemburkan kobaran api -> Burn. |
+| **Lv 10** | **Primordial Breath** | `P2: Utility / Buff / Stance` | `Black Magic` / `Electric` | `50 MP` | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Primordial Breath` (`#504`) | Hembusan napas petir naga purba -> Paralyze. |
+| **Lv 20** | **Dragon Wings Ward** | `P3: Multi-Target AoE` | `Black Magic` / `None` | `40 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Wings Ward` (`#505`) | Sayap naga memayungi party: Mengurangi seluruh damage -35%. |
+| **Lv 32** | **Draconic Awakening** | `P4: Breaker / Status Infliction` | `Black Magic` / `None` | `50 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Draconic Awakening` (`#506`) | Menjelma wujud naga: MAT & ATK +40% selama 3 turn. |
+| **Lv 45** | **Breath of the Ancient Dragon** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Fire` | `85 MP` | Semua Musuh | `a.mat * 5.8 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Semburan nafas naga purba melahap alam semesta. |
 
 ---
 

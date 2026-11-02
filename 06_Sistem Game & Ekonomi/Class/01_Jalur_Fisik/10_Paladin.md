@@ -79,11 +79,11 @@ Kesatria suci yang memadukan kekuatan senjata dengan keyakinan, sumpah, dan perl
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 35** | **Aegis Smite** | `P1: Single Target Finisher` | `Skill` / `Holy` | `10 MP, 30 SP` | 1 Musuh | `(a.atk * 0.9 + a.def * 1.8) - b.def * 0.2` | Stun (100%) | 📜 `Scroll: Aegis Smite` (`#427`) | Hantaman suci tameng cahaya -> Mengakibatkan Stun. |
-| **Lv 38** | **Divine Provocation** | `P2: Utility / Buff / Stance` | `Skill` / `Holy` | `15 MP, 20 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Divine Provocation` (`#428`) | Provokasi ilahi: Taunt seluruh musuh + Party menerima damage -20%. |
-| **Lv 40** | **Bulwark of Light** | `P3: Multi-Target AoE` | `Skill` / `Holy` | `25 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Bulwark of Light` (`#429`) | Kubah cahaya suci: Melindungi seluruh party dari bahaya maut. |
-| **Lv 42** | **Aegis Retribution** | `P4: Breaker / Status Infliction` | `Skill` / `Holy` | `15 MP, 25 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis Retribution` (`#430`) | Pembalasan perisai: Memantulkan 30% damage fisik kembali ke musuh. |
-| **Lv 45** | **Garuda's Judgment** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `30 MP, 50 SP` | Semua Musuh | `(a.def + a.mdf) * 3.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Sayap Garuda memayungi party, imun damage 1 turn + heal. |
+| **Lv 1** | **Aegis Smite** | `P1: Single Target Finisher` | `Skill` / `Holy` | `10 MP, 30 SP` | 1 Musuh | `(a.atk * 0.9 + a.def * 1.8) - b.def * 0.2` | Stun (100%) | 📜 `Scroll: Aegis Smite` (`#427`) | Hantaman suci tameng cahaya -> Mengakibatkan Stun. |
+| **Lv 8** | **Divine Provocation** | `P2: Utility / Buff / Stance` | `Skill` / `Holy` | `15 MP, 20 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Divine Provocation` (`#428`) | Provokasi ilahi: Taunt seluruh musuh + Party menerima damage -20%. |
+| **Lv 16** | **Bulwark of Light** | `P3: Multi-Target AoE` | `Skill` / `Holy` | `25 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Bulwark of Light` (`#429`) | Kubah cahaya suci: Melindungi seluruh party dari bahaya maut. |
+| **Lv 25** | **Aegis Retribution** | `P4: Breaker / Status Infliction` | `Skill` / `Holy` | `15 MP, 25 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis Retribution` (`#430`) | Pembalasan perisai: Memantulkan 30% damage fisik kembali ke musuh. |
+| **Lv 35** | **Garuda's Judgment** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `30 MP, 50 SP` | Semua Musuh | `(a.def + a.mdf) * 3.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Sayap Garuda memayungi party, imun damage 1 turn + heal. |
 
 ---
 

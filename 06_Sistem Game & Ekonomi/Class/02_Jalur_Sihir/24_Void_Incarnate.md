@@ -79,10 +79,10 @@ Sosok yang telah menyatu dengan kekuatan Void, menjadi keberadaan asing yang sul
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 60** | **Event Horizon** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `65 MP` | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Cakrawala peristiwa: Mengabaikan 50% MDF seluruh musuh. |
-| **Lv 62** | **Nihility Rupture** | `P2: Utility / Buff / Stance` | `Black Magic` / `Dark` | `70 MP` | 1 Musuh | `a.mat * 4.8 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Sobekan kehampaan kosmik mengabaikan 100% MDF lawan. |
-| **Lv 65** | **Black Hole Collapse** | `P3: Multi-Target AoE` | `Black Magic` / `Dark` | `80 MP` | Semua Musuh | `a.mat * 4.5 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Runtuhnya lubang hitam menelan seluruh musuh. |
-| **Lv 70** | **Void Annihilation: Absolute Zero Matter** | `P4: Breaker / Status Infliction` | `Ultimate` / `Dark` | `95 MP` | Semua Musuh | `a.mat * 6.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Lenyapnya segala materi dan eksistensi di hadapan ketiadaan. |
+| **Lv 1** | **Event Horizon** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `65 MP` | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Cakrawala peristiwa: Mengabaikan 50% MDF seluruh musuh. |
+| **Lv 15** | **Nihility Rupture** | `P2: Utility / Buff / Stance` | `Black Magic` / `Dark` | `70 MP` | 1 Musuh | `a.mat * 4.8 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Sobekan kehampaan kosmik mengabaikan 100% MDF lawan. |
+| **Lv 30** | **Black Hole Collapse** | `P3: Multi-Target AoE` | `Black Magic` / `Dark` | `80 MP` | Semua Musuh | `a.mat * 4.5 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Runtuhnya lubang hitam menelan seluruh musuh. |
+| **Lv 50** | **Void Annihilation: Absolute Zero Matter** | `P4: Breaker / Status Infliction` | `Ultimate` / `Dark` | `95 MP` | Semua Musuh | `a.mat * 6.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Lenyapnya segala materi dan eksistensi di hadapan ketiadaan. |
 
 ---
 

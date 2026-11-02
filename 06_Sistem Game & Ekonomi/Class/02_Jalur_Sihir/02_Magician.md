@@ -79,10 +79,10 @@ Penyihir terlatih yang mengubah pengetahuan arcane menjadi mantra untuk menyeran
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 12** | **Flame Burst** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `14 MP` | 1 Musuh | `a.mat * 2.0 - b.mdf * 0.3` | Burn (100%) | 📜 `Scroll: Flame Burst` (`#462`) | Ledakan bola api berkobar -> Mengakibatkan Burn. |
-| **Lv 15** | **Glacial Spike** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `14 MP` | 1 Musuh | `a.mat * 1.9 - b.mdf * 0.3` | Slow (100%) | 📜 `Scroll: Glacial Spike` (`#463`) | Tombak kristal es tajam -> Mengakibatkan Slow. |
-| **Lv 18** | **Lightning Bolt** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `14 MP` | 1 Musuh | `a.mat * 2.0 - b.mdf * 0.3` | Paralyze (100%) | 📜 `Scroll: Lightning Bolt` (`#464`) | Sambaran petir kilat -> Mengakibatkan Paralyze. |
-| **Lv 22** | **Aether Ward** | `P4: Breaker / Status Infliction` | `Black Magic` / `None` | `20 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aether Ward` (`#465`) | Dinding eter: Menyerap 30% damage dialihkan memotong MP. |
+| **Lv 1** | **Flame Burst** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `14 MP` | 1 Musuh | `a.mat * 2.0 - b.mdf * 0.3` | Burn (100%) | 📜 `Scroll: Flame Burst` (`#462`) | Ledakan bola api berkobar -> Mengakibatkan Burn. |
+| **Lv 5** | **Glacial Spike** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `14 MP` | 1 Musuh | `a.mat * 1.9 - b.mdf * 0.3` | Slow (100%) | 📜 `Scroll: Glacial Spike` (`#463`) | Tombak kristal es tajam -> Mengakibatkan Slow. |
+| **Lv 10** | **Lightning Bolt** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `14 MP` | 1 Musuh | `a.mat * 2.0 - b.mdf * 0.3` | Paralyze (100%) | 📜 `Scroll: Lightning Bolt` (`#464`) | Sambaran petir kilat -> Mengakibatkan Paralyze. |
+| **Lv 18** | **Aether Ward** | `P4: Breaker / Status Infliction` | `Black Magic` / `None` | `20 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aether Ward` (`#465`) | Dinding eter: Menyerap 30% damage dialihkan memotong MP. |
 
 ---
 

@@ -79,10 +79,10 @@ Penyihir unsur logam yang mampu memengaruhi besi, baja, dan logam lain melalui k
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 40** | **Iron Spikes** | `P1: Single Target Finisher` | `Black Magic` / `Steel` | `42 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Bleed (100%) | 📜 `Scroll: Iron Spikes` (`#494`) | Paku baja cair menusuk musuh -> Mengakibatkan Bleed. |
-| **Lv 42** | **Magnetic Repulsion** | `P2: Utility / Buff / Stance` | `Black Magic` / `Steel` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Magnetic Repulsion` (`#495`) | Tolakan magnetis: Evasion terhadap serangan fisik +40%. |
-| **Lv 45** | **Steel Fortress** | `P3: Multi-Target AoE` | `Black Magic` / `Steel` | `35 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Steel Fortress` (`#496`) | Benteng baja eter: Meredam 35% physical damage party. |
-| **Lv 48** | **Polar Collision** | `P4: Breaker / Status Infliction` | `Black Magic` / `Steel` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Polar Collision` (`#497`) | Tubrukan kutub magnet meluluhlantakkan struktur armor musuh. |
+| **Lv 1** | **Iron Spikes** | `P1: Single Target Finisher` | `Black Magic` / `Steel` | `42 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Bleed (100%) | 📜 `Scroll: Iron Spikes` (`#494`) | Paku baja cair menusuk musuh -> Mengakibatkan Bleed. |
+| **Lv 8** | **Magnetic Repulsion** | `P2: Utility / Buff / Stance` | `Black Magic` / `Steel` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Magnetic Repulsion` (`#495`) | Tolakan magnetis: Evasion terhadap serangan fisik +40%. |
+| **Lv 18** | **Steel Fortress** | `P3: Multi-Target AoE` | `Black Magic` / `Steel` | `35 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Steel Fortress` (`#496`) | Benteng baja eter: Meredam 35% physical damage party. |
+| **Lv 30** | **Polar Collision** | `P4: Breaker / Status Infliction` | `Black Magic` / `Steel` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Polar Collision` (`#497`) | Tubrukan kutub magnet meluluhlantakkan struktur armor musuh. |
 
 ---
 

@@ -79,10 +79,10 @@ Penyihir berpengalaman yang memahami arus mana dan mampu membentuknya menjadi si
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 25** | **Blazing Surge** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `28 MP` | 1 Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Burn (100%) | 📜 `Scroll: Blazing Surge` (`#466`) | Gelombang api membakar musuh -> Mengakibatkan Burn. |
-| **Lv 28** | **Permafrost Lance** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `28 MP` | 1 Musuh | `a.mat * 2.4 - b.mdf * 0.2` | Freeze (100%) | 📜 `Scroll: Permafrost Lance` (`#467`) | Tombak es purba -> Mengakibatkan Freeze (Membeku). |
-| **Lv 30** | **Thunderclap Surge** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `28 MP` | 1 Musuh | `a.mat * 2.5 - b.mdf * 0.2` | Paralyze (100%) | 📜 `Scroll: Thunderclap Surge` (`#468`) | Guntur menggelegar -> Mengakibatkan Paralyze. |
-| **Lv 35** | **Elemental Storm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Neutral` | `38 MP` | Semua Musuh | `a.mat * 2.2 - b.mdf * 0.2` | - | 📜 `Scroll: Elemental Storm` (`#469`) | Badai multi-elemen menyapu seluruh formasi musuh. |
+| **Lv 1** | **Blazing Surge** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `28 MP` | 1 Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Burn (100%) | 📜 `Scroll: Blazing Surge` (`#466`) | Gelombang api membakar musuh -> Mengakibatkan Burn. |
+| **Lv 6** | **Permafrost Lance** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `28 MP` | 1 Musuh | `a.mat * 2.4 - b.mdf * 0.2` | Freeze (100%) | 📜 `Scroll: Permafrost Lance` (`#467`) | Tombak es purba -> Mengakibatkan Freeze (Membeku). |
+| **Lv 12** | **Thunderclap Surge** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `28 MP` | 1 Musuh | `a.mat * 2.5 - b.mdf * 0.2` | Paralyze (100%) | 📜 `Scroll: Thunderclap Surge` (`#468`) | Guntur menggelegar -> Mengakibatkan Paralyze. |
+| **Lv 22** | **Elemental Storm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Neutral` | `38 MP` | Semua Musuh | `a.mat * 2.2 - b.mdf * 0.2` | - | 📜 `Scroll: Elemental Storm` (`#469`) | Badai multi-elemen menyapu seluruh formasi musuh. |
 
 ---
 

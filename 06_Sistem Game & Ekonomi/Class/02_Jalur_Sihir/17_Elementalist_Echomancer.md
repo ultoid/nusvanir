@@ -79,10 +79,10 @@ Penyihir gema yang menjadikan suara, resonansi, dan getaran sebagai medium untuk
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 40** | **Ultrasonic Pulse** | `P1: Single Target Finisher` | `Black Magic` / `Sound` | `40 MP` | Semua Musuh | `a.mat * 2.5 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Ultrasonic Pulse` (`#498`) | Gelombang ultrasonik memekakkan telinga -> Silence. |
-| **Lv 42** | **Sonic Screech** | `P2: Utility / Buff / Stance` | `Black Magic` / `Sound` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.1` | Confuse (100%) | 📜 `Scroll: Sonic Screech` (`#499`) | Jeritan sonik menusuk gendang telinga -> Confuse. |
-| **Lv 45** | **Infrasonic Mute** | `P3: Multi-Target AoE` | `Black Magic` / `Sound` | `28 MP` | 1 Musuh | *Non-Damage / Buff* | Silence (100%) | 📜 `Scroll: Infrasonic Mute` (`#500`) | Getaran infrasonik mematikan mantra -> Mengakibatkan Silence. |
-| **Lv 48** | **Vibrational Burst** | `P4: Breaker / Status Infliction` | `Black Magic` / `Sound` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Vibrational Burst` (`#501`) | Ledakan resonansi getaran memecahkan organ dalam lawan. |
+| **Lv 1** | **Ultrasonic Pulse** | `P1: Single Target Finisher` | `Black Magic` / `Sound` | `40 MP` | Semua Musuh | `a.mat * 2.5 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Ultrasonic Pulse` (`#498`) | Gelombang ultrasonik memekakkan telinga -> Silence. |
+| **Lv 8** | **Sonic Screech** | `P2: Utility / Buff / Stance` | `Black Magic` / `Sound` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.1` | Confuse (100%) | 📜 `Scroll: Sonic Screech` (`#499`) | Jeritan sonik menusuk gendang telinga -> Confuse. |
+| **Lv 18** | **Infrasonic Mute** | `P3: Multi-Target AoE` | `Black Magic` / `Sound` | `28 MP` | 1 Musuh | *Non-Damage / Buff* | Silence (100%) | 📜 `Scroll: Infrasonic Mute` (`#500`) | Getaran infrasonik mematikan mantra -> Mengakibatkan Silence. |
+| **Lv 30** | **Vibrational Burst** | `P4: Breaker / Status Infliction` | `Black Magic` / `Sound` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Vibrational Burst` (`#501`) | Ledakan resonansi getaran memecahkan organ dalam lawan. |
 
 ---
 

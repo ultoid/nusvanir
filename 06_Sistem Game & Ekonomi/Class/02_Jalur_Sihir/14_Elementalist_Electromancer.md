@@ -79,10 +79,10 @@ Penyihir unsur petir yang menyalurkan kilat dan muatan listrik menjadi serangan 
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 40** | **Heaven's Fulmination** | `P1: Single Target Finisher` | `Black Magic` / `Electric` | `45 MP` | Semua Musuh | `a.mat * 2.7 - b.mdf * 0.2` | Paralyze (100%) | 📜 `Scroll: Heaven's Fulmination` (`#486`) | Badai kilat langit menyengat seluruh musuh -> Paralyze. |
-| **Lv 42** | **Thunder Spear** | `P2: Utility / Buff / Stance` | `Black Magic` / `Electric` | `34 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Thunder Spear` (`#487`) | Tombak petir menembus musuh -> Mengakibatkan Paralyze. |
-| **Lv 45** | **Voltage Arc** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Voltage Arc` (`#488`) | Medan tegangan tinggi: Kecepatan casting dan AGI +35%. |
-| **Lv 48** | **Judgement Storm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Electric` | `55 MP` | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.1` | - | 📜 `Scroll: Judgement Storm` (`#489`) | Badai petir penghakiman meratakan medan laga. |
+| **Lv 1** | **Heaven's Fulmination** | `P1: Single Target Finisher` | `Black Magic` / `Electric` | `45 MP` | Semua Musuh | `a.mat * 2.7 - b.mdf * 0.2` | Paralyze (100%) | 📜 `Scroll: Heaven's Fulmination` (`#486`) | Badai kilat langit menyengat seluruh musuh -> Paralyze. |
+| **Lv 8** | **Thunder Spear** | `P2: Utility / Buff / Stance` | `Black Magic` / `Electric` | `34 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Thunder Spear` (`#487`) | Tombak petir menembus musuh -> Mengakibatkan Paralyze. |
+| **Lv 18** | **Voltage Arc** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Voltage Arc` (`#488`) | Medan tegangan tinggi: Kecepatan casting dan AGI +35%. |
+| **Lv 30** | **Judgement Storm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Electric` | `55 MP` | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.1` | - | 📜 `Scroll: Judgement Storm` (`#489`) | Badai petir penghakiman meratakan medan laga. |
 
 ---
 

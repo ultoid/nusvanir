@@ -79,11 +79,11 @@ Rohaniwan pengembara yang membawa penyembuhan, doa, dan perlindungan bagi mereka
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 12** | **Silence Ray** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `14 MP` | 1 Musuh | `a.mat * 1.5 - b.mdf * 0.3` | Silence (100%) | 📜 `Scroll: Silence Ray` (`#513`) | Sinar suci penyegel mantra -> Mengakibatkan Silence. |
-| **Lv 18** | **Medica Wave** | `P2: Utility / Buff / Stance` | `White Magic` / `Holy` | `26 MP` | Semua Kawan | `a.mat * 2.2 + 120` | - | 📜 `Scroll: Medica Wave` (`#514`) | Gelombang mukjizat menyembuhkan seluruh kawan. |
-| **Lv 22** | **Sacred Restoration** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `28 MP` | 1 Kawan | `a.mat * 4.5 + 250` | - | 📜 `Scroll: Sacred Restoration` (`#515`) | Pemulihan berkah besar pada kawan sekarat. |
-| **Lv 25** | **Cleanse All** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `24 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Cleanse All` (`#516`) | Menghapus seluruh efek status buruk pada target. |
-| **Lv 30** | **Raise** | `P5: Jurus Pamungkas (Ultimate)` | `White Magic` / `None` | `45 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Raise` (`#517`) | Menghidupkan kawan yang gugur (Death) dengan 50% HP. |
+| **Lv 1** | **Silence Ray** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `14 MP` | 1 Musuh | `a.mat * 1.5 - b.mdf * 0.3` | Silence (100%) | 📜 `Scroll: Silence Ray` (`#513`) | Sinar suci penyegel mantra -> Mengakibatkan Silence. |
+| **Lv 5** | **Medica Wave** | `P2: Utility / Buff / Stance` | `White Magic` / `Holy` | `26 MP` | Semua Kawan | `a.mat * 2.2 + 120` | - | 📜 `Scroll: Medica Wave` (`#514`) | Gelombang mukjizat menyembuhkan seluruh kawan. |
+| **Lv 10** | **Sacred Restoration** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `28 MP` | 1 Kawan | `a.mat * 4.5 + 250` | - | 📜 `Scroll: Sacred Restoration` (`#515`) | Pemulihan berkah besar pada kawan sekarat. |
+| **Lv 18** | **Cleanse All** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `24 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Cleanse All` (`#516`) | Menghapus seluruh efek status buruk pada target. |
+| **Lv 28** | **Raise** | `P5: Jurus Pamungkas (Ultimate)` | `White Magic` / `None` | `45 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Raise` (`#517`) | Menghidupkan kawan yang gugur (Death) dengan 50% HP. |
 
 ---
 

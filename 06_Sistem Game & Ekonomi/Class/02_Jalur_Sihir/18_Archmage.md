@@ -79,11 +79,11 @@ Penyihir agung yang telah menguasai cabang-cabang sihir tingkat tinggi dan memah
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 50** | **Hellfire Cataclysm** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `60 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Burn (100%) | ⭐ **Eksklusif (Ultimate)** | Bencana api terlarang membakar seluruh musuh -> Burn. |
-| **Lv 52** | **Absolute Zero** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `60 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Freeze (100%) | ⭐ **Eksklusif (Ultimate)** | Titik nol mutlak membekukan musuh seketika -> Freeze. |
-| **Lv 55** | **Judgement Thunderstorm** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `60 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Paralyze (100%) | ⭐ **Eksklusif (Ultimate)** | Badai petir penghakiman menyengat seluruh medan -> Paralyze. |
-| **Lv 58** | **Aegis of the Archmage** | `P4: Breaker / Status Infliction` | `Black Magic` / `None` | `45 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis of the Archmage` (`#502`) | Perisai agung penyihir: Imun damage sihir selama 1 turn. |
-| **Lv 60** | **Apocalypse Meteorfall** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `85 MP` | Semua Musuh | `a.mat * 5.5 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hujan meteor kehancuran multi-elemen. |
+| **Lv 1** | **Hellfire Cataclysm** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `60 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Burn (100%) | ⭐ **Eksklusif (Ultimate)** | Bencana api terlarang membakar seluruh musuh -> Burn. |
+| **Lv 10** | **Absolute Zero** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `60 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Freeze (100%) | ⭐ **Eksklusif (Ultimate)** | Titik nol mutlak membekukan musuh seketika -> Freeze. |
+| **Lv 20** | **Judgement Thunderstorm** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `60 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Paralyze (100%) | ⭐ **Eksklusif (Ultimate)** | Badai petir penghakiman menyengat seluruh medan -> Paralyze. |
+| **Lv 32** | **Aegis of the Archmage** | `P4: Breaker / Status Infliction` | `Black Magic` / `None` | `45 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis of the Archmage` (`#502`) | Perisai agung penyihir: Imun damage sihir selama 1 turn. |
+| **Lv 45** | **Apocalypse Meteorfall** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `85 MP` | Semua Musuh | `a.mat * 5.5 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hujan meteor kehancuran multi-elemen. |
 
 ---
 

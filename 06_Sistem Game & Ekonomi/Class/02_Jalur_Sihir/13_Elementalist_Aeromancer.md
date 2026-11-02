@@ -79,10 +79,10 @@ Penyihir unsur angin yang memanfaatkan arus udara, kecepatan, dan tekanan untuk 
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 40** | **Gale Tempest** | `P1: Single Target Finisher` | `Black Magic` / `Air` | `42 MP` | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Slow (100%) | 📜 `Scroll: Gale Tempest` (`#482`) | Puting beliung menghantam musuh -> Mengakibatkan Slow. |
-| **Lv 42** | **Zephyr Slice** | `P2: Utility / Buff / Stance` | `Black Magic` / `Air` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.15` | - | 📜 `Scroll: Zephyr Slice` (`#483`) | Bilah angin berkecepatan suara membelah musuh. |
-| **Lv 45** | **Tailwind Aura** | `P3: Multi-Target AoE` | `Black Magic` / `Air` | `28 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Tailwind Aura` (`#484`) | Aura angin buritan: Meningkatkan AGI dan Evasion party +30%. |
-| **Lv 48** | **Cyclone Cataclysm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Air` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Cyclone Cataclysm` (`#485`) | Topan badai raksasa menghisap dan meluluhlantakkan musuh. |
+| **Lv 1** | **Gale Tempest** | `P1: Single Target Finisher` | `Black Magic` / `Air` | `42 MP` | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Slow (100%) | 📜 `Scroll: Gale Tempest` (`#482`) | Puting beliung menghantam musuh -> Mengakibatkan Slow. |
+| **Lv 8** | **Zephyr Slice** | `P2: Utility / Buff / Stance` | `Black Magic` / `Air` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.15` | - | 📜 `Scroll: Zephyr Slice` (`#483`) | Bilah angin berkecepatan suara membelah musuh. |
+| **Lv 18** | **Tailwind Aura** | `P3: Multi-Target AoE` | `Black Magic` / `Air` | `28 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Tailwind Aura` (`#484`) | Aura angin buritan: Meningkatkan AGI dan Evasion party +30%. |
+| **Lv 30** | **Cyclone Cataclysm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Air` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Cyclone Cataclysm` (`#485`) | Topan badai raksasa menghisap dan meluluhlantakkan musuh. |
 
 ---
 

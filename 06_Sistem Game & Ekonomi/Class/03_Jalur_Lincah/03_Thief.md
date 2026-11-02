@@ -79,9 +79,9 @@ Petualang licin yang hidup dari kelincahan, tipu daya, dan kemampuan mengambil k
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 2** | **Steal** | `P1: Single Target Finisher` | `Skill` / `None` | `8 SP` | 1 Musuh | *Non-Damage / Buff* | - | 📜 `Scroll: Steal` (`#567`) | Peluang mencuri item atau koin Saka dari musuh. |
-| **Lv 10** | **Backstab** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `16 SP` | 1 Musuh | `a.atk * 2.2 - b.def * 0.3` | - | 📜 `Scroll: Backstab` (`#568`) | Tikaman dari belakang, damage x1.75 jika target Blind/Stealth. |
-| **Lv 12** | **Mug** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `14 SP` | 1 Musuh | `a.atk * 1.5 - b.def * 0.3` | - | 📜 `Scroll: Mug` (`#569`) | Menyerang musuh sembari mencuri barang bawaannya. |
+| **Lv 1** | **Steal** | `P1: Single Target Finisher` | `Skill` / `None` | `8 SP` | 1 Musuh | *Non-Damage / Buff* | - | 📜 `Scroll: Steal` (`#567`) | Peluang mencuri item atau koin Saka dari musuh. |
+| **Lv 5** | **Backstab** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `16 SP` | 1 Musuh | `a.atk * 2.2 - b.def * 0.3` | - | 📜 `Scroll: Backstab` (`#568`) | Tikaman dari belakang, damage x1.75 jika target Blind/Stealth. |
+| **Lv 10** | **Mug** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `14 SP` | 1 Musuh | `a.atk * 1.5 - b.def * 0.3` | - | 📜 `Scroll: Mug` (`#569`) | Menyerang musuh sembari mencuri barang bawaannya. |
 | **Lv 18** | **Smoke Bomb** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `16 SP` | Semua Musuh | *Non-Damage / Buff* | Blind (100%) | 📜 `Scroll: Smoke Bomb` (`#570`) | Melempar bom asap pekat -> Mengakibatkan Blind ke seluruh musuh. |
 
 ---

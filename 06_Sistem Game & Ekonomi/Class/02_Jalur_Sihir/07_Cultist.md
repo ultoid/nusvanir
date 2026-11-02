@@ -79,10 +79,10 @@ Pengikut ajaran terlarang yang menukar batas moral dengan pengetahuan, ritual, d
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 18** | **Curse of Doom** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `22 MP` | 1 Musuh | `a.mat * 2.2 - b.mdf * 0.2` | Curse (100%) | 📜 `Scroll: Curse of Doom` (`#534`) | Kutukan kebinasaan mutlak -> Mengakibatkan Curse. |
-| **Lv 20** | **Blood Pact: Minion** | `P2: Utility / Buff / Stance` | `Summon` / `Dark` | `25 MP, 15% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Blood Pact: Minion` (`#535`) | Pakta darah: Korbankan 15% HP memanggil arwah kegelapan. |
-| **Lv 22** | **Soul Siphon** | `P3: Multi-Target AoE` | `Black Magic` / `Dark` | `26 MP` | 1 Musuh | `a.mat * 2.4 - b.mdf * 0.2` | - | 📜 `Scroll: Soul Siphon` (`#536`) | Menghisap jiwa: Mengembalikan 60% damage dealt ke HP. |
-| **Lv 25** | **Shadow Miasma** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `32 MP` | Semua Musuh | `a.mat * 1.8 - b.mdf * 0.2` | Poison (100%) | 📜 `Scroll: Shadow Miasma` (`#537`) | Kabut racun gelap -> Mengakibatkan Poison & Blind. |
+| **Lv 1** | **Curse of Doom** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `22 MP` | 1 Musuh | `a.mat * 2.2 - b.mdf * 0.2` | Curse (100%) | 📜 `Scroll: Curse of Doom` (`#534`) | Kutukan kebinasaan mutlak -> Mengakibatkan Curse. |
+| **Lv 6** | **Blood Pact: Minion** | `P2: Utility / Buff / Stance` | `Summon` / `Dark` | `25 MP, 15% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Blood Pact: Minion` (`#535`) | Pakta darah: Korbankan 15% HP memanggil arwah kegelapan. |
+| **Lv 12** | **Soul Siphon** | `P3: Multi-Target AoE` | `Black Magic` / `Dark` | `26 MP` | 1 Musuh | `a.mat * 2.4 - b.mdf * 0.2` | - | 📜 `Scroll: Soul Siphon` (`#536`) | Menghisap jiwa: Mengembalikan 60% damage dealt ke HP. |
+| **Lv 22** | **Shadow Miasma** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `32 MP` | Semua Musuh | `a.mat * 1.8 - b.mdf * 0.2` | Poison (100%) | 📜 `Scroll: Shadow Miasma` (`#537`) | Kabut racun gelap -> Mengakibatkan Poison & Blind. |
 
 ---
 

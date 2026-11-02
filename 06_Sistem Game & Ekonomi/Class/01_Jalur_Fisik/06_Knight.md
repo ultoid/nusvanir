@@ -79,10 +79,10 @@ Kesatria terlatih yang menjunjung sumpah, kehormatan, dan kewajiban untuk berdir
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 20** | **Bastion Impact** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `(a.atk * 0.8 + a.def * 1.5) - b.def * 0.3` | Stun (100%) | 📜 `Scroll: Bastion Impact` (`#423`) | Hantaman benteng tameng skala DEF tinggi -> Mengakibatkan Stun. |
-| **Lv 22** | **Knight's Challenge** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `22 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Knight's Challenge` (`#424`) | Provokasi ksatria: Mengunci seluruh musuh (Taunt) + Self DEF +25%. |
-| **Lv 25** | **Knight's Aegis** | `P3: Multi-Target AoE` | `Skill` / `None` | `28 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Knight's Aegis` (`#425`) | Perisai ksatria: Mengurangi seluruh damage diterima party -35%. |
-| **Lv 28** | **Vanguard Intercept** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `24 SP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Vanguard Intercept` (`#426`) | Pengalihan perlindungan: Mengalihkan serangan kawan + 30% Counter. |
+| **Lv 1** | **Bastion Impact** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `(a.atk * 0.8 + a.def * 1.5) - b.def * 0.3` | Stun (100%) | 📜 `Scroll: Bastion Impact` (`#423`) | Hantaman benteng tameng skala DEF tinggi -> Mengakibatkan Stun. |
+| **Lv 6** | **Knight's Challenge** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `22 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Knight's Challenge` (`#424`) | Provokasi ksatria: Mengunci seluruh musuh (Taunt) + Self DEF +25%. |
+| **Lv 12** | **Knight's Aegis** | `P3: Multi-Target AoE` | `Skill` / `None` | `28 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Knight's Aegis` (`#425`) | Perisai ksatria: Mengurangi seluruh damage diterima party -35%. |
+| **Lv 22** | **Vanguard Intercept** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `24 SP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Vanguard Intercept` (`#426`) | Pengalihan perlindungan: Mengalihkan serangan kawan + 30% Counter. |
 
 ---
 

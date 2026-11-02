@@ -79,11 +79,11 @@ Kesatria agung yang mengabdikan hidupnya pada kekuatan suci dan bertarung sebaga
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 50** | **Divine Judgement Strike** | `P1: Single Target Finisher` | `Skill` / `Holy` | `20 MP, 35 SP` | 1 Musuh | `(a.atk * 1.5 + a.def * 2.0) - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan cahaya penghakiman suci mutlak. |
-| **Lv 52** | **Holy Citadel Challenge** | `P2: Utility / Buff / Stance` | `Skill` / `Holy` | `25 MP, 25 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Holy Citadel Challenge` (`#431`) | Benteng suci abadi: Mengunci seluruh agro musuh + Regen HP party. |
-| **Lv 55** | **Divine Sanctuary** | `P3: Multi-Target AoE` | `Skill` / `Holy` | `35 MP, 20 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Divine Sanctuary` (`#432`) | Kuil perlindungan ilahi: Party menerima damage -50% (2 turn). |
-| **Lv 58** | **Guardian Vow of Light** | `P4: Breaker / Status Infliction` | `Skill` / `Holy` | `20 MP, 30 SP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Guardian Vow of Light` (`#433`) | Sumpah penjaga: Menyelamatkan kawan sekarat dari kematian. |
-| **Lv 60** | **Avatar of Light Fortress** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `40 MP, 55 SP` | Semua Kawan | `(a.def + a.mdf) * 4.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menjelma menjadi benteng cahaya absolut tak tertembus. |
+| **Lv 1** | **Divine Judgement Strike** | `P1: Single Target Finisher` | `Skill` / `Holy` | `20 MP, 35 SP` | 1 Musuh | `(a.atk * 1.5 + a.def * 2.0) - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan cahaya penghakiman suci mutlak. |
+| **Lv 10** | **Holy Citadel Challenge** | `P2: Utility / Buff / Stance` | `Skill` / `Holy` | `25 MP, 25 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Holy Citadel Challenge` (`#431`) | Benteng suci abadi: Mengunci seluruh agro musuh + Regen HP party. |
+| **Lv 20** | **Divine Sanctuary** | `P3: Multi-Target AoE` | `Skill` / `Holy` | `35 MP, 20 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Divine Sanctuary` (`#432`) | Kuil perlindungan ilahi: Party menerima damage -50% (2 turn). |
+| **Lv 32** | **Guardian Vow of Light** | `P4: Breaker / Status Infliction` | `Skill` / `Holy` | `20 MP, 30 SP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Guardian Vow of Light` (`#433`) | Sumpah penjaga: Menyelamatkan kawan sekarat dari kematian. |
+| **Lv 45** | **Avatar of Light Fortress** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `40 MP, 55 SP` | Semua Kawan | `(a.def + a.mdf) * 4.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menjelma menjadi benteng cahaya absolut tak tertembus. |
 
 ---
 

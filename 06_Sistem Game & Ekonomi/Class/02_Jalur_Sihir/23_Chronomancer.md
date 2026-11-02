@@ -79,10 +79,10 @@ Penyihir langka yang mempelajari aliran waktu dan berani mengutak-atik urutan pe
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 60** | **Temporal Distortion** | `P1: Single Target Finisher` | `Black Magic` / `Neutral` | `55 MP` | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Slow (100%) | ⭐ **Eksklusif (Ultimate)** | Distorsi ruang waktu menunda giliran seluruh lawan -> Slow. |
-| **Lv 62** | **Grand Haste** | `P2: Utility / Buff / Stance` | `Black Magic` / `None` | `50 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Grand Haste` (`#507`) | Mempercepat waktu party: AGI +50% selama 3 turn. |
-| **Lv 65** | **Rewind Fate** | `P3: Multi-Target AoE` | `White Magic` / `None` | `70 MP` | Semua Kawan | `a.mat * 3.0 + 300` | - | 📜 `Scroll: Rewind Fate` (`#508`) | Memutar balik waktu: Memulihkan HP party ke kondisi semula. |
-| **Lv 70** | **Chronos Apocalypse: Time Stop** | `P4: Breaker / Status Infliction` | `Ultimate` / `Neutral` | `95 MP` | Semua Musuh | `a.mat * 6.0 - b.mdf * 0.05` | Stun (100%) | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menghentikan waktu total, musuh kehilangan giliran mutlak. |
+| **Lv 1** | **Temporal Distortion** | `P1: Single Target Finisher` | `Black Magic` / `Neutral` | `55 MP` | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Slow (100%) | ⭐ **Eksklusif (Ultimate)** | Distorsi ruang waktu menunda giliran seluruh lawan -> Slow. |
+| **Lv 15** | **Grand Haste** | `P2: Utility / Buff / Stance` | `Black Magic` / `None` | `50 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Grand Haste` (`#507`) | Mempercepat waktu party: AGI +50% selama 3 turn. |
+| **Lv 30** | **Rewind Fate** | `P3: Multi-Target AoE` | `White Magic` / `None` | `70 MP` | Semua Kawan | `a.mat * 3.0 + 300` | - | 📜 `Scroll: Rewind Fate` (`#508`) | Memutar balik waktu: Memulihkan HP party ke kondisi semula. |
+| **Lv 50** | **Chronos Apocalypse: Time Stop** | `P4: Breaker / Status Infliction` | `Ultimate` / `Neutral` | `95 MP` | Semua Musuh | `a.mat * 6.0 - b.mdf * 0.05` | Stun (100%) | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menghentikan waktu total, musuh kehilangan giliran mutlak. |
 
 ---
 

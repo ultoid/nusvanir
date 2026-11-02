@@ -79,10 +79,10 @@ Prajurit bayaran berpengalaman yang hidup dari kontrak, perang, dan kemampuan be
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 20** | **Brutal Cleave** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `a.atk * 2.6 - b.def * 0.3` | Bleed (100%) | 📜 `Scroll: Brutal Cleave` (`#408`) | Tebasan brutal senjata berbilah -> Mengakibatkan Bleed (Pendarahan). |
-| **Lv 22** | **Bloodlust Rage** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `22 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Bloodlust Rage` (`#409`) | Memasuki amarah tempur: Lifesteal memulihkan 15% damage dealt. |
-| **Lv 25** | **Cyclone Rupture** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `30 SP` | Semua Musuh | `a.atk * 2.0 - b.def * 0.3` | Bleed (100%) | 📜 `Scroll: Cyclone Rupture` (`#410`) | Tebasan topan melukai seluruh musuh -> Mengakibatkan Bleed. |
-| **Lv 28** | **Bone Crusher** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `28 SP` | 1 Musuh | `a.atk * 2.2 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Bone Crusher` (`#411`) | Menghancurkan tulang pelindung musuh -> Mengakibatkan Vulnerable. |
+| **Lv 1** | **Brutal Cleave** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `a.atk * 2.6 - b.def * 0.3` | Bleed (100%) | 📜 `Scroll: Brutal Cleave` (`#408`) | Tebasan brutal senjata berbilah -> Mengakibatkan Bleed (Pendarahan). |
+| **Lv 6** | **Bloodlust Rage** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `22 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Bloodlust Rage` (`#409`) | Memasuki amarah tempur: Lifesteal memulihkan 15% damage dealt. |
+| **Lv 12** | **Cyclone Rupture** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `30 SP` | Semua Musuh | `a.atk * 2.0 - b.def * 0.3` | Bleed (100%) | 📜 `Scroll: Cyclone Rupture` (`#410`) | Tebasan topan melukai seluruh musuh -> Mengakibatkan Bleed. |
+| **Lv 22** | **Bone Crusher** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `28 SP` | 1 Musuh | `a.atk * 2.2 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Bone Crusher` (`#411`) | Menghancurkan tulang pelindung musuh -> Mengakibatkan Vulnerable. |
 
 ---
 

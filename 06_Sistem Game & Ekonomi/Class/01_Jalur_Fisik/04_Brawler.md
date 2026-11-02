@@ -79,9 +79,9 @@ Petarung keras yang mengandalkan tinju, refleks, dan ketangguhan tubuh untuk men
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 10** | **Flurry Punches** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `(a.atk * 0.7 - b.def * 0.1) * 3` | - | 📜 `Scroll: Flurry Punches` (`#444`) | 3 rentetan pukulan cepat beruntun. |
-| **Lv 12** | **Adrenaline Surge** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `15 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Adrenaline Surge` (`#445`) | Lonjakan adrenalin: Memulihkan 25% Max SP seketika. |
-| **Lv 15** | **Chi Blast** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `16 SP` | 1 Musuh | `a.atk * 1.8 - b.def * 0.2` | - | 📜 `Scroll: Chi Blast` (`#446`) | Tembakan hawa chi jarak dekat mengabaikan 20% DEF. |
+| **Lv 1** | **Flurry Punches** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `(a.atk * 0.7 - b.def * 0.1) * 3` | - | 📜 `Scroll: Flurry Punches` (`#444`) | 3 rentetan pukulan cepat beruntun. |
+| **Lv 5** | **Adrenaline Surge** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `15 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Adrenaline Surge` (`#445`) | Lonjakan adrenalin: Memulihkan 25% Max SP seketika. |
+| **Lv 10** | **Chi Blast** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `16 SP` | 1 Musuh | `a.atk * 1.8 - b.def * 0.2` | - | 📜 `Scroll: Chi Blast` (`#446`) | Tembakan hawa chi jarak dekat mengabaikan 20% DEF. |
 | **Lv 18** | **Nerve Strike** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `20 SP` | 1 Musuh | `a.atk * 1.5 - b.def * 0.3` | Paralyze (100%) | 📜 `Scroll: Nerve Strike` (`#447`) | Menotok saraf musuh -> Mengakibatkan Paralyze. |
 
 ---

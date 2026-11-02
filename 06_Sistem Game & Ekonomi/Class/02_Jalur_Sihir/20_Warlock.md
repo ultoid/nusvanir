@@ -79,11 +79,11 @@ Penyihir yang memperoleh kekuatan melalui perjanjian dan sumber gaib yang menunt
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 45** | **Curse of the Void** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `48 MP` | Semua Musuh | `a.mat * 2.8 - b.mdf * 0.1` | Curse (100%) | ⭐ **Eksklusif (Ultimate)** | Kutukan kehampaan -> Mengakibatkan Curse & Vulnerable. |
-| **Lv 50** | **Void Singularity** | `P2: Utility / Buff / Stance` | `Black Magic` / `Dark` | `65 MP` | Semua Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Singularitas lubang hitam menyedot seluruh HP musuh. |
-| **Lv 52** | **Avatar of Demon Lord** | `P3: Multi-Target AoE` | `Summon` / `Dark` | `60 MP, 25% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Avatar of Demon Lord` (`#542`) | Korbankan 25% HP menjelma wujud penguasa neraka. |
-| **Lv 55** | **Netherworld Grasp** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `55 MP` | 1 Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | 📜 `Scroll: Netherworld Grasp` (`#543`) | Cengkeraman neraka menguras 80% HP musuh menjadi darah user. |
-| **Lv 60** | **Calamity of the Netherworld** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Dark` | `85 MP` | Semua Musuh | `a.mat * 5.6 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Gerbang alam baka terbuka menelan seisi medan pertempuran. |
+| **Lv 1** | **Curse of the Void** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `48 MP` | Semua Musuh | `a.mat * 2.8 - b.mdf * 0.1` | Curse (100%) | ⭐ **Eksklusif (Ultimate)** | Kutukan kehampaan -> Mengakibatkan Curse & Vulnerable. |
+| **Lv 10** | **Void Singularity** | `P2: Utility / Buff / Stance` | `Black Magic` / `Dark` | `65 MP` | Semua Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Singularitas lubang hitam menyedot seluruh HP musuh. |
+| **Lv 20** | **Avatar of Demon Lord** | `P3: Multi-Target AoE` | `Summon` / `Dark` | `60 MP, 25% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Avatar of Demon Lord` (`#542`) | Korbankan 25% HP menjelma wujud penguasa neraka. |
+| **Lv 32** | **Netherworld Grasp** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `55 MP` | 1 Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | 📜 `Scroll: Netherworld Grasp` (`#543`) | Cengkeraman neraka menguras 80% HP musuh menjadi darah user. |
+| **Lv 45** | **Calamity of the Netherworld** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Dark` | `85 MP` | Semua Musuh | `a.mat * 5.6 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Gerbang alam baka terbuka menelan seisi medan pertempuran. |
 
 ---
 

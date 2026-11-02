@@ -79,10 +79,10 @@ Praktisi ilmu terlarang yang mencari kekuatan dari ritual, rahasia kuno, dan pen
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 5** | **Hex of Agony** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `12 MP` | 1 Musuh | `a.mat * 1.5 - b.mdf * 0.3` | Curse (100%) | 📜 `Scroll: Hex of Agony` (`#530`) | Kutukan rasa sakit -> Mengakibatkan Curse (Anti-Heal). |
-| **Lv 8** | **Blood Tap** | `P2: Utility / Buff / Stance` | `Black Magic` / `None` | `10% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Blood Tap` (`#531`) | Mengorbankan 10% HP -> Memulihkan 30% Max MP. |
+| **Lv 1** | **Hex of Agony** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `12 MP` | 1 Musuh | `a.mat * 1.5 - b.mdf * 0.3` | Curse (100%) | 📜 `Scroll: Hex of Agony` (`#530`) | Kutukan rasa sakit -> Mengakibatkan Curse (Anti-Heal). |
+| **Lv 5** | **Blood Tap** | `P2: Utility / Buff / Stance` | `Black Magic` / `None` | `10% HP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Blood Tap` (`#531`) | Mengorbankan 10% HP -> Memulihkan 30% Max MP. |
 | **Lv 10** | **Dark Orb** | `P3: Multi-Target AoE` | `Black Magic` / `Dark` | `14 MP` | 1 Musuh | `a.mat * 2.0 - b.mdf * 0.3` | - | 📜 `Scroll: Dark Orb` (`#532`) | Bola energi kegelapan menguras batin target. |
-| **Lv 15** | **Siphon Life** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `18 MP` | 1 Musuh | `a.mat * 1.8 - b.mdf * 0.3` | - | 📜 `Scroll: Siphon Life` (`#533`) | Menghisap darah musuh: Memulihkan 50% damage dealt. |
+| **Lv 18** | **Siphon Life** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `18 MP` | 1 Musuh | `a.mat * 1.8 - b.mdf * 0.3` | - | 📜 `Scroll: Siphon Life` (`#533`) | Menghisap darah musuh: Memulihkan 50% damage dealt. |
 
 ---
 

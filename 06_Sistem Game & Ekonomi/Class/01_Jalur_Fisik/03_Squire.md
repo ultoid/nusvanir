@@ -79,9 +79,9 @@ Calon kesatria yang belajar disiplin, tata tempur, dan nilai kehormatan sebelum 
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 10** | **Heavy Shield Slam** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `(a.atk * 0.7 + a.def * 1.0) - b.def * 0.4` | Stun (100%) | 📜 `Scroll: Heavy Shield Slam` (`#419`) | Hantaman perisai berat skala DEF -> Mengakibatkan Stun. |
-| **Lv 12** | **Challenging Roar** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `15 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Challenging Roar` (`#420`) | Tantangan perang -> Mengakibatkan Taunt (Agro) ke seluruh musuh. |
-| **Lv 15** | **Shield Wall** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Shield Wall` (`#421`) | Dinding tameng: Mengurangi damage fisik yang diterima party -30%. |
+| **Lv 1** | **Heavy Shield Slam** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `(a.atk * 0.7 + a.def * 1.0) - b.def * 0.4` | Stun (100%) | 📜 `Scroll: Heavy Shield Slam` (`#419`) | Hantaman perisai berat skala DEF -> Mengakibatkan Stun. |
+| **Lv 5** | **Challenging Roar** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `15 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Challenging Roar` (`#420`) | Tantangan perang -> Mengakibatkan Taunt (Agro) ke seluruh musuh. |
+| **Lv 10** | **Shield Wall** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Shield Wall` (`#421`) | Dinding tameng: Mengurangi damage fisik yang diterima party -30%. |
 | **Lv 18** | **Intercept** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `16 SP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Intercept` (`#422`) | Pasang badan: Melindungi kawan sekarat dan menerima 50% damage-nya. |
 
 ---

@@ -79,10 +79,10 @@ Penyihir unsur bumi yang memanggil batu, tanah, dan kekuatan daratan untuk melin
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 40** | **Earth Shatter** | `P1: Single Target Finisher` | `Black Magic` / `Earth` | `42 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Stun (100%) | 📜 `Scroll: Earth Shatter` (`#478`) | Batu karang menghujam musuh -> Mengakibatkan Stun. |
-| **Lv 42** | **Stone Spire** | `P2: Utility / Buff / Stance` | `Black Magic` / `Earth` | `35 MP` | 1 Musuh | `a.mat * 2.8 - b.mdf * 0.05` | - | 📜 `Scroll: Stone Spire` (`#479`) | Menombak tanah menembus 40% pertahanan sihir musuh. |
-| **Lv 45** | **Granite Wall** | `P3: Multi-Target AoE` | `Black Magic` / `Earth` | `30 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Granite Wall` (`#480`) | Dinding granit: Meningkatkan DEF dan MDF seluruh party +35%. |
-| **Lv 48** | **Cataclysm Quake** | `P4: Breaker / Status Infliction` | `Black Magic` / `Earth` | `55 MP` | Semua Musuh | `a.mat * 3.6 - b.mdf * 0.1` | - | 📜 `Scroll: Cataclysm Quake` (`#481`) | Gempa bumi tektonik dahsyat meremukkan seluruh musuh. |
+| **Lv 1** | **Earth Shatter** | `P1: Single Target Finisher` | `Black Magic` / `Earth` | `42 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Stun (100%) | 📜 `Scroll: Earth Shatter` (`#478`) | Batu karang menghujam musuh -> Mengakibatkan Stun. |
+| **Lv 8** | **Stone Spire** | `P2: Utility / Buff / Stance` | `Black Magic` / `Earth` | `35 MP` | 1 Musuh | `a.mat * 2.8 - b.mdf * 0.05` | - | 📜 `Scroll: Stone Spire` (`#479`) | Menombak tanah menembus 40% pertahanan sihir musuh. |
+| **Lv 18** | **Granite Wall** | `P3: Multi-Target AoE` | `Black Magic` / `Earth` | `30 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Granite Wall` (`#480`) | Dinding granit: Meningkatkan DEF dan MDF seluruh party +35%. |
+| **Lv 30** | **Cataclysm Quake** | `P4: Breaker / Status Infliction` | `Black Magic` / `Earth` | `55 MP` | Semua Musuh | `a.mat * 3.6 - b.mdf * 0.1` | - | 📜 `Scroll: Cataclysm Quake` (`#481`) | Gempa bumi tektonik dahsyat meremukkan seluruh musuh. |
 
 ---
 

@@ -79,10 +79,10 @@ Pemanah terlatih yang mengandalkan ketenangan, ketepatan, dan jarak untuk menjat
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 7** | **Pin Down** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `14 SP` | 1 Musuh | `a.atk * 1.4 - b.def * 0.3` | Slow (100%) | 📜 `Scroll: Pin Down` (`#548`) | Menembak kaki lawan -> Mengakibatkan Slow. |
-| **Lv 10** | **Piercing Arrow** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.2` | - | 📜 `Scroll: Piercing Arrow` (`#549`) | Tembakan busur menembus 25% DEF target. |
-| **Lv 12** | **Eagle Eye** | `P3: Multi-Target AoE` | `Skill` / `None` | `10 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Eagle Eye` (`#550`) | Fokus bidik: Hit Rate +30% & Critical Rate +20% (3 turn). |
-| **Lv 15** | **Scatter Shot** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `20 SP` | Semua Musuh | `a.atk * 1.3 - b.def * 0.4` | - | 📜 `Scroll: Scatter Shot` (`#551`) | Menembakkan hujan panah ke seluruh musuh. |
+| **Lv 1** | **Pin Down** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `14 SP` | 1 Musuh | `a.atk * 1.4 - b.def * 0.3` | Slow (100%) | 📜 `Scroll: Pin Down` (`#548`) | Menembak kaki lawan -> Mengakibatkan Slow. |
+| **Lv 5** | **Piercing Arrow** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.2` | - | 📜 `Scroll: Piercing Arrow` (`#549`) | Tembakan busur menembus 25% DEF target. |
+| **Lv 10** | **Eagle Eye** | `P3: Multi-Target AoE` | `Skill` / `None` | `10 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Eagle Eye` (`#550`) | Fokus bidik: Hit Rate +30% & Critical Rate +20% (3 turn). |
+| **Lv 18** | **Scatter Shot** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `20 SP` | Semua Musuh | `a.atk * 1.3 - b.def * 0.4` | - | 📜 `Scroll: Scatter Shot` (`#551`) | Menembakkan hujan panah ke seluruh musuh. |
 
 ---
 

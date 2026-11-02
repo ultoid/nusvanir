@@ -79,11 +79,11 @@ Pengelana bayangan yang menguasai gerak senyap, penyamaran, dan cara bergerak ta
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 50** | **Phantom Assassinate** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `46 SP` | 1 Musuh | `a.atk * 4.6 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Tikaman siluman melenyapkan musuh, menembus 50% DEF. |
-| **Lv 52** | **Shadow Eclipse** | `P2: Utility / Buff / Stance` | `Skill` / `Dark` | `40 SP` | Semua Musuh | `a.atk * 2.5 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Shadow Eclipse` (`#579`) | Gerhana bayangan menenggelamkan arena -> Blind seluruh lawan. |
-| **Lv 55** | **Phantom Step** | `P3: Multi-Target AoE` | `Skill` / `None` | `35 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Phantom Step` (`#580`) | Langkah hantu: Kecepatan (AGI) +50% dan Critical +40%. |
-| **Lv 58** | **Death Mark Extraction** | `P4: Breaker / Status Infliction` | `Skill` / `Dark` | `50 SP` | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | - | 📜 `Scroll: Death Mark Extraction` (`#581`) | Mengekstrak tanda maut: Memulihkan 50% damage dealt ke HP user. |
-| **Lv 60** | **Thousand Blades of Death** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | Semua Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Ribuan bilah bayangan memenggal seluruh musuh. |
+| **Lv 1** | **Phantom Assassinate** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `46 SP` | 1 Musuh | `a.atk * 4.6 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Tikaman siluman melenyapkan musuh, menembus 50% DEF. |
+| **Lv 10** | **Shadow Eclipse** | `P2: Utility / Buff / Stance` | `Skill` / `Dark` | `40 SP` | Semua Musuh | `a.atk * 2.5 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Shadow Eclipse` (`#579`) | Gerhana bayangan menenggelamkan arena -> Blind seluruh lawan. |
+| **Lv 20** | **Phantom Step** | `P3: Multi-Target AoE` | `Skill` / `None` | `35 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Phantom Step` (`#580`) | Langkah hantu: Kecepatan (AGI) +50% dan Critical +40%. |
+| **Lv 32** | **Death Mark Extraction** | `P4: Breaker / Status Infliction` | `Skill` / `Dark` | `50 SP` | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | - | 📜 `Scroll: Death Mark Extraction` (`#581`) | Mengekstrak tanda maut: Memulihkan 50% damage dealt ke HP user. |
+| **Lv 45** | **Thousand Blades of Death** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | Semua Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Ribuan bilah bayangan memenggal seluruh musuh. |
 
 ---
 

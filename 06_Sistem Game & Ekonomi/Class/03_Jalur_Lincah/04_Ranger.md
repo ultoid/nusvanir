@@ -79,10 +79,10 @@ Pengelana alam liar yang memahami jejak, medan, cuaca, dan kebiasaan makhluk yan
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 20** | **Hawkeye Precision** | `P1: Single Target Finisher` | `Skill` / `None` | `18 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Hawkeye Precision` (`#552`) | Presisi mata elang: Critical Damage +30% & AGI +20%. |
-| **Lv 22** | **Armor-Piercer Shot** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `a.atk * 2.6 - b.def * 0.15` | - | 📜 `Scroll: Armor-Piercer Shot` (`#553`) | Tembakan peremuk zirah mengabaikan 40% DEF lawan. |
-| **Lv 25** | **Snare Trap** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `24 SP` | Semua Musuh | `a.atk * 1.5 - b.def * 0.3` | Slow (100%) | 📜 `Scroll: Snare Trap` (`#554`) | Memasang jerat kawat -> Mengakibatkan Slow ke semua musuh. |
-| **Lv 28** | **Arrow Rain Tempest** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `30 SP` | Semua Musuh | `a.atk * 1.8 - b.def * 0.3` | - | 📜 `Scroll: Arrow Rain Tempest` (`#555`) | Badai panah lebat menekan seluruh barisan lawan. |
+| **Lv 1** | **Hawkeye Precision** | `P1: Single Target Finisher` | `Skill` / `None` | `18 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Hawkeye Precision` (`#552`) | Presisi mata elang: Critical Damage +30% & AGI +20%. |
+| **Lv 6** | **Armor-Piercer Shot** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `a.atk * 2.6 - b.def * 0.15` | - | 📜 `Scroll: Armor-Piercer Shot` (`#553`) | Tembakan peremuk zirah mengabaikan 40% DEF lawan. |
+| **Lv 12** | **Snare Trap** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `24 SP` | Semua Musuh | `a.atk * 1.5 - b.def * 0.3` | Slow (100%) | 📜 `Scroll: Snare Trap` (`#554`) | Memasang jerat kawat -> Mengakibatkan Slow ke semua musuh. |
+| **Lv 22** | **Arrow Rain Tempest** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `30 SP` | Semua Musuh | `a.atk * 1.8 - b.def * 0.3` | - | 📜 `Scroll: Arrow Rain Tempest` (`#555`) | Badai panah lebat menekan seluruh barisan lawan. |
 
 ---
 

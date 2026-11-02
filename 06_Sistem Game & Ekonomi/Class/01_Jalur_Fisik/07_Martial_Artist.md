@@ -79,10 +79,10 @@ Pendekar yang mengasah tubuh dan teknik melalui disiplin panjang hingga setiap g
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 20** | **Whirlwind Rush** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `(a.atk * 0.65 - b.def * 0.1) * 4` | - | 📜 `Scroll: Whirlwind Rush` (`#448`) | 4 kombinasi pukulan dan tendangan kilat. |
-| **Lv 22** | **Dragon Stance** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `22 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Stance` (`#449`) | Kuda-kuda naga: ATK +25%, AGI +20%, Counter Rate +30%. |
-| **Lv 25** | **Chi Shockwave** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `24 SP` | Semua Musuh | `a.atk * 1.6 - b.def * 0.2` | - | 📜 `Scroll: Chi Shockwave` (`#450`) | Gelombang chi melingkar menyapu seluruh musuh. |
-| **Lv 28** | **Meridian Lock** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `28 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.2` | Paralyze (100%) | 📜 `Scroll: Meridian Lock` (`#451`) | Mengunci aliran darah -> Mengakibatkan Paralyze pasti. |
+| **Lv 1** | **Whirlwind Rush** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `26 SP` | 1 Musuh | `(a.atk * 0.65 - b.def * 0.1) * 4` | - | 📜 `Scroll: Whirlwind Rush` (`#448`) | 4 kombinasi pukulan dan tendangan kilat. |
+| **Lv 6** | **Dragon Stance** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `22 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Stance` (`#449`) | Kuda-kuda naga: ATK +25%, AGI +20%, Counter Rate +30%. |
+| **Lv 12** | **Chi Shockwave** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `24 SP` | Semua Musuh | `a.atk * 1.6 - b.def * 0.2` | - | 📜 `Scroll: Chi Shockwave` (`#450`) | Gelombang chi melingkar menyapu seluruh musuh. |
+| **Lv 22** | **Meridian Lock** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `28 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.2` | Paralyze (100%) | 📜 `Scroll: Meridian Lock` (`#451`) | Mengunci aliran darah -> Mengakibatkan Paralyze pasti. |
 
 ---
 

@@ -79,11 +79,11 @@ Pembunuh terlatih yang menjadikan kesunyian, ketepatan, dan kejutan sebagai bagi
 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| **Lv 35** | **Shadow Execution** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `35 SP` | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Shadow Execution` (`#575`) | Tikaman maut ke titik vital dengan garansi Critical. |
-| **Lv 38** | **Shadow Clone Trick** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `28 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Shadow Clone Trick` (`#576`) | Bayangan ilusi: Menghindar 100% dari serangan musuh berikutnya. |
-| **Lv 40** | **Abyssal Plague** | `P3: Multi-Target AoE` | `Skill` / `Dark` | `36 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Poison (100%) | 📜 `Scroll: Abyssal Plague` (`#577`) | Racun kutukan jurang maut -> Mengakibatkan Poison & Curse. |
-| **Lv 42** | **Toxic Fog** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `34 SP` | Semua Musuh | *Non-Damage / Buff* | Blind (100%) | 📜 `Scroll: Toxic Fog` (`#578`) | Kabut racun pekat -> Mengakibatkan Blind & Poison ke seluruh musuh. |
-| **Lv 45** | **Omnislash Shadow Dance** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `55 SP` | Semua Musuh | `a.atk * 4.8 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Berpindah di antara bayangan menebas seisi ruangan. |
+| **Lv 1** | **Shadow Execution** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `35 SP` | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Shadow Execution` (`#575`) | Tikaman maut ke titik vital dengan garansi Critical. |
+| **Lv 8** | **Shadow Clone Trick** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `28 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Shadow Clone Trick` (`#576`) | Bayangan ilusi: Menghindar 100% dari serangan musuh berikutnya. |
+| **Lv 16** | **Abyssal Plague** | `P3: Multi-Target AoE` | `Skill` / `Dark` | `36 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Poison (100%) | 📜 `Scroll: Abyssal Plague` (`#577`) | Racun kutukan jurang maut -> Mengakibatkan Poison & Curse. |
+| **Lv 25** | **Toxic Fog** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `34 SP` | Semua Musuh | *Non-Damage / Buff* | Blind (100%) | 📜 `Scroll: Toxic Fog` (`#578`) | Kabut racun pekat -> Mengakibatkan Blind & Poison ke seluruh musuh. |
+| **Lv 35** | **Omnislash Shadow Dance** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `55 SP` | Semua Musuh | `a.atk * 4.8 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Berpindah di antara bayangan menebas seisi ruangan. |
 
 ---
 

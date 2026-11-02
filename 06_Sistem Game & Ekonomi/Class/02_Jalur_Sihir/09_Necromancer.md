@@ -80,9 +80,9 @@ Penyihir kematian yang mempelajari jiwa, jasad, dan ikatan antara kehidupan sert
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Malice Affliction** | `P1: Single Target Finisher` | `Black Magic` / `Dark` | `36 MP` | Semua Musuh | `a.mat * 2.4 - b.mdf * 0.2` | Curse (100%) | 📜 `Scroll: Malice Affliction` (`#538`) | Kutukan massal -> Mengakibatkan Curse ke seluruh musuh! |
-| **Lv 8** | **Abyssal Harvest** | `P2: Utility / Buff / Stance` | `Black Magic` / `Dark` | `40 MP` | 1 Musuh | `a.mat * 3.4 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Harvest` (`#539`) | Memanen nyawa musuh dengan lifesteal dahsyat. |
-| **Lv 18** | **Blood Pact: Commander** | `P3: Multi-Target AoE` | `Summon` / `Dark` | `40 MP, 20% HP` | 1 Musuh | `a.mat * 3.5 - b.mdf * 0.1` | - | 📜 `Scroll: Blood Pact: Commander` (`#540`) | Pakta darah: Korbankan 20% HP memanggil Jenderal Iblis. |
-| **Lv 30** | **Corpse Explosion** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `45 MP` | Semua Musuh | `a.mat * 3.0 - b.mdf * 0.1` | - | 📜 `Scroll: Corpse Explosion` (`#541`) | Meledakkan energi mayat menghancurkan formasi lawan. |
+| **Lv 6** | **Abyssal Harvest** | `P2: Utility / Buff / Stance` | `Black Magic` / `Dark` | `40 MP` | 1 Musuh | `a.mat * 3.4 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Harvest` (`#539`) | Memanen nyawa musuh dengan lifesteal dahsyat. |
+| **Lv 15** | **Blood Pact: Commander** | `P3: Multi-Target AoE` | `Summon` / `Dark` | `40 MP, 20% HP` | 1 Musuh | `a.mat * 3.5 - b.mdf * 0.1` | - | 📜 `Scroll: Blood Pact: Commander` (`#540`) | Pakta darah: Korbankan 20% HP memanggil Jenderal Iblis. |
+| **Lv 25** | **Corpse Explosion** | `P4: Breaker / Status Infliction` | `Black Magic` / `Dark` | `45 MP` | Semua Musuh | `a.mat * 3.0 - b.mdf * 0.1` | - | 📜 `Scroll: Corpse Explosion` (`#541`) | Meledakkan energi mayat menghancurkan formasi lawan. |
 
 ---
 

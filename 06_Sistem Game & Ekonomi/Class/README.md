@@ -282,10 +282,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Sovereign Execution** (`#24`) | P1: Single Target Finisher | `Skill` / `Neutral` | 36 SP | 1 Musuh | `a.atk * 3.4 - b.def * 0.2` | - | 📜 `Scroll: Sovereign Execution` (`#412`) | Tebasan algojo kerajaan berdaya hancur dahsyat. |
-| Lv 8 | **King's Dominion** (`#25`) | P2: Utility / Buff / Stance | `Skill` / `None` | 30 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: King's Dominion` (`#413`) | Wibawa sang raja: Meningkatkan ATK & DEF party sebesar 20% (3 turn). |
-| Lv 16 | **Kingdom's Wrath** (`#26`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 42 SP | Semua Musuh | `a.atk * 2.8 - b.def * 0.2` | - | 📜 `Scroll: Kingdom's Wrath` (`#414`) | Tebasan badai kerajaan menghancurkan seluruh barisan musuh. |
-| Lv 25 | **Colossus Shatter** (`#27`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 38 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Colossus Shatter` (`#415`) | Menembus 50% DEF musuh -> Mengakibatkan Vulnerable. |
-| Lv 35 | **Mandala Execution** (`#28`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 55 SP | 1 Musuh | `a.atk * 5.0 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tebasan penghakiman mandala dengan garansi Critical. |
+| Lv 6 | **King's Dominion** (`#25`) | P2: Utility / Buff / Stance | `Skill` / `None` | 30 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: King's Dominion` (`#413`) | Wibawa sang raja: Meningkatkan ATK & DEF party sebesar 20% (3 turn). |
+| Lv 15 | **Mandala Execution** (`#28`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 55 SP | 1 Musuh | `a.atk * 5.0 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tebasan penghakiman mandala dengan garansi Critical. |
+| Lv 25 | **Kingdom's Wrath** (`#26`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 42 SP | Semua Musuh | `a.atk * 2.8 - b.def * 0.2` | - | 📜 `Scroll: Kingdom's Wrath` (`#414`) | Tebasan badai kerajaan menghancurkan seluruh barisan musuh. |
+| Lv 35 | **Colossus Shatter** (`#27`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 38 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Colossus Shatter` (`#415`) | Menembus 50% DEF musuh -> Mengakibatkan Vulnerable. |
 
 
 #### 🔹 CID 9: Dragoon (Tier 4 | Level Cap: 50)
@@ -294,10 +294,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Dragon Leap** (`#57`) | P1: Single Target Finisher | `Skill` / `Neutral` | 30 SP | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Dragon Leap` (`#437`) | Melompat tinggi ke angkasa lalu menghujam dengan tombak naga. |
-| Lv 8 | **Draconic Thrust** (`#58`) | P2: Utility / Buff / Stance | `Skill` / `Neutral` | 24 SP | 1 Musuh | `a.atk * 2.4 - b.def * 0.1` | - | 📜 `Scroll: Draconic Thrust` (`#438`) | Tikaman tombak naga menembus 35% DEF target. |
-| Lv 16 | **Dragon Scale Guard** (`#59`) | P3: Multi-Target AoE | `Skill` / `None` | 20 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Scale Guard` (`#439`) | Sisik pelindung naga: Kebal efek status buruk + DEF +30%. |
-| Lv 25 | **Wyvern Dive** (`#60`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 38 SP | Semua Musuh | `a.atk * 2.5 - b.def * 0.2` | - | 📜 `Scroll: Wyvern Dive` (`#440`) | Hantaman menyelam dari langit menyapu seluruh musuh. |
-| Lv 35 | **Dragon King Roar** (`#61`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Fire` | 50 SP | Semua Musuh | `a.atk * 4.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Raungan naga purba membakar seisi ruangan. |
+| Lv 6 | **Draconic Thrust** (`#58`) | P2: Utility / Buff / Stance | `Skill` / `Neutral` | 24 SP | 1 Musuh | `a.atk * 2.4 - b.def * 0.1` | - | 📜 `Scroll: Draconic Thrust` (`#438`) | Tikaman tombak naga menembus 35% DEF target. |
+| Lv 15 | **Dragon King Roar** (`#61`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Fire` | 50 SP | Semua Musuh | `a.atk * 4.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Raungan naga purba membakar seisi ruangan. |
+| Lv 25 | **Dragon Scale Guard** (`#59`) | P3: Multi-Target AoE | `Skill` / `None` | 20 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Scale Guard` (`#439`) | Sisik pelindung naga: Kebal efek status buruk + DEF +30%. |
+| Lv 35 | **Wyvern Dive** (`#60`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 38 SP | Semua Musuh | `a.atk * 2.5 - b.def * 0.2` | - | 📜 `Scroll: Wyvern Dive` (`#440`) | Hantaman menyelam dari langit menyapu seluruh musuh. |
 
 
 #### 🔹 CID 10: Paladin (Tier 4 | Level Cap: 50)
@@ -306,10 +306,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Aegis Smite** (`#42`) | P1: Single Target Finisher | `Skill` / `Holy` | 10 MP, 30 SP | 1 Musuh | `(a.atk * 0.9 + a.def * 1.8) - b.def * 0.2` | Stun (100%) | 📜 `Scroll: Aegis Smite` (`#427`) | Hantaman suci tameng cahaya -> Mengakibatkan Stun. |
-| Lv 8 | **Divine Provocation** (`#43`) | P2: Utility / Buff / Stance | `Skill` / `Holy` | 15 MP, 20 SP | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Divine Provocation` (`#428`) | Provokasi ilahi: Taunt seluruh musuh + Party menerima damage -20%. |
-| Lv 16 | **Bulwark of Light** (`#44`) | P3: Multi-Target AoE | `Skill` / `Holy` | 25 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Bulwark of Light` (`#429`) | Kubah cahaya suci: Melindungi seluruh party dari bahaya maut. |
-| Lv 25 | **Aegis Retribution** (`#45`) | P4: Breaker / Status Infliction | `Skill` / `Holy` | 15 MP, 25 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis Retribution` (`#430`) | Pembalasan perisai: Memantulkan 30% damage fisik kembali ke musuh. |
-| Lv 35 | **Garuda's Judgment** (`#46`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 30 MP, 50 SP | Semua Musuh | `(a.def + a.mdf) * 3.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Sayap Garuda memayungi party, imun damage 1 turn + heal. |
+| Lv 6 | **Divine Provocation** (`#43`) | P2: Utility / Buff / Stance | `Skill` / `Holy` | 15 MP, 20 SP | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Divine Provocation` (`#428`) | Provokasi ilahi: Taunt seluruh musuh + Party menerima damage -20%. |
+| Lv 15 | **Garuda's Judgment** (`#46`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 30 MP, 50 SP | Semua Musuh | `(a.def + a.mdf) * 3.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Sayap Garuda memayungi party, imun damage 1 turn + heal. |
+| Lv 25 | **Bulwark of Light** (`#44`) | P3: Multi-Target AoE | `Skill` / `Holy` | 25 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Bulwark of Light` (`#429`) | Kubah cahaya suci: Melindungi seluruh party dari bahaya maut. |
+| Lv 35 | **Aegis Retribution** (`#45`) | P4: Breaker / Status Infliction | `Skill` / `Holy` | 15 MP, 25 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis Retribution` (`#430`) | Pembalasan perisai: Memantulkan 30% damage fisik kembali ke musuh. |
 
 
 #### 🔹 CID 11: Monk (Tier 4 | Level Cap: 50)
@@ -318,10 +318,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Meteor Barrage** (`#75`) | P1: Single Target Finisher | `Skill` / `Neutral` | 36 SP | 1 Musuh | `(a.atk * 0.7 - b.def * 0.08) * 5` | - | 📜 `Scroll: Meteor Barrage` (`#452`) | 5 pukulan meteor berkecepatan supranatural. |
-| Lv 8 | **Chi Hyper-Burst** (`#76`) | P2: Utility / Buff / Stance | `Skill` / `None` | 30 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Chi Hyper-Burst` (`#453`) | Pelepasan chi batin: Memulihkan 40% SP + Imun debuff (2 turn). |
-| Lv 16 | **Buddha's Palm** (`#77`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 35 SP | Semua Musuh | `a.atk * 2.4 - b.def * 0.2` | - | 📜 `Scroll: Buddha's Palm` (`#454`) | Telapak sang Buddha menghantam tanah menekan seluruh musuh. |
-| Lv 25 | **Sixty-Four Palms** (`#78`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 40 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Stun (100%) | 📜 `Scroll: Sixty-Four Palms` (`#455`) | 64 totokan meridian menutup aliran hidup -> Mengakibatkan Stun. |
-| Lv 35 | **Asura Lotus Wrath** (`#79`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 50 SP | 1 Musuh | `a.atk * 5.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah Asura menembus raga musuh tanpa sisa. |
+| Lv 6 | **Chi Hyper-Burst** (`#76`) | P2: Utility / Buff / Stance | `Skill` / `None` | 30 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Chi Hyper-Burst` (`#453`) | Pelepasan chi batin: Memulihkan 40% SP + Imun debuff (2 turn). |
+| Lv 15 | **Asura Lotus Wrath** (`#79`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 50 SP | 1 Musuh | `a.atk * 5.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah Asura menembus raga musuh tanpa sisa. |
+| Lv 25 | **Buddha's Palm** (`#77`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 35 SP | Semua Musuh | `a.atk * 2.4 - b.def * 0.2` | - | 📜 `Scroll: Buddha's Palm` (`#454`) | Telapak sang Buddha menghantam tanah menekan seluruh musuh. |
+| Lv 35 | **Sixty-Four Palms** (`#78`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 40 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Stun (100%) | 📜 `Scroll: Sixty-Four Palms` (`#455`) | 64 totokan meridian menutup aliran hidup -> Mengakibatkan Stun. |
 
 
 #### 🔹 CID 12: Berserker (Tier 5 | Level Cap: 60)
@@ -330,10 +330,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Oblivion Guillotine** (`#29`) | P1: Single Target Finisher | `Skill` / `Neutral` | 48 SP | 1 Musuh | `a.atk * 4.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan pemenggal maut mengabaikan 30% DEF lawan. |
-| Lv 10 | **Berserker Frenzy** (`#30`) | P2: Utility / Buff / Stance | `Skill` / `None` | 25 SP, 20% HP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Berserker Frenzy` (`#416`) | Pengorbanan darah: Korbankan 20% HP -> ATK +50% selama 3 turn. |
-| Lv 20 | **Armor Sundering** (`#31`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 45 SP | 1 Musuh | `a.atk * 3.2 - b.def * 0.05` | Vulnerable (100%) | 📜 `Scroll: Armor Sundering` (`#417`) | Meremukkan total zirah musuh -> Mengakibatkan Vulnerable. |
-| Lv 32 | **Cataclysm Tempest** (`#32`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 52 SP | Semua Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Cataclysm Tempest` (`#418`) | Badai kapak kehancuran menyapu seluruh medan laga. |
-| Lv 45 | **Ragnarok World-Breaker** (`#33`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman akhir dunia pembelah cakrawala. |
+| Lv 8 | **Berserker Frenzy** (`#30`) | P2: Utility / Buff / Stance | `Skill` / `None` | 25 SP, 20% HP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Berserker Frenzy` (`#416`) | Pengorbanan darah: Korbankan 20% HP -> ATK +50% selama 3 turn. |
+| Lv 20 | **Ragnarok World-Breaker** (`#33`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman akhir dunia pembelah cakrawala. |
+| Lv 32 | **Armor Sundering** (`#31`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 45 SP | 1 Musuh | `a.atk * 3.2 - b.def * 0.05` | Vulnerable (100%) | 📜 `Scroll: Armor Sundering` (`#417`) | Meremukkan total zirah musuh -> Mengakibatkan Vulnerable. |
+| Lv 45 | **Cataclysm Tempest** (`#32`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 52 SP | Semua Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Cataclysm Tempest` (`#418`) | Badai kapak kehancuran menyapu seluruh medan laga. |
 
 
 #### 🔹 CID 13: Death Knight (Tier 5 | Level Cap: 60)
@@ -342,10 +342,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Abyssal Smite** (`#52`) | P1: Single Target Finisher | `Skill` / `Dark` | 20 MP, 35 SP | 1 Musuh | `a.atk * 3.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan kegelapan abadi menguras darah lawan. |
-| Lv 10 | **Dread Provocation** (`#53`) | P2: Utility / Buff / Stance | `Skill` / `Dark` | 20 MP, 25 SP | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Dread Provocation` (`#434`) | Aura teror jurang: Taunt seluruh musuh + Kurangi ATK musuh -20%. |
-| Lv 20 | **Dark Bastion** (`#54`) | P3: Multi-Target AoE | `Skill` / `Dark` | 30 MP, 20 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dark Bastion` (`#435`) | Benteng kegelapan: Menyerap 40% incoming damage menjadi HP. |
-| Lv 32 | **Soul Harvest Strike** (`#55`) | P4: Breaker / Status Infliction | `Skill` / `Dark` | 25 MP, 30 SP | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Soul Harvest Strike` (`#436`) | Memanen jiwa musuh: Memulihkan 50% damage dealt menjadi HP. |
-| Lv 45 | **Apocalypse Unholy Wall** (`#56`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Dark` | 45 MP, 55 SP | Semua Musuh | `a.atk * 4.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembok keputusasaan menelan seisi medan pertempuran. |
+| Lv 8 | **Dread Provocation** (`#53`) | P2: Utility / Buff / Stance | `Skill` / `Dark` | 20 MP, 25 SP | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Dread Provocation` (`#434`) | Aura teror jurang: Taunt seluruh musuh + Kurangi ATK musuh -20%. |
+| Lv 20 | **Apocalypse Unholy Wall** (`#56`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Dark` | 45 MP, 55 SP | Semua Musuh | `a.atk * 4.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembok keputusasaan menelan seisi medan pertempuran. |
+| Lv 32 | **Dark Bastion** (`#54`) | P3: Multi-Target AoE | `Skill` / `Dark` | 30 MP, 20 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dark Bastion` (`#435`) | Benteng kegelapan: Menyerap 40% incoming damage menjadi HP. |
+| Lv 45 | **Soul Harvest Strike** (`#55`) | P4: Breaker / Status Infliction | `Skill` / `Dark` | 25 MP, 30 SP | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Soul Harvest Strike` (`#436`) | Memanen jiwa musuh: Memulihkan 50% damage dealt menjadi HP. |
 
 
 #### 🔹 CID 14: Holy Knight (Tier 5 | Level Cap: 60)
@@ -354,10 +354,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Divine Judgement Strike** (`#47`) | P1: Single Target Finisher | `Skill` / `Holy` | 20 MP, 35 SP | 1 Musuh | `(a.atk * 1.5 + a.def * 2.0) - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan cahaya penghakiman suci mutlak. |
-| Lv 10 | **Holy Citadel Challenge** (`#48`) | P2: Utility / Buff / Stance | `Skill` / `Holy` | 25 MP, 25 SP | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Holy Citadel Challenge` (`#431`) | Benteng suci abadi: Mengunci seluruh agro musuh + Regen HP party. |
-| Lv 20 | **Divine Sanctuary** (`#49`) | P3: Multi-Target AoE | `Skill` / `Holy` | 35 MP, 20 SP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Divine Sanctuary` (`#432`) | Kuil perlindungan ilahi: Party menerima damage -50% (2 turn). |
-| Lv 32 | **Guardian Vow of Light** (`#50`) | P4: Breaker / Status Infliction | `Skill` / `Holy` | 20 MP, 30 SP | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Guardian Vow of Light` (`#433`) | Sumpah penjaga: Menyelamatkan kawan sekarat dari kematian. |
-| Lv 45 | **Avatar of Light Fortress** (`#51`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 40 MP, 55 SP | Semua Kawan | `(a.def + a.mdf) * 4.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menjelma menjadi benteng cahaya absolut tak tertembus. |
+| Lv 8 | **Holy Citadel Challenge** (`#48`) | P2: Utility / Buff / Stance | `Skill` / `Holy` | 25 MP, 25 SP | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Holy Citadel Challenge` (`#431`) | Benteng suci abadi: Mengunci seluruh agro musuh + Regen HP party. |
+| Lv 20 | **Avatar of Light Fortress** (`#51`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 40 MP, 55 SP | Semua Kawan | `(a.def + a.mdf) * 4.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menjelma menjadi benteng cahaya absolut tak tertembus. |
+| Lv 32 | **Divine Sanctuary** (`#49`) | P3: Multi-Target AoE | `Skill` / `Holy` | 35 MP, 20 SP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Divine Sanctuary` (`#432`) | Kuil perlindungan ilahi: Party menerima damage -50% (2 turn). |
+| Lv 45 | **Guardian Vow of Light** (`#50`) | P4: Breaker / Status Infliction | `Skill` / `Holy` | 20 MP, 30 SP | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Guardian Vow of Light` (`#433`) | Sumpah penjaga: Menyelamatkan kawan sekarat dari kematian. |
 
 
 #### 🔹 CID 15: Brahma (Tier 5 | Level Cap: 60)
@@ -366,10 +366,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **108 Lotus Strikes** (`#80`) | P1: Single Target Finisher | `Skill` / `Neutral` | 50 SP | 1 Musuh | `(a.atk * 0.6 - b.def * 0.05) * 8` | - | ⭐ **Eksklusif (Ultimate)** | 8 pukulan teratai suci garansi Critical. |
-| Lv 10 | **State of Nirvana** (`#81`) | P2: Utility / Buff / Stance | `Skill` / `None` | 40 SP | Diri Sendiri | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Kondisi nirwana: Memulihkan 100% SP + Kebal semua status (3 turn). |
-| Lv 20 | **Asura Wrath Wave** (`#82`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 46 SP | Semua Musuh | `a.atk * 3.2 - b.def * 0.15` | - | 📜 `Scroll: Asura Wrath Wave` (`#456`) | Ledakan hawa murni membabat seluruh musuh. |
-| Lv 32 | **Meridian Annihilation** (`#83`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 48 SP | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | Stun (100%) | 📜 `Scroll: Meridian Annihilation` (`#457`) | Menghancurkan seluruh titik cakra lawan -> Mengakibatkan Stun. |
-| Lv 45 | **Supreme Chi Void** (`#84`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Pukulan kehampaan absolut Brahma melenyapkan eksistensi. |
+| Lv 8 | **State of Nirvana** (`#81`) | P2: Utility / Buff / Stance | `Skill` / `None` | 40 SP | Diri Sendiri | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Kondisi nirwana: Memulihkan 100% SP + Kebal semua status (3 turn). |
+| Lv 20 | **Supreme Chi Void** (`#84`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Pukulan kehampaan absolut Brahma melenyapkan eksistensi. |
+| Lv 32 | **Asura Wrath Wave** (`#82`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 46 SP | Semua Musuh | `a.atk * 3.2 - b.def * 0.15` | - | 📜 `Scroll: Asura Wrath Wave` (`#456`) | Ledakan hawa murni membabat seluruh musuh. |
+| Lv 45 | **Meridian Annihilation** (`#83`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 48 SP | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | Stun (100%) | 📜 `Scroll: Meridian Annihilation` (`#457`) | Menghancurkan seluruh titik cakra lawan -> Mengakibatkan Stun. |
 
 
 #### 🔹 CID 16: Sky Sovereign (Tier 5 | Level Cap: 60)
@@ -378,10 +378,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Celestial Skystrike** (`#62`) | P1: Single Target Finisher | `Skill` / `Air` | 45 SP | 1 Musuh | `a.atk * 4.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tikaman tombak cakrawala dari atas awan. |
-| Lv 10 | **Gale Impalement** (`#63`) | P2: Utility / Buff / Stance | `Skill` / `Air` | 38 SP | 1 Musuh | `a.atk * 3.4 - b.def * 0.05` | - | 📜 `Scroll: Gale Impalement` (`#441`) | Hembusan badai menusuk menembus 50% DEF lawan. |
-| Lv 20 | **Sovereign Dive** (`#64`) | P3: Multi-Target AoE | `Skill` / `Air` | 50 SP | Semua Musuh | `a.atk * 3.5 - b.def * 0.15` | - | 📜 `Scroll: Sovereign Dive` (`#442`) | Menukik dari langit laksana petir menyapu seluruh musuh. |
-| Lv 32 | **Dragon King Awakening** (`#65`) | P4: Breaker / Status Infliction | `Skill` / `None` | 35 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon King Awakening` (`#443`) | Kebangkitan raja langit: Kecepatan (AGI) +40% dan Critical +30%. |
-| Lv 45 | **Heavenly Dragon Descent** (`#66`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Air` | 60 SP | Semua Musuh | `a.atk * 5.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Turunnya naga kayangan meremukkan daratan. |
+| Lv 8 | **Gale Impalement** (`#63`) | P2: Utility / Buff / Stance | `Skill` / `Air` | 38 SP | 1 Musuh | `a.atk * 3.4 - b.def * 0.05` | - | 📜 `Scroll: Gale Impalement` (`#441`) | Hembusan badai menusuk menembus 50% DEF lawan. |
+| Lv 20 | **Heavenly Dragon Descent** (`#66`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Air` | 60 SP | Semua Musuh | `a.atk * 5.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Turunnya naga kayangan meremukkan daratan. |
+| Lv 32 | **Sovereign Dive** (`#64`) | P3: Multi-Target AoE | `Skill` / `Air` | 50 SP | Semua Musuh | `a.atk * 3.5 - b.def * 0.15` | - | 📜 `Scroll: Sovereign Dive` (`#442`) | Menukik dari langit laksana petir menyapu seluruh musuh. |
+| Lv 45 | **Dragon King Awakening** (`#65`) | P4: Breaker / Status Infliction | `Skill` / `None` | 35 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon King Awakening` (`#443`) | Kebangkitan raja langit: Kecepatan (AGI) +40% dan Critical +30%. |
 
 
 ### 🔮 Movepool Jalur Sihir (Apprentice Lineage - 21 Kelas)
@@ -470,9 +470,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Inferno Pillar** (`#97`) | P1: Single Target Finisher | `Black Magic` / `Fire` | 45 MP | Semua Musuh | `a.mat * 2.8 - b.mdf * 0.2` | Burn (100%) | 📜 `Scroll: Inferno Pillar` (`#470`) | Pilar api neraka membakar semua musuh -> Mengakibatkan Burn. |
-| Lv 8 | **Scorching Wave** (`#98`) | P2: Utility / Buff / Stance | `Black Magic` / `Fire` | 35 MP | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | - | 📜 `Scroll: Scorching Wave` (`#471`) | Gelombang panas menyengat langsung membakar titik vital. |
-| Lv 18 | **Flame Shield** (`#99`) | P3: Multi-Target AoE | `Black Magic` / `Fire` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Flame Shield` (`#472`) | Perisai api: Melindungi diri + Membakar musuh yang memukul. |
-| Lv 30 | **Hellfire Flare** (`#100`) | P4: Breaker / Status Infliction | `Black Magic` / `Fire` | 55 MP | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | 📜 `Scroll: Hellfire Flare` (`#473`) | Kobaran api neraka terdalam dengan daya musnah absolut. |
+| Lv 6 | **Scorching Wave** (`#98`) | P2: Utility / Buff / Stance | `Black Magic` / `Fire` | 35 MP | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | - | 📜 `Scroll: Scorching Wave` (`#471`) | Gelombang panas menyengat langsung membakar titik vital. |
+| Lv 15 | **Flame Shield** (`#99`) | P3: Multi-Target AoE | `Black Magic` / `Fire` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Flame Shield` (`#472`) | Perisai api: Melindungi diri + Membakar musuh yang memukul. |
+| Lv 25 | **Hellfire Flare** (`#100`) | P4: Breaker / Status Infliction | `Black Magic` / `Fire` | 55 MP | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | 📜 `Scroll: Hellfire Flare` (`#473`) | Kobaran api neraka terdalam dengan daya musnah absolut. |
 
 
 #### 🔹 CID 25: Elementalist - Hydromancer (Tier 4 | Level Cap: 50)
@@ -481,9 +481,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Tidal Torrent** (`#101`) | P1: Single Target Finisher | `Black Magic` / `Water` | 42 MP | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | - | 📜 `Scroll: Tidal Torrent` (`#474`) | Banjir bandang ombak laut menghantam seluruh musuh. |
-| Lv 8 | **Aqua Jet** (`#102`) | P2: Utility / Buff / Stance | `Black Magic` / `Water` | 32 MP | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.2` | - | 📜 `Scroll: Aqua Jet` (`#475`) | Semburan air bertekanan tinggi menembus 25% MDF. |
-| Lv 18 | **Cleansing Mist** (`#103`) | P3: Multi-Target AoE | `White Magic` / `Water` | 35 MP | Semua Kawan | `a.mat * 1.5 + 100` | - | 📜 `Scroll: Cleansing Mist` (`#476`) | Kabut murni: Menyembuhkan party dan membersihkan debuff. |
-| Lv 30 | **Abyssal Deluge** (`#104`) | P4: Breaker / Status Infliction | `Black Magic` / `Water` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Deluge` (`#477`) | Air bah samudra purba menenggelamkan seisi ruangan. |
+| Lv 6 | **Aqua Jet** (`#102`) | P2: Utility / Buff / Stance | `Black Magic` / `Water` | 32 MP | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.2` | - | 📜 `Scroll: Aqua Jet` (`#475`) | Semburan air bertekanan tinggi menembus 25% MDF. |
+| Lv 15 | **Cleansing Mist** (`#103`) | P3: Multi-Target AoE | `White Magic` / `Water` | 35 MP | Semua Kawan | `a.mat * 1.5 + 100` | - | 📜 `Scroll: Cleansing Mist` (`#476`) | Kabut murni: Menyembuhkan party dan membersihkan debuff. |
+| Lv 25 | **Abyssal Deluge** (`#104`) | P4: Breaker / Status Infliction | `Black Magic` / `Water` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Deluge` (`#477`) | Air bah samudra purba menenggelamkan seisi ruangan. |
 
 
 #### 🔹 CID 26: Elementalist - Geomancer (Tier 4 | Level Cap: 50)
@@ -492,9 +492,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Earth Shatter** (`#105`) | P1: Single Target Finisher | `Black Magic` / `Earth` | 42 MP | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Stun (100%) | 📜 `Scroll: Earth Shatter` (`#478`) | Batu karang menghujam musuh -> Mengakibatkan Stun. |
-| Lv 8 | **Stone Spire** (`#106`) | P2: Utility / Buff / Stance | `Black Magic` / `Earth` | 35 MP | 1 Musuh | `a.mat * 2.8 - b.mdf * 0.05` | - | 📜 `Scroll: Stone Spire` (`#479`) | Menombak tanah menembus 40% pertahanan sihir musuh. |
-| Lv 18 | **Granite Wall** (`#107`) | P3: Multi-Target AoE | `Black Magic` / `Earth` | 30 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Granite Wall` (`#480`) | Dinding granit: Meningkatkan DEF dan MDF seluruh party +35%. |
-| Lv 30 | **Cataclysm Quake** (`#108`) | P4: Breaker / Status Infliction | `Black Magic` / `Earth` | 55 MP | Semua Musuh | `a.mat * 3.6 - b.mdf * 0.1` | - | 📜 `Scroll: Cataclysm Quake` (`#481`) | Gempa bumi tektonik dahsyat meremukkan seluruh musuh. |
+| Lv 6 | **Stone Spire** (`#106`) | P2: Utility / Buff / Stance | `Black Magic` / `Earth` | 35 MP | 1 Musuh | `a.mat * 2.8 - b.mdf * 0.05` | - | 📜 `Scroll: Stone Spire` (`#479`) | Menombak tanah menembus 40% pertahanan sihir musuh. |
+| Lv 15 | **Granite Wall** (`#107`) | P3: Multi-Target AoE | `Black Magic` / `Earth` | 30 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Granite Wall` (`#480`) | Dinding granit: Meningkatkan DEF dan MDF seluruh party +35%. |
+| Lv 25 | **Cataclysm Quake** (`#108`) | P4: Breaker / Status Infliction | `Black Magic` / `Earth` | 55 MP | Semua Musuh | `a.mat * 3.6 - b.mdf * 0.1` | - | 📜 `Scroll: Cataclysm Quake` (`#481`) | Gempa bumi tektonik dahsyat meremukkan seluruh musuh. |
 
 
 #### 🔹 CID 27: Elementalist - Aeromancer (Tier 4 | Level Cap: 50)
@@ -503,9 +503,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Gale Tempest** (`#109`) | P1: Single Target Finisher | `Black Magic` / `Air` | 42 MP | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Slow (100%) | 📜 `Scroll: Gale Tempest` (`#482`) | Puting beliung menghantam musuh -> Mengakibatkan Slow. |
-| Lv 8 | **Zephyr Slice** (`#110`) | P2: Utility / Buff / Stance | `Black Magic` / `Air` | 32 MP | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.15` | - | 📜 `Scroll: Zephyr Slice` (`#483`) | Bilah angin berkecepatan suara membelah musuh. |
-| Lv 18 | **Tailwind Aura** (`#111`) | P3: Multi-Target AoE | `Black Magic` / `Air` | 28 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Tailwind Aura` (`#484`) | Aura angin buritan: Meningkatkan AGI dan Evasion party +30%. |
-| Lv 30 | **Cyclone Cataclysm** (`#112`) | P4: Breaker / Status Infliction | `Black Magic` / `Air` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Cyclone Cataclysm` (`#485`) | Topan badai raksasa menghisap dan meluluhlantakkan musuh. |
+| Lv 6 | **Zephyr Slice** (`#110`) | P2: Utility / Buff / Stance | `Black Magic` / `Air` | 32 MP | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.15` | - | 📜 `Scroll: Zephyr Slice` (`#483`) | Bilah angin berkecepatan suara membelah musuh. |
+| Lv 15 | **Tailwind Aura** (`#111`) | P3: Multi-Target AoE | `Black Magic` / `Air` | 28 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Tailwind Aura` (`#484`) | Aura angin buritan: Meningkatkan AGI dan Evasion party +30%. |
+| Lv 25 | **Cyclone Cataclysm** (`#112`) | P4: Breaker / Status Infliction | `Black Magic` / `Air` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Cyclone Cataclysm` (`#485`) | Topan badai raksasa menghisap dan meluluhlantakkan musuh. |
 
 
 #### 🔹 CID 28: Elementalist - Electromancer (Tier 4 | Level Cap: 50)
@@ -514,9 +514,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Heaven's Fulmination** (`#113`) | P1: Single Target Finisher | `Black Magic` / `Electric` | 45 MP | Semua Musuh | `a.mat * 2.7 - b.mdf * 0.2` | Paralyze (100%) | 📜 `Scroll: Heaven's Fulmination` (`#486`) | Badai kilat langit menyengat seluruh musuh -> Paralyze. |
-| Lv 8 | **Thunder Spear** (`#114`) | P2: Utility / Buff / Stance | `Black Magic` / `Electric` | 34 MP | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Thunder Spear` (`#487`) | Tombak petir menembus musuh -> Mengakibatkan Paralyze. |
-| Lv 18 | **Voltage Arc** (`#115`) | P3: Multi-Target AoE | `Black Magic` / `Electric` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Voltage Arc` (`#488`) | Medan tegangan tinggi: Kecepatan casting dan AGI +35%. |
-| Lv 30 | **Judgement Storm** (`#116`) | P4: Breaker / Status Infliction | `Black Magic` / `Electric` | 55 MP | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.1` | - | 📜 `Scroll: Judgement Storm` (`#489`) | Badai petir penghakiman meratakan medan laga. |
+| Lv 6 | **Thunder Spear** (`#114`) | P2: Utility / Buff / Stance | `Black Magic` / `Electric` | 34 MP | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Thunder Spear` (`#487`) | Tombak petir menembus musuh -> Mengakibatkan Paralyze. |
+| Lv 15 | **Voltage Arc** (`#115`) | P3: Multi-Target AoE | `Black Magic` / `Electric` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Voltage Arc` (`#488`) | Medan tegangan tinggi: Kecepatan casting dan AGI +35%. |
+| Lv 25 | **Judgement Storm** (`#116`) | P4: Breaker / Status Infliction | `Black Magic` / `Electric` | 55 MP | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.1` | - | 📜 `Scroll: Judgement Storm` (`#489`) | Badai petir penghakiman meratakan medan laga. |
 
 
 #### 🔹 CID 29: Elementalist - Cryomancer (Tier 4 | Level Cap: 50)
@@ -525,9 +525,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Blizzard Tempest** (`#117`) | P1: Single Target Finisher | `Black Magic` / `Ice` | 45 MP | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Freeze (100%) | 📜 `Scroll: Blizzard Tempest` (`#490`) | Badai salju area -> Mengakibatkan Slow & Freeze. |
-| Lv 8 | **Frost Armor** (`#118`) | P2: Utility / Buff / Stance | `Black Magic` / `Ice` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Frost Armor` (`#491`) | Zirah es kristal: DEF/MDF +30% + Membekukan penyerang. |
-| Lv 18 | **Ice Mirror** (`#119`) | P3: Multi-Target AoE | `Black Magic` / `Ice` | 32 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Ice Mirror` (`#492`) | Cermin es: Memantulkan 35% sihir musuh kembali ke pemantul. |
-| Lv 30 | **Glacial Cataclysm** (`#120`) | P4: Breaker / Status Infliction | `Black Magic` / `Ice` | 55 MP | Semua Musuh | `a.mat * 3.9 - b.mdf * 0.1` | - | 📜 `Scroll: Glacial Cataclysm` (`#493`) | Bencana gletser purba membekukan seisi ruangan. |
+| Lv 6 | **Frost Armor** (`#118`) | P2: Utility / Buff / Stance | `Black Magic` / `Ice` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Frost Armor` (`#491`) | Zirah es kristal: DEF/MDF +30% + Membekukan penyerang. |
+| Lv 15 | **Ice Mirror** (`#119`) | P3: Multi-Target AoE | `Black Magic` / `Ice` | 32 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Ice Mirror` (`#492`) | Cermin es: Memantulkan 35% sihir musuh kembali ke pemantul. |
+| Lv 25 | **Glacial Cataclysm** (`#120`) | P4: Breaker / Status Infliction | `Black Magic` / `Ice` | 55 MP | Semua Musuh | `a.mat * 3.9 - b.mdf * 0.1` | - | 📜 `Scroll: Glacial Cataclysm` (`#493`) | Bencana gletser purba membekukan seisi ruangan. |
 
 
 #### 🔹 CID 30: Elementalist - Ferromancer (Tier 4 | Level Cap: 50)
@@ -536,9 +536,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Iron Spikes** (`#121`) | P1: Single Target Finisher | `Black Magic` / `Steel` | 42 MP | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Bleed (100%) | 📜 `Scroll: Iron Spikes` (`#494`) | Paku baja cair menusuk musuh -> Mengakibatkan Bleed. |
-| Lv 8 | **Magnetic Repulsion** (`#122`) | P2: Utility / Buff / Stance | `Black Magic` / `Steel` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Magnetic Repulsion` (`#495`) | Tolakan magnetis: Evasion terhadap serangan fisik +40%. |
-| Lv 18 | **Steel Fortress** (`#123`) | P3: Multi-Target AoE | `Black Magic` / `Steel` | 35 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Steel Fortress` (`#496`) | Benteng baja eter: Meredam 35% physical damage party. |
-| Lv 30 | **Polar Collision** (`#124`) | P4: Breaker / Status Infliction | `Black Magic` / `Steel` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Polar Collision` (`#497`) | Tubrukan kutub magnet meluluhlantakkan struktur armor musuh. |
+| Lv 6 | **Magnetic Repulsion** (`#122`) | P2: Utility / Buff / Stance | `Black Magic` / `Steel` | 30 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Magnetic Repulsion` (`#495`) | Tolakan magnetis: Evasion terhadap serangan fisik +40%. |
+| Lv 15 | **Steel Fortress** (`#123`) | P3: Multi-Target AoE | `Black Magic` / `Steel` | 35 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Steel Fortress` (`#496`) | Benteng baja eter: Meredam 35% physical damage party. |
+| Lv 25 | **Polar Collision** (`#124`) | P4: Breaker / Status Infliction | `Black Magic` / `Steel` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Polar Collision` (`#497`) | Tubrukan kutub magnet meluluhlantakkan struktur armor musuh. |
 
 
 #### 🔹 CID 31: Elementalist - Echomancer (Tier 4 | Level Cap: 50)
@@ -547,9 +547,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Ultrasonic Pulse** (`#125`) | P1: Single Target Finisher | `Black Magic` / `Sound` | 40 MP | Semua Musuh | `a.mat * 2.5 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Ultrasonic Pulse` (`#498`) | Gelombang ultrasonik memekakkan telinga -> Silence. |
-| Lv 8 | **Sonic Screech** (`#126`) | P2: Utility / Buff / Stance | `Black Magic` / `Sound` | 32 MP | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.1` | Confuse (100%) | 📜 `Scroll: Sonic Screech` (`#499`) | Jeritan sonik menusuk gendang telinga -> Confuse. |
-| Lv 18 | **Infrasonic Mute** (`#127`) | P3: Multi-Target AoE | `Black Magic` / `Sound` | 28 MP | 1 Musuh | *Non-Damage / Buff* | Silence (100%) | 📜 `Scroll: Infrasonic Mute` (`#500`) | Getaran infrasonik mematikan mantra -> Mengakibatkan Silence. |
-| Lv 30 | **Vibrational Burst** (`#128`) | P4: Breaker / Status Infliction | `Black Magic` / `Sound` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Vibrational Burst` (`#501`) | Ledakan resonansi getaran memecahkan organ dalam lawan. |
+| Lv 6 | **Sonic Screech** (`#126`) | P2: Utility / Buff / Stance | `Black Magic` / `Sound` | 32 MP | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.1` | Confuse (100%) | 📜 `Scroll: Sonic Screech` (`#499`) | Jeritan sonik menusuk gendang telinga -> Confuse. |
+| Lv 15 | **Infrasonic Mute** (`#127`) | P3: Multi-Target AoE | `Black Magic` / `Sound` | 28 MP | 1 Musuh | *Non-Damage / Buff* | Silence (100%) | 📜 `Scroll: Infrasonic Mute` (`#500`) | Getaran infrasonik mematikan mantra -> Mengakibatkan Silence. |
+| Lv 25 | **Vibrational Burst** (`#128`) | P4: Breaker / Status Infliction | `Black Magic` / `Sound` | 55 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Vibrational Burst` (`#501`) | Ledakan resonansi getaran memecahkan organ dalam lawan. |
 
 
 #### 🔹 CID 32: Priest (Tier 4 | Level Cap: 50)
@@ -558,10 +558,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Sanctified Benediction** (`#152`) | P1: Single Target Finisher | `White Magic` / `Holy` | 38 MP | Semua Kawan | `a.mat * 3.0 + 200` | - | 📜 `Scroll: Sanctified Benediction` (`#518`) | Berkah suci agung memulihkan HP seluruh party. |
-| Lv 8 | **Radiant Salvation** (`#153`) | P2: Utility / Buff / Stance | `White Magic` / `Holy` | 42 MP | 1 Kawan | `a.mat * 6.0 + 400` | - | 📜 `Scroll: Radiant Salvation` (`#519`) | Penyelamatan jiwa memulihkan HP penuh 1 kawan. |
-| Lv 16 | **Holy Mute** (`#154`) | P3: Multi-Target AoE | `White Magic` / `Holy` | 24 MP | Semua Musuh | `a.mat * 1.8 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Holy Mute` (`#520`) | Kutukan suci menyegel seluruh sihir musuh -> Silence. |
-| Lv 25 | **Sanctified Absolution** (`#155`) | P4: Breaker / Status Infliction | `White Magic` / `None` | 36 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Sanctified Absolution` (`#521`) | Membersihkan seluruh status buruk pada seluruh party! |
-| Lv 35 | **Arise** (`#156`) | P5: Jurus Pamungkas (Ultimate) | `White Magic` / `None` | 65 MP | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Arise` (`#522`) | Membangkitkan kawan langsung dengan 100% HP penuh. |
+| Lv 6 | **Radiant Salvation** (`#153`) | P2: Utility / Buff / Stance | `White Magic` / `Holy` | 42 MP | 1 Kawan | `a.mat * 6.0 + 400` | - | 📜 `Scroll: Radiant Salvation` (`#519`) | Penyelamatan jiwa memulihkan HP penuh 1 kawan. |
+| Lv 15 | **Arise** (`#156`) | P5: Jurus Pamungkas (Ultimate) | `White Magic` / `None` | 65 MP | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Arise` (`#522`) | Membangkitkan kawan langsung dengan 100% HP penuh. |
+| Lv 25 | **Holy Mute** (`#154`) | P3: Multi-Target AoE | `White Magic` / `Holy` | 24 MP | Semua Musuh | `a.mat * 1.8 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Holy Mute` (`#520`) | Kutukan suci menyegel seluruh sihir musuh -> Silence. |
+| Lv 35 | **Sanctified Absolution** (`#155`) | P4: Breaker / Status Infliction | `White Magic` / `None` | 36 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Sanctified Absolution` (`#521`) | Membersihkan seluruh status buruk pada seluruh party! |
 
 
 #### 🔹 CID 33: Necromancer (Tier 4 | Level Cap: 50)
@@ -570,9 +570,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Malice Affliction** (`#175`) | P1: Single Target Finisher | `Black Magic` / `Dark` | 36 MP | Semua Musuh | `a.mat * 2.4 - b.mdf * 0.2` | Curse (100%) | 📜 `Scroll: Malice Affliction` (`#538`) | Kutukan massal -> Mengakibatkan Curse ke seluruh musuh! |
-| Lv 8 | **Abyssal Harvest** (`#176`) | P2: Utility / Buff / Stance | `Black Magic` / `Dark` | 40 MP | 1 Musuh | `a.mat * 3.4 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Harvest` (`#539`) | Memanen nyawa musuh dengan lifesteal dahsyat. |
-| Lv 18 | **Blood Pact: Commander** (`#177`) | P3: Multi-Target AoE | `Summon` / `Dark` | 40 MP, 20% HP | 1 Musuh | `a.mat * 3.5 - b.mdf * 0.1` | - | 📜 `Scroll: Blood Pact: Commander` (`#540`) | Pakta darah: Korbankan 20% HP memanggil Jenderal Iblis. |
-| Lv 30 | **Corpse Explosion** (`#178`) | P4: Breaker / Status Infliction | `Black Magic` / `Dark` | 45 MP | Semua Musuh | `a.mat * 3.0 - b.mdf * 0.1` | - | 📜 `Scroll: Corpse Explosion` (`#541`) | Meledakkan energi mayat menghancurkan formasi lawan. |
+| Lv 6 | **Abyssal Harvest** (`#176`) | P2: Utility / Buff / Stance | `Black Magic` / `Dark` | 40 MP | 1 Musuh | `a.mat * 3.4 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Harvest` (`#539`) | Memanen nyawa musuh dengan lifesteal dahsyat. |
+| Lv 15 | **Blood Pact: Commander** (`#177`) | P3: Multi-Target AoE | `Summon` / `Dark` | 40 MP, 20% HP | 1 Musuh | `a.mat * 3.5 - b.mdf * 0.1` | - | 📜 `Scroll: Blood Pact: Commander` (`#540`) | Pakta darah: Korbankan 20% HP memanggil Jenderal Iblis. |
+| Lv 25 | **Corpse Explosion** (`#178`) | P4: Breaker / Status Infliction | `Black Magic` / `Dark` | 45 MP | Semua Musuh | `a.mat * 3.0 - b.mdf * 0.1` | - | 📜 `Scroll: Corpse Explosion` (`#541`) | Meledakkan energi mayat menghancurkan formasi lawan. |
 
 
 #### 🔹 CID 34: Archmage (Tier 5 | Level Cap: 60)
@@ -581,10 +581,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Hellfire Cataclysm** (`#129`) | P1: Single Target Finisher | `Black Magic` / `Fire` | 60 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Burn (100%) | ⭐ **Eksklusif (Ultimate)** | Bencana api terlarang membakar seluruh musuh -> Burn. |
-| Lv 10 | **Absolute Zero** (`#130`) | P2: Utility / Buff / Stance | `Black Magic` / `Ice` | 60 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Freeze (100%) | ⭐ **Eksklusif (Ultimate)** | Titik nol mutlak membekukan musuh seketika -> Freeze. |
-| Lv 20 | **Judgement Thunderstorm** (`#131`) | P3: Multi-Target AoE | `Black Magic` / `Electric` | 60 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Paralyze (100%) | ⭐ **Eksklusif (Ultimate)** | Badai petir penghakiman menyengat seluruh medan -> Paralyze. |
-| Lv 32 | **Aegis of the Archmage** (`#132`) | P4: Breaker / Status Infliction | `Black Magic` / `None` | 45 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis of the Archmage` (`#502`) | Perisai agung penyihir: Imun damage sihir selama 1 turn. |
-| Lv 45 | **Apocalypse Meteorfall** (`#133`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 85 MP | Semua Musuh | `a.mat * 5.5 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hujan meteor kehancuran multi-elemen. |
+| Lv 8 | **Absolute Zero** (`#130`) | P2: Utility / Buff / Stance | `Black Magic` / `Ice` | 60 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Freeze (100%) | ⭐ **Eksklusif (Ultimate)** | Titik nol mutlak membekukan musuh seketika -> Freeze. |
+| Lv 20 | **Apocalypse Meteorfall** (`#133`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 85 MP | Semua Musuh | `a.mat * 5.5 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hujan meteor kehancuran multi-elemen. |
+| Lv 32 | **Judgement Thunderstorm** (`#131`) | P3: Multi-Target AoE | `Black Magic` / `Electric` | 60 MP | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | Paralyze (100%) | ⭐ **Eksklusif (Ultimate)** | Badai petir penghakiman menyengat seluruh medan -> Paralyze. |
+| Lv 45 | **Aegis of the Archmage** (`#132`) | P4: Breaker / Status Infliction | `Black Magic` / `None` | 45 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Aegis of the Archmage` (`#502`) | Perisai agung penyihir: Imun damage sihir selama 1 turn. |
 
 
 #### 🔹 CID 35: High Priest (Tier 5 | Level Cap: 60)
@@ -593,10 +593,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Divine Miracle Shower** (`#157`) | P1: Single Target Finisher | `White Magic` / `Holy` | 55 MP | Semua Kawan | `a.mat * 4.0 + 350` | - | 📜 `Scroll: Divine Miracle Shower` (`#523`) | Hujan mukjizat menyembuhkan seluruh party secara masif. |
-| Lv 10 | **Grace of Sang Hyang** (`#158`) | P2: Utility / Buff / Stance | `White Magic` / `Holy` | 60 MP | 1 Kawan | `a.mat * 8.0 + 800` | - | 📜 `Scroll: Grace of Sang Hyang` (`#524`) | Rahmat tertinggi Sang Hyang memulihkan jiwa dan raga. |
-| Lv 20 | **Divine Exorcism** (`#159`) | P3: Multi-Target AoE | `White Magic` / `Holy` | 45 MP | 1 Musuh | `a.mat * 4.5 - b.mdf * 0.1` | - | 📜 `Scroll: Divine Exorcism` (`#525`) | Pengusiran roh jahat berdaya serang suci mutlak. |
-| Lv 32 | **Mass Resurrection** (`#160`) | P4: Breaker / Status Infliction | `White Magic` / `None` | 80 MP | Semua Kawan | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Membangkitkan seluruh kawan yang gugur di medan laga. |
-| Lv 45 | **Miracle of Rebirth** (`#161`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 90 MP | Semua Kawan | `a.mat * 5.0 + 500` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Full Party Revive + Full HP Recovery. |
+| Lv 8 | **Grace of Sang Hyang** (`#158`) | P2: Utility / Buff / Stance | `White Magic` / `Holy` | 60 MP | 1 Kawan | `a.mat * 8.0 + 800` | - | 📜 `Scroll: Grace of Sang Hyang` (`#524`) | Rahmat tertinggi Sang Hyang memulihkan jiwa dan raga. |
+| Lv 20 | **Miracle of Rebirth** (`#161`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 90 MP | Semua Kawan | `a.mat * 5.0 + 500` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Full Party Revive + Full HP Recovery. |
+| Lv 32 | **Divine Exorcism** (`#159`) | P3: Multi-Target AoE | `White Magic` / `Holy` | 45 MP | 1 Musuh | `a.mat * 4.5 - b.mdf * 0.1` | - | 📜 `Scroll: Divine Exorcism` (`#525`) | Pengusiran roh jahat berdaya serang suci mutlak. |
+| Lv 45 | **Mass Resurrection** (`#160`) | P4: Breaker / Status Infliction | `White Magic` / `None` | 80 MP | Semua Kawan | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Membangkitkan seluruh kawan yang gugur di medan laga. |
 
 
 #### 🔹 CID 36: Warlock (Tier 5 | Level Cap: 60)
@@ -605,10 +605,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Curse of the Void** (`#179`) | P1: Single Target Finisher | `Black Magic` / `Dark` | 48 MP | Semua Musuh | `a.mat * 2.8 - b.mdf * 0.1` | Curse (100%) | ⭐ **Eksklusif (Ultimate)** | Kutukan kehampaan -> Mengakibatkan Curse & Vulnerable. |
-| Lv 10 | **Void Singularity** (`#180`) | P2: Utility / Buff / Stance | `Black Magic` / `Dark` | 65 MP | Semua Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Singularitas lubang hitam menyedot seluruh HP musuh. |
-| Lv 20 | **Avatar of Demon Lord** (`#181`) | P3: Multi-Target AoE | `Summon` / `Dark` | 60 MP, 25% HP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Avatar of Demon Lord` (`#542`) | Korbankan 25% HP menjelma wujud penguasa neraka. |
-| Lv 32 | **Netherworld Grasp** (`#182`) | P4: Breaker / Status Infliction | `Black Magic` / `Dark` | 55 MP | 1 Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | 📜 `Scroll: Netherworld Grasp` (`#543`) | Cengkeraman neraka menguras 80% HP musuh menjadi darah user. |
-| Lv 45 | **Calamity of the Netherworld** (`#183`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Dark` | 85 MP | Semua Musuh | `a.mat * 5.6 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Gerbang alam baka terbuka menelan seisi medan pertempuran. |
+| Lv 8 | **Void Singularity** (`#180`) | P2: Utility / Buff / Stance | `Black Magic` / `Dark` | 65 MP | Semua Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Singularitas lubang hitam menyedot seluruh HP musuh. |
+| Lv 20 | **Calamity of the Netherworld** (`#183`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Dark` | 85 MP | Semua Musuh | `a.mat * 5.6 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Gerbang alam baka terbuka menelan seisi medan pertempuran. |
+| Lv 32 | **Avatar of Demon Lord** (`#181`) | P3: Multi-Target AoE | `Summon` / `Dark` | 60 MP, 25% HP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Avatar of Demon Lord` (`#542`) | Korbankan 25% HP menjelma wujud penguasa neraka. |
+| Lv 45 | **Netherworld Grasp** (`#182`) | P4: Breaker / Status Infliction | `Black Magic` / `Dark` | 55 MP | 1 Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | 📜 `Scroll: Netherworld Grasp` (`#543`) | Cengkeraman neraka menguras 80% HP musuh menjadi darah user. |
 
 
 #### 🔹 CID 37: Shaman (Tier 5 | Level Cap: 60)
@@ -617,10 +617,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Totem of Healing** (`#162`) | P1: Single Target Finisher | `White Magic` / `Earth` | 45 MP | Semua Kawan | `a.mat * 2.5 + 150` | - | 📜 `Scroll: Totem of Healing` (`#526`) | Menancapkan totem pemulihan alam untuk party. |
-| Lv 10 | **Ancestral Spirit Ward** (`#163`) | P2: Utility / Buff / Stance | `White Magic` / `Earth` | 40 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Ancestral Spirit Ward` (`#527`) | Perlindungan arwah leluhur: Menolak 1 serangan fatal. |
-| Lv 20 | **Nature's Wrath Shock** (`#164`) | P3: Multi-Target AoE | `Black Magic` / `Electric` | 50 MP | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Nature's Wrath Shock` (`#528`) | Kemarahan alam menyengat musuh -> Paralyze. |
-| Lv 32 | **Blood Transfusion** (`#165`) | P4: Breaker / Status Infliction | `White Magic` / `None` | 35 MP | 1 Kawan | `a.mat * 3.5 + 200` | - | 📜 `Scroll: Blood Transfusion` (`#529`) | Mentransfer daya hidup menyembuhkan luka berat kawan. |
-| Lv 45 | **Totemic Communion of Ancestors** (`#166`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 85 MP | Semua Kawan | `a.mat * 4.5 + 400` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Komuni arwah suci memberkati seisi party. |
+| Lv 8 | **Ancestral Spirit Ward** (`#163`) | P2: Utility / Buff / Stance | `White Magic` / `Earth` | 40 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Ancestral Spirit Ward` (`#527`) | Perlindungan arwah leluhur: Menolak 1 serangan fatal. |
+| Lv 20 | **Totemic Communion of Ancestors** (`#166`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Holy` | 85 MP | Semua Kawan | `a.mat * 4.5 + 400` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Komuni arwah suci memberkati seisi party. |
+| Lv 32 | **Nature's Wrath Shock** (`#164`) | P3: Multi-Target AoE | `Black Magic` / `Electric` | 50 MP | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Nature's Wrath Shock` (`#528`) | Kemarahan alam menyengat musuh -> Paralyze. |
+| Lv 45 | **Blood Transfusion** (`#165`) | P4: Breaker / Status Infliction | `White Magic` / `None` | 35 MP | 1 Kawan | `a.mat * 3.5 + 200` | - | 📜 `Scroll: Blood Transfusion` (`#529`) | Mentransfer daya hidup menyembuhkan luka berat kawan. |
 
 
 #### 🔹 CID 38: Dragon Aspect (Tier 5 | Level Cap: 60)
@@ -629,10 +629,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Draconic Roar** (`#134`) | P1: Single Target Finisher | `Black Magic` / `Fire` | 45 MP | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Burn (100%) | 📜 `Scroll: Draconic Roar` (`#503`) | Raungan naga purba menyemburkan kobaran api -> Burn. |
-| Lv 10 | **Primordial Breath** (`#135`) | P2: Utility / Buff / Stance | `Black Magic` / `Electric` | 50 MP | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Primordial Breath` (`#504`) | Hembusan napas petir naga purba -> Paralyze. |
-| Lv 20 | **Dragon Wings Ward** (`#136`) | P3: Multi-Target AoE | `Black Magic` / `None` | 40 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Wings Ward` (`#505`) | Sayap naga memayungi party: Mengurangi seluruh damage -35%. |
-| Lv 32 | **Draconic Awakening** (`#137`) | P4: Breaker / Status Infliction | `Black Magic` / `None` | 50 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Draconic Awakening` (`#506`) | Menjelma wujud naga: MAT & ATK +40% selama 3 turn. |
-| Lv 45 | **Breath of the Ancient Dragon** (`#138`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Fire` | 85 MP | Semua Musuh | `a.mat * 5.8 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Semburan nafas naga purba melahap alam semesta. |
+| Lv 8 | **Primordial Breath** (`#135`) | P2: Utility / Buff / Stance | `Black Magic` / `Electric` | 50 MP | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Primordial Breath` (`#504`) | Hembusan napas petir naga purba -> Paralyze. |
+| Lv 20 | **Breath of the Ancient Dragon** (`#138`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Fire` | 85 MP | Semua Musuh | `a.mat * 5.8 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Semburan nafas naga purba melahap alam semesta. |
+| Lv 32 | **Dragon Wings Ward** (`#136`) | P3: Multi-Target AoE | `Black Magic` / `None` | 40 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Wings Ward` (`#505`) | Sayap naga memayungi party: Mengurangi seluruh damage -35%. |
+| Lv 45 | **Draconic Awakening** (`#137`) | P4: Breaker / Status Infliction | `Black Magic` / `None` | 50 MP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Draconic Awakening` (`#506`) | Menjelma wujud naga: MAT & ATK +40% selama 3 turn. |
 
 
 #### 🔹 CID 49: Chronomancer (Tier 6 | Level Cap: 70)
@@ -641,9 +641,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Temporal Distortion** (`#139`) | P1: Single Target Finisher | `Black Magic` / `Neutral` | 55 MP | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Slow (100%) | ⭐ **Eksklusif (Ultimate)** | Distorsi ruang waktu menunda giliran seluruh lawan -> Slow. |
-| Lv 15 | **Grand Haste** (`#140`) | P2: Utility / Buff / Stance | `Black Magic` / `None` | 50 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Grand Haste` (`#507`) | Mempercepat waktu party: AGI +50% selama 3 turn. |
-| Lv 30 | **Rewind Fate** (`#141`) | P3: Multi-Target AoE | `White Magic` / `None` | 70 MP | Semua Kawan | `a.mat * 3.0 + 300` | - | 📜 `Scroll: Rewind Fate` (`#508`) | Memutar balik waktu: Memulihkan HP party ke kondisi semula. |
-| Lv 50 | **Chronos Apocalypse: Time Stop** (`#142`) | P4: Breaker / Status Infliction | `Ultimate` / `Neutral` | 95 MP | Semua Musuh | `a.mat * 6.0 - b.mdf * 0.05` | Stun (100%) | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menghentikan waktu total, musuh kehilangan giliran mutlak. |
+| Lv 10 | **Grand Haste** (`#140`) | P2: Utility / Buff / Stance | `Black Magic` / `None` | 50 MP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Grand Haste` (`#507`) | Mempercepat waktu party: AGI +50% selama 3 turn. |
+| Lv 25 | **Chronos Apocalypse: Time Stop** (`#142`) | P4: Breaker / Status Infliction | `Ultimate` / `Neutral` | 95 MP | Semua Musuh | `a.mat * 6.0 - b.mdf * 0.05` | Stun (100%) | ⭐ **Eksklusif (Ultimate)** | Ultimate: Menghentikan waktu total, musuh kehilangan giliran mutlak. |
+| Lv 40 | **Rewind Fate** (`#141`) | P3: Multi-Target AoE | `White Magic` / `None` | 70 MP | Semua Kawan | `a.mat * 3.0 + 300` | - | 📜 `Scroll: Rewind Fate` (`#508`) | Memutar balik waktu: Memulihkan HP party ke kondisi semula. |
 
 
 #### 🔹 CID 50: Void Incarnate (Tier 6 | Level Cap: 70)
@@ -652,9 +652,9 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Event Horizon** (`#184`) | P1: Single Target Finisher | `Black Magic` / `Dark` | 65 MP | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Cakrawala peristiwa: Mengabaikan 50% MDF seluruh musuh. |
-| Lv 15 | **Nihility Rupture** (`#185`) | P2: Utility / Buff / Stance | `Black Magic` / `Dark` | 70 MP | 1 Musuh | `a.mat * 4.8 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Sobekan kehampaan kosmik mengabaikan 100% MDF lawan. |
-| Lv 30 | **Black Hole Collapse** (`#186`) | P3: Multi-Target AoE | `Black Magic` / `Dark` | 80 MP | Semua Musuh | `a.mat * 4.5 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Runtuhnya lubang hitam menelan seluruh musuh. |
-| Lv 50 | **Void Annihilation: Absolute Zero Matter** (`#187`) | P4: Breaker / Status Infliction | `Ultimate` / `Dark` | 95 MP | Semua Musuh | `a.mat * 6.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Lenyapnya segala materi dan eksistensi di hadapan ketiadaan. |
+| Lv 10 | **Nihility Rupture** (`#185`) | P2: Utility / Buff / Stance | `Black Magic` / `Dark` | 70 MP | 1 Musuh | `a.mat * 4.8 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Sobekan kehampaan kosmik mengabaikan 100% MDF lawan. |
+| Lv 25 | **Void Annihilation: Absolute Zero Matter** (`#187`) | P4: Breaker / Status Infliction | `Ultimate` / `Dark` | 95 MP | Semua Musuh | `a.mat * 6.5` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Lenyapnya segala materi dan eksistensi di hadapan ketiadaan. |
+| Lv 40 | **Black Hole Collapse** (`#186`) | P3: Multi-Target AoE | `Black Magic` / `Dark` | 80 MP | Semua Musuh | `a.mat * 4.5 - b.mdf * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Runtuhnya lubang hitam menelan seluruh musuh. |
 
 
 ### 🏹 Movepool Jalur Lincah (Scout Lineage - 13 Kelas)
@@ -720,10 +720,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Focus Energy** (`#200`) | P1: Single Target Finisher | `Skill` / `None` | 24 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Focus Energy` (`#556`) | Konsentrasi penuh: Serangan berikutnya dijamin Critical. |
-| Lv 8 | **Dead Eye Shot** (`#201`) | P2: Utility / Buff / Stance | `Skill` / `Neutral` | 36 SP | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Dead Eye Shot` (`#557`) | Tembakan sniper mematikan ke titik vital, +40% Critical Rate. |
-| Lv 16 | **Tendon Sever** (`#202`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 32 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Slow (100%) | 📜 `Scroll: Tendon Sever` (`#558`) | Memutus urat kaki musuh -> Mengakibatkan Slow berat. |
-| Lv 25 | **Storm of Arrows** (`#203`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 42 SP | Semua Musuh | `a.atk * 2.6 - b.def * 0.2` | - | 📜 `Scroll: Storm of Arrows` (`#559`) | Hujan panah beruntun mematikan ke seisi ruangan. |
-| Lv 35 | **Ballista Impact** (`#204`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 50 SP | 1 Musuh | `a.atk * 5.2 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembakan panah balista raksasa menghujam musuh. |
+| Lv 6 | **Dead Eye Shot** (`#201`) | P2: Utility / Buff / Stance | `Skill` / `Neutral` | 36 SP | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Dead Eye Shot` (`#557`) | Tembakan sniper mematikan ke titik vital, +40% Critical Rate. |
+| Lv 15 | **Ballista Impact** (`#204`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 50 SP | 1 Musuh | `a.atk * 5.2 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembakan panah balista raksasa menghujam musuh. |
+| Lv 25 | **Tendon Sever** (`#202`) | P3: Multi-Target AoE | `Skill` / `Neutral` | 32 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Slow (100%) | 📜 `Scroll: Tendon Sever` (`#558`) | Memutus urat kaki musuh -> Mengakibatkan Slow berat. |
+| Lv 35 | **Storm of Arrows** (`#203`) | P4: Breaker / Status Infliction | `Skill` / `Neutral` | 42 SP | Semua Musuh | `a.atk * 2.6 - b.def * 0.2` | - | 📜 `Scroll: Storm of Arrows` (`#559`) | Hujan panah beruntun mematikan ke seisi ruangan. |
 
 
 #### 🔹 CID 45: Assassin (Tier 4 | Level Cap: 50)
@@ -732,10 +732,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Shadow Execution** (`#223`) | P1: Single Target Finisher | `Skill` / `Neutral` | 35 SP | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Shadow Execution` (`#575`) | Tikaman maut ke titik vital dengan garansi Critical. |
-| Lv 8 | **Shadow Clone Trick** (`#224`) | P2: Utility / Buff / Stance | `Skill` / `None` | 28 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Shadow Clone Trick` (`#576`) | Bayangan ilusi: Menghindar 100% dari serangan musuh berikutnya. |
-| Lv 16 | **Abyssal Plague** (`#225`) | P3: Multi-Target AoE | `Skill` / `Dark` | 36 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Poison (100%) | 📜 `Scroll: Abyssal Plague` (`#577`) | Racun kutukan jurang maut -> Mengakibatkan Poison & Curse. |
-| Lv 25 | **Toxic Fog** (`#226`) | P4: Breaker / Status Infliction | `Skill` / `None` | 34 SP | Semua Musuh | *Non-Damage / Buff* | Blind (100%) | 📜 `Scroll: Toxic Fog` (`#578`) | Kabut racun pekat -> Mengakibatkan Blind & Poison ke seluruh musuh. |
-| Lv 35 | **Omnislash Shadow Dance** (`#227`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 55 SP | Semua Musuh | `a.atk * 4.8 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Berpindah di antara bayangan menebas seisi ruangan. |
+| Lv 6 | **Shadow Clone Trick** (`#224`) | P2: Utility / Buff / Stance | `Skill` / `None` | 28 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Shadow Clone Trick` (`#576`) | Bayangan ilusi: Menghindar 100% dari serangan musuh berikutnya. |
+| Lv 15 | **Omnislash Shadow Dance** (`#227`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 55 SP | Semua Musuh | `a.atk * 4.8 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Berpindah di antara bayangan menebas seisi ruangan. |
+| Lv 25 | **Abyssal Plague** (`#225`) | P3: Multi-Target AoE | `Skill` / `Dark` | 36 SP | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Poison (100%) | 📜 `Scroll: Abyssal Plague` (`#577`) | Racun kutukan jurang maut -> Mengakibatkan Poison & Curse. |
+| Lv 35 | **Toxic Fog** (`#226`) | P4: Breaker / Status Infliction | `Skill` / `None` | 34 SP | Semua Musuh | *Non-Damage / Buff* | Blind (100%) | 📜 `Scroll: Toxic Fog` (`#578`) | Kabut racun pekat -> Mengakibatkan Blind & Poison ke seluruh musuh. |
 
 
 #### 🔹 CID 46: Beastmaster (Tier 5 | Level Cap: 60)
@@ -744,10 +744,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Call of Lupine** (`#205`) | P1: Single Target Finisher | `Summon` / `Neutral` | 35 SP | 1 Musuh | `a.atk * 3.2 - b.def * 0.1` | Bleed (100%) | 📜 `Scroll: Call of Lupine` (`#560`) | Komando serigala buas menerkam mangsa -> Bleed. |
-| Lv 10 | **Falcon Strike** (`#206`) | P2: Utility / Buff / Stance | `Skill` / `Neutral` | 32 SP | 1 Musuh | `a.atk * 3.0 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Falcon Strike` (`#561`) | Serangan rajawali menukik membutakan musuh -> Blind. |
-| Lv 20 | **Wild Stride Aura** (`#207`) | P3: Multi-Target AoE | `Skill` / `None` | 30 SP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Wild Stride Aura` (`#562`) | Aura keliaran alam: Meningkatkan ATK dan AGI party +25%. |
-| Lv 32 | **Behemoth Command** (`#208`) | P4: Breaker / Status Infliction | `Summon` / `Neutral` | 45 SP | Semua Musuh | `a.atk * 3.8 - b.def * 0.1` | - | 📜 `Scroll: Behemoth Command` (`#563`) | Auman monster purba meremukkan seluruh lawan. |
-| Lv 45 | **Wrath of the Wild Primordial** (`#209`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah satwa liar primordial menginjak-injak musuh. |
+| Lv 8 | **Falcon Strike** (`#206`) | P2: Utility / Buff / Stance | `Skill` / `Neutral` | 32 SP | 1 Musuh | `a.atk * 3.0 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Falcon Strike` (`#561`) | Serangan rajawali menukik membutakan musuh -> Blind. |
+| Lv 20 | **Wrath of the Wild Primordial** (`#209`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | Semua Musuh | `a.atk * 5.5 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah satwa liar primordial menginjak-injak musuh. |
+| Lv 32 | **Wild Stride Aura** (`#207`) | P3: Multi-Target AoE | `Skill` / `None` | 30 SP | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Wild Stride Aura` (`#562`) | Aura keliaran alam: Meningkatkan ATK dan AGI party +25%. |
+| Lv 45 | **Behemoth Command** (`#208`) | P4: Breaker / Status Infliction | `Summon` / `Neutral` | 45 SP | Semua Musuh | `a.atk * 3.8 - b.def * 0.1` | - | 📜 `Scroll: Behemoth Command` (`#563`) | Auman monster purba meremukkan seluruh lawan. |
 
 
 #### 🔹 CID 47: Shadow Walker (Tier 5 | Level Cap: 60)
@@ -756,10 +756,10 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Phantom Assassinate** (`#228`) | P1: Single Target Finisher | `Skill` / `Neutral` | 46 SP | 1 Musuh | `a.atk * 4.6 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Tikaman siluman melenyapkan musuh, menembus 50% DEF. |
-| Lv 10 | **Shadow Eclipse** (`#229`) | P2: Utility / Buff / Stance | `Skill` / `Dark` | 40 SP | Semua Musuh | `a.atk * 2.5 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Shadow Eclipse` (`#579`) | Gerhana bayangan menenggelamkan arena -> Blind seluruh lawan. |
-| Lv 20 | **Phantom Step** (`#230`) | P3: Multi-Target AoE | `Skill` / `None` | 35 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Phantom Step` (`#580`) | Langkah hantu: Kecepatan (AGI) +50% dan Critical +40%. |
-| Lv 32 | **Death Mark Extraction** (`#231`) | P4: Breaker / Status Infliction | `Skill` / `Dark` | 50 SP | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | - | 📜 `Scroll: Death Mark Extraction` (`#581`) | Mengekstrak tanda maut: Memulihkan 50% damage dealt ke HP user. |
-| Lv 45 | **Thousand Blades of Death** (`#232`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | Semua Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Ribuan bilah bayangan memenggal seluruh musuh. |
+| Lv 8 | **Shadow Eclipse** (`#229`) | P2: Utility / Buff / Stance | `Skill` / `Dark` | 40 SP | Semua Musuh | `a.atk * 2.5 - b.def * 0.1` | Blind (100%) | 📜 `Scroll: Shadow Eclipse` (`#579`) | Gerhana bayangan menenggelamkan arena -> Blind seluruh lawan. |
+| Lv 20 | **Thousand Blades of Death** (`#232`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Neutral` | 60 SP | Semua Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Ribuan bilah bayangan memenggal seluruh musuh. |
+| Lv 32 | **Phantom Step** (`#230`) | P3: Multi-Target AoE | `Skill` / `None` | 35 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Phantom Step` (`#580`) | Langkah hantu: Kecepatan (AGI) +50% dan Critical +40%. |
+| Lv 45 | **Death Mark Extraction** (`#231`) | P4: Breaker / Status Infliction | `Skill` / `Dark` | 50 SP | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | - | 📜 `Scroll: Death Mark Extraction` (`#581`) | Mengekstrak tanda maut: Memulihkan 50% damage dealt ke HP user. |
 
 
 #### 🔹 CID 48: Windrunner (Tier 5 | Level Cap: 60)
@@ -768,8 +768,8 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | Lv 1 | **Stormbreaker Snipe** (`#210`) | P1: Single Target Finisher | `Skill` / `Air` | 48 SP | 1 Musuh | `a.atk * 4.5 - b.def * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Tembakan panah badai mengabaikan 100% DEF lawan. |
-| Lv 10 | **Tempest Volley** (`#211`) | P2: Utility / Buff / Stance | `Skill` / `Air` | 45 SP | Semua Musuh | `a.atk * 3.4 - b.def * 0.1` | - | 📜 `Scroll: Tempest Volley` (`#564`) | Hujan anak panah berkecepatan angin topan. |
-| Lv 20 | **Gale Step** (`#212`) | P3: Multi-Target AoE | `Skill` / `Air` | 28 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Gale Step` (`#565`) | Langkah topan: Evasion +50% dan Kecepatan AGI +40%. |
-| Lv 32 | **Sonic Gale Destruction** (`#213`) | P4: Breaker / Status Infliction | `Skill` / `Air` | 52 SP | 1 Musuh | `a.atk * 4.2 - b.def * 0.05` | - | 📜 `Scroll: Sonic Gale Destruction` (`#566`) | Tembakan supersonik berdaya ledak angin raksasa. |
-| Lv 45 | **Celestial Ballista Impact** (`#214`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Air` | 60 SP | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman panah langit membelah ruang dan waktu. |
+| Lv 8 | **Tempest Volley** (`#211`) | P2: Utility / Buff / Stance | `Skill` / `Air` | 45 SP | Semua Musuh | `a.atk * 3.4 - b.def * 0.1` | - | 📜 `Scroll: Tempest Volley` (`#564`) | Hujan anak panah berkecepatan angin topan. |
+| Lv 20 | **Celestial Ballista Impact** (`#214`) | P5: Jurus Pamungkas (Ultimate) | `Ultimate` / `Air` | 60 SP | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman panah langit membelah ruang dan waktu. |
+| Lv 32 | **Gale Step** (`#212`) | P3: Multi-Target AoE | `Skill` / `Air` | 28 SP | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Gale Step` (`#565`) | Langkah topan: Evasion +50% dan Kecepatan AGI +40%. |
+| Lv 45 | **Sonic Gale Destruction** (`#213`) | P4: Breaker / Status Infliction | `Skill` / `Air` | 52 SP | 1 Musuh | `a.atk * 4.2 - b.def * 0.05` | - | 📜 `Scroll: Sonic Gale Destruction` (`#566`) | Tembakan supersonik berdaya ledak angin raksasa. |
 

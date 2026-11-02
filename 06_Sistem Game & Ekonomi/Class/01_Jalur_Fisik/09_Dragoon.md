@@ -80,10 +80,10 @@ Prajurit tombak yang menguasai lompatan dan serangan dari atas, meniru keganasan
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Dragon Leap** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `30 SP` | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Dragon Leap` (`#437`) | Melompat tinggi ke angkasa lalu menghujam dengan tombak naga. |
-| **Lv 8** | **Draconic Thrust** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `24 SP` | 1 Musuh | `a.atk * 2.4 - b.def * 0.1` | - | 📜 `Scroll: Draconic Thrust` (`#438`) | Tikaman tombak naga menembus 35% DEF target. |
-| **Lv 16** | **Dragon Scale Guard** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Scale Guard` (`#439`) | Sisik pelindung naga: Kebal efek status buruk + DEF +30%. |
-| **Lv 25** | **Wyvern Dive** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `38 SP` | Semua Musuh | `a.atk * 2.5 - b.def * 0.2` | - | 📜 `Scroll: Wyvern Dive` (`#440`) | Hantaman menyelam dari langit menyapu seluruh musuh. |
-| **Lv 35** | **Dragon King Roar** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Fire` | `50 SP` | Semua Musuh | `a.atk * 4.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Raungan naga purba membakar seisi ruangan. |
+| **Lv 6** | **Draconic Thrust** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `24 SP` | 1 Musuh | `a.atk * 2.4 - b.def * 0.1` | - | 📜 `Scroll: Draconic Thrust` (`#438`) | Tikaman tombak naga menembus 35% DEF target. |
+| **Lv 15** | **Dragon King Roar** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Fire` | `50 SP` | Semua Musuh | `a.atk * 4.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Raungan naga purba membakar seisi ruangan. |
+| **Lv 25** | **Dragon Scale Guard** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Scale Guard` (`#439`) | Sisik pelindung naga: Kebal efek status buruk + DEF +30%. |
+| **Lv 35** | **Wyvern Dive** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `38 SP` | Semua Musuh | `a.atk * 2.5 - b.def * 0.2` | - | 📜 `Scroll: Wyvern Dive` (`#440`) | Hantaman menyelam dari langit menyapu seluruh musuh. |
 
 ---
 

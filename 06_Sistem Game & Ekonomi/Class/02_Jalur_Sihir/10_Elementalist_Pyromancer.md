@@ -80,9 +80,9 @@ Penyihir unsur api yang membentuk bara, panas, dan ledakan menjadi senjata di me
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Inferno Pillar** | `P1: Single Target Finisher` | `Black Magic` / `Fire` | `45 MP` | Semua Musuh | `a.mat * 2.8 - b.mdf * 0.2` | Burn (100%) | 📜 `Scroll: Inferno Pillar` (`#470`) | Pilar api neraka membakar semua musuh -> Mengakibatkan Burn. |
-| **Lv 8** | **Scorching Wave** | `P2: Utility / Buff / Stance` | `Black Magic` / `Fire` | `35 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | - | 📜 `Scroll: Scorching Wave` (`#471`) | Gelombang panas menyengat langsung membakar titik vital. |
-| **Lv 18** | **Flame Shield** | `P3: Multi-Target AoE` | `Black Magic` / `Fire` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Flame Shield` (`#472`) | Perisai api: Melindungi diri + Membakar musuh yang memukul. |
-| **Lv 30** | **Hellfire Flare** | `P4: Breaker / Status Infliction` | `Black Magic` / `Fire` | `55 MP` | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | 📜 `Scroll: Hellfire Flare` (`#473`) | Kobaran api neraka terdalam dengan daya musnah absolut. |
+| **Lv 6** | **Scorching Wave** | `P2: Utility / Buff / Stance` | `Black Magic` / `Fire` | `35 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | - | 📜 `Scroll: Scorching Wave` (`#471`) | Gelombang panas menyengat langsung membakar titik vital. |
+| **Lv 15** | **Flame Shield** | `P3: Multi-Target AoE` | `Black Magic` / `Fire` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Flame Shield` (`#472`) | Perisai api: Melindungi diri + Membakar musuh yang memukul. |
+| **Lv 25** | **Hellfire Flare** | `P4: Breaker / Status Infliction` | `Black Magic` / `Fire` | `55 MP` | 1 Musuh | `a.mat * 4.2 - b.mdf * 0.1` | - | 📜 `Scroll: Hellfire Flare` (`#473`) | Kobaran api neraka terdalam dengan daya musnah absolut. |
 
 ---
 

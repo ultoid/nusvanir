@@ -80,10 +80,10 @@ Pemanah lincah yang memanfaatkan kecepatan, medan terbuka, dan hembusan angin un
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Stormbreaker Snipe** | `P1: Single Target Finisher` | `Skill` / `Air` | `48 SP` | 1 Musuh | `a.atk * 4.5 - b.def * 0.0` | - | ⭐ **Eksklusif (Ultimate)** | Tembakan panah badai mengabaikan 100% DEF lawan. |
-| **Lv 10** | **Tempest Volley** | `P2: Utility / Buff / Stance` | `Skill` / `Air` | `45 SP` | Semua Musuh | `a.atk * 3.4 - b.def * 0.1` | - | 📜 `Scroll: Tempest Volley` (`#564`) | Hujan anak panah berkecepatan angin topan. |
-| **Lv 20** | **Gale Step** | `P3: Multi-Target AoE` | `Skill` / `Air` | `28 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Gale Step` (`#565`) | Langkah topan: Evasion +50% dan Kecepatan AGI +40%. |
-| **Lv 32** | **Sonic Gale Destruction** | `P4: Breaker / Status Infliction` | `Skill` / `Air` | `52 SP` | 1 Musuh | `a.atk * 4.2 - b.def * 0.05` | - | 📜 `Scroll: Sonic Gale Destruction` (`#566`) | Tembakan supersonik berdaya ledak angin raksasa. |
-| **Lv 45** | **Celestial Ballista Impact** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Air` | `60 SP` | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman panah langit membelah ruang dan waktu. |
+| **Lv 8** | **Tempest Volley** | `P2: Utility / Buff / Stance` | `Skill` / `Air` | `45 SP` | Semua Musuh | `a.atk * 3.4 - b.def * 0.1` | - | 📜 `Scroll: Tempest Volley` (`#564`) | Hujan anak panah berkecepatan angin topan. |
+| **Lv 20** | **Celestial Ballista Impact** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Air` | `60 SP` | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Hantaman panah langit membelah ruang dan waktu. |
+| **Lv 32** | **Gale Step** | `P3: Multi-Target AoE` | `Skill` / `Air` | `28 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Gale Step` (`#565`) | Langkah topan: Evasion +50% dan Kecepatan AGI +40%. |
+| **Lv 45** | **Sonic Gale Destruction** | `P4: Breaker / Status Infliction` | `Skill` / `Air` | `52 SP` | 1 Musuh | `a.atk * 4.2 - b.def * 0.05` | - | 📜 `Scroll: Sonic Gale Destruction` (`#566`) | Tembakan supersonik berdaya ledak angin raksasa. |
 
 ---
 

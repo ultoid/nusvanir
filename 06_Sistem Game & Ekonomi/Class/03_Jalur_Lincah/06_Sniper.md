@@ -80,10 +80,10 @@ Penembak ahli yang sabar menunggu satu kesempatan sempurna sebelum melepaskan te
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Focus Energy** | `P1: Single Target Finisher` | `Skill` / `None` | `24 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Focus Energy` (`#556`) | Konsentrasi penuh: Serangan berikutnya dijamin Critical. |
-| **Lv 8** | **Dead Eye Shot** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `36 SP` | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Dead Eye Shot` (`#557`) | Tembakan sniper mematikan ke titik vital, +40% Critical Rate. |
-| **Lv 16** | **Tendon Sever** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `32 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Slow (100%) | 📜 `Scroll: Tendon Sever` (`#558`) | Memutus urat kaki musuh -> Mengakibatkan Slow berat. |
-| **Lv 25** | **Storm of Arrows** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `42 SP` | Semua Musuh | `a.atk * 2.6 - b.def * 0.2` | - | 📜 `Scroll: Storm of Arrows` (`#559`) | Hujan panah beruntun mematikan ke seisi ruangan. |
-| **Lv 35** | **Ballista Impact** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `50 SP` | 1 Musuh | `a.atk * 5.2 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembakan panah balista raksasa menghujam musuh. |
+| **Lv 6** | **Dead Eye Shot** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `36 SP` | 1 Musuh | `a.atk * 3.6 - b.def * 0.1` | - | 📜 `Scroll: Dead Eye Shot` (`#557`) | Tembakan sniper mematikan ke titik vital, +40% Critical Rate. |
+| **Lv 15** | **Ballista Impact** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `50 SP` | 1 Musuh | `a.atk * 5.2 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembakan panah balista raksasa menghujam musuh. |
+| **Lv 25** | **Tendon Sever** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `32 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Slow (100%) | 📜 `Scroll: Tendon Sever` (`#558`) | Memutus urat kaki musuh -> Mengakibatkan Slow berat. |
+| **Lv 35** | **Storm of Arrows** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `42 SP` | Semua Musuh | `a.atk * 2.6 - b.def * 0.2` | - | 📜 `Scroll: Storm of Arrows` (`#559`) | Hujan panah beruntun mematikan ke seisi ruangan. |
 
 ---
 

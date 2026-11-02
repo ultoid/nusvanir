@@ -80,10 +80,10 @@ Mahaguru bela diri yang telah menempuh disiplin tertinggi hingga tenaga batinnya
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **108 Lotus Strikes** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `50 SP` | 1 Musuh | `(a.atk * 0.6 - b.def * 0.05) * 8` | - | ⭐ **Eksklusif (Ultimate)** | 8 pukulan teratai suci garansi Critical. |
-| **Lv 10** | **State of Nirvana** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `40 SP` | Diri Sendiri | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Kondisi nirwana: Memulihkan 100% SP + Kebal semua status (3 turn). |
-| **Lv 20** | **Asura Wrath Wave** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `46 SP` | Semua Musuh | `a.atk * 3.2 - b.def * 0.15` | - | 📜 `Scroll: Asura Wrath Wave` (`#456`) | Ledakan hawa murni membabat seluruh musuh. |
-| **Lv 32** | **Meridian Annihilation** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `48 SP` | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | Stun (100%) | 📜 `Scroll: Meridian Annihilation` (`#457`) | Menghancurkan seluruh titik cakra lawan -> Mengakibatkan Stun. |
-| **Lv 45** | **Supreme Chi Void** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Pukulan kehampaan absolut Brahma melenyapkan eksistensi. |
+| **Lv 8** | **State of Nirvana** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `40 SP` | Diri Sendiri | *Non-Damage / Buff* | - | ⭐ **Eksklusif (Ultimate)** | Kondisi nirwana: Memulihkan 100% SP + Kebal semua status (3 turn). |
+| **Lv 20** | **Supreme Chi Void** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `60 SP` | 1 Musuh | `a.atk * 6.0 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Pukulan kehampaan absolut Brahma melenyapkan eksistensi. |
+| **Lv 32** | **Asura Wrath Wave** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `46 SP` | Semua Musuh | `a.atk * 3.2 - b.def * 0.15` | - | 📜 `Scroll: Asura Wrath Wave` (`#456`) | Ledakan hawa murni membabat seluruh musuh. |
+| **Lv 45** | **Meridian Annihilation** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `48 SP` | 1 Musuh | `a.atk * 3.8 - b.def * 0.05` | Stun (100%) | 📜 `Scroll: Meridian Annihilation` (`#457`) | Menghancurkan seluruh titik cakra lawan -> Mengakibatkan Stun. |
 
 ---
 

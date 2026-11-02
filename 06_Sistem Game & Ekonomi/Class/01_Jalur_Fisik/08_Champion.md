@@ -80,10 +80,10 @@ Pejuang unggulan yang dikenal karena keberanian, ketangguhan, dan kemenangan yan
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Sovereign Execution** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `36 SP` | 1 Musuh | `a.atk * 3.4 - b.def * 0.2` | - | 📜 `Scroll: Sovereign Execution` (`#412`) | Tebasan algojo kerajaan berdaya hancur dahsyat. |
-| **Lv 8** | **King's Dominion** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `30 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: King's Dominion` (`#413`) | Wibawa sang raja: Meningkatkan ATK & DEF party sebesar 20% (3 turn). |
-| **Lv 16** | **Kingdom's Wrath** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `42 SP` | Semua Musuh | `a.atk * 2.8 - b.def * 0.2` | - | 📜 `Scroll: Kingdom's Wrath` (`#414`) | Tebasan badai kerajaan menghancurkan seluruh barisan musuh. |
-| **Lv 25** | **Colossus Shatter** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `38 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Colossus Shatter` (`#415`) | Menembus 50% DEF musuh -> Mengakibatkan Vulnerable. |
-| **Lv 35** | **Mandala Execution** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `55 SP` | 1 Musuh | `a.atk * 5.0 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tebasan penghakiman mandala dengan garansi Critical. |
+| **Lv 6** | **King's Dominion** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `30 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: King's Dominion` (`#413`) | Wibawa sang raja: Meningkatkan ATK & DEF party sebesar 20% (3 turn). |
+| **Lv 15** | **Mandala Execution** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `55 SP` | 1 Musuh | `a.atk * 5.0 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tebasan penghakiman mandala dengan garansi Critical. |
+| **Lv 25** | **Kingdom's Wrath** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `42 SP` | Semua Musuh | `a.atk * 2.8 - b.def * 0.2` | - | 📜 `Scroll: Kingdom's Wrath` (`#414`) | Tebasan badai kerajaan menghancurkan seluruh barisan musuh. |
+| **Lv 35** | **Colossus Shatter** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `38 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Vulnerable (100%) | 📜 `Scroll: Colossus Shatter` (`#415`) | Menembus 50% DEF musuh -> Mengakibatkan Vulnerable. |
 
 ---
 

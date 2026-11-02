@@ -80,10 +80,10 @@ Penuntun roh yang berhubungan dengan leluhur, alam, dan makhluk gaib melalui rit
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Totem of Healing** | `P1: Single Target Finisher` | `White Magic` / `Earth` | `45 MP` | Semua Kawan | `a.mat * 2.5 + 150` | - | 📜 `Scroll: Totem of Healing` (`#526`) | Menancapkan totem pemulihan alam untuk party. |
-| **Lv 10** | **Ancestral Spirit Ward** | `P2: Utility / Buff / Stance` | `White Magic` / `Earth` | `40 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Ancestral Spirit Ward` (`#527`) | Perlindungan arwah leluhur: Menolak 1 serangan fatal. |
-| **Lv 20** | **Nature's Wrath Shock** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `50 MP` | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Nature's Wrath Shock` (`#528`) | Kemarahan alam menyengat musuh -> Paralyze. |
-| **Lv 32** | **Blood Transfusion** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `35 MP` | 1 Kawan | `a.mat * 3.5 + 200` | - | 📜 `Scroll: Blood Transfusion` (`#529`) | Mentransfer daya hidup menyembuhkan luka berat kawan. |
-| **Lv 45** | **Totemic Communion of Ancestors** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `85 MP` | Semua Kawan | `a.mat * 4.5 + 400` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Komuni arwah suci memberkati seisi party. |
+| **Lv 8** | **Ancestral Spirit Ward** | `P2: Utility / Buff / Stance` | `White Magic` / `Earth` | `40 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Ancestral Spirit Ward` (`#527`) | Perlindungan arwah leluhur: Menolak 1 serangan fatal. |
+| **Lv 20** | **Totemic Communion of Ancestors** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Holy` | `85 MP` | Semua Kawan | `a.mat * 4.5 + 400` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Komuni arwah suci memberkati seisi party. |
+| **Lv 32** | **Nature's Wrath Shock** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `50 MP` | Semua Musuh | `a.mat * 3.5 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Nature's Wrath Shock` (`#528`) | Kemarahan alam menyengat musuh -> Paralyze. |
+| **Lv 45** | **Blood Transfusion** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `35 MP` | 1 Kawan | `a.mat * 3.5 + 200` | - | 📜 `Scroll: Blood Transfusion` (`#529`) | Mentransfer daya hidup menyembuhkan luka berat kawan. |
 
 ---
 

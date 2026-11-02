@@ -80,10 +80,10 @@ Pertapa tempur yang menyelaraskan tubuh, pikiran, dan napas untuk melampaui bata
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Meteor Barrage** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `36 SP` | 1 Musuh | `(a.atk * 0.7 - b.def * 0.08) * 5` | - | 📜 `Scroll: Meteor Barrage` (`#452`) | 5 pukulan meteor berkecepatan supranatural. |
-| **Lv 8** | **Chi Hyper-Burst** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `30 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Chi Hyper-Burst` (`#453`) | Pelepasan chi batin: Memulihkan 40% SP + Imun debuff (2 turn). |
-| **Lv 16** | **Buddha's Palm** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `35 SP` | Semua Musuh | `a.atk * 2.4 - b.def * 0.2` | - | 📜 `Scroll: Buddha's Palm` (`#454`) | Telapak sang Buddha menghantam tanah menekan seluruh musuh. |
-| **Lv 25** | **Sixty-Four Palms** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `40 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Stun (100%) | 📜 `Scroll: Sixty-Four Palms` (`#455`) | 64 totokan meridian menutup aliran hidup -> Mengakibatkan Stun. |
-| **Lv 35** | **Asura Lotus Wrath** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `50 SP` | 1 Musuh | `a.atk * 5.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah Asura menembus raga musuh tanpa sisa. |
+| **Lv 6** | **Chi Hyper-Burst** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `30 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Chi Hyper-Burst` (`#453`) | Pelepasan chi batin: Memulihkan 40% SP + Imun debuff (2 turn). |
+| **Lv 15** | **Asura Lotus Wrath** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Neutral` | `50 SP` | 1 Musuh | `a.atk * 5.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Amarah Asura menembus raga musuh tanpa sisa. |
+| **Lv 25** | **Buddha's Palm** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `35 SP` | Semua Musuh | `a.atk * 2.4 - b.def * 0.2` | - | 📜 `Scroll: Buddha's Palm` (`#454`) | Telapak sang Buddha menghantam tanah menekan seluruh musuh. |
+| **Lv 35** | **Sixty-Four Palms** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `40 SP` | 1 Musuh | `a.atk * 2.8 - b.def * 0.1` | Stun (100%) | 📜 `Scroll: Sixty-Four Palms` (`#455`) | 64 totokan meridian menutup aliran hidup -> Mengakibatkan Stun. |
 
 ---
 

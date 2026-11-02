@@ -80,9 +80,9 @@ Penyihir unsur air yang menguasai aliran, tekanan, dan sifat pemulihan dari keku
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Tidal Torrent** | `P1: Single Target Finisher` | `Black Magic` / `Water` | `42 MP` | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | - | 📜 `Scroll: Tidal Torrent` (`#474`) | Banjir bandang ombak laut menghantam seluruh musuh. |
-| **Lv 8** | **Aqua Jet** | `P2: Utility / Buff / Stance` | `Black Magic` / `Water` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.2` | - | 📜 `Scroll: Aqua Jet` (`#475`) | Semburan air bertekanan tinggi menembus 25% MDF. |
-| **Lv 18** | **Cleansing Mist** | `P3: Multi-Target AoE` | `White Magic` / `Water` | `35 MP` | Semua Kawan | `a.mat * 1.5 + 100` | - | 📜 `Scroll: Cleansing Mist` (`#476`) | Kabut murni: Menyembuhkan party dan membersihkan debuff. |
-| **Lv 30** | **Abyssal Deluge** | `P4: Breaker / Status Infliction` | `Black Magic` / `Water` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Deluge` (`#477`) | Air bah samudra purba menenggelamkan seisi ruangan. |
+| **Lv 6** | **Aqua Jet** | `P2: Utility / Buff / Stance` | `Black Magic` / `Water` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.2` | - | 📜 `Scroll: Aqua Jet` (`#475`) | Semburan air bertekanan tinggi menembus 25% MDF. |
+| **Lv 15** | **Cleansing Mist** | `P3: Multi-Target AoE` | `White Magic` / `Water` | `35 MP` | Semua Kawan | `a.mat * 1.5 + 100` | - | 📜 `Scroll: Cleansing Mist` (`#476`) | Kabut murni: Menyembuhkan party dan membersihkan debuff. |
+| **Lv 25** | **Abyssal Deluge** | `P4: Breaker / Status Infliction` | `Black Magic` / `Water` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Abyssal Deluge` (`#477`) | Air bah samudra purba menenggelamkan seisi ruangan. |
 
 ---
 

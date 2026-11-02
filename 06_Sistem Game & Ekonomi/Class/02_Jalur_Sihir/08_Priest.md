@@ -80,10 +80,10 @@ Rohaniwan tinggi yang menguasai doa dan mukjizat untuk menyembuhkan, melindungi,
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Sanctified Benediction** | `P1: Single Target Finisher` | `White Magic` / `Holy` | `38 MP` | Semua Kawan | `a.mat * 3.0 + 200` | - | 📜 `Scroll: Sanctified Benediction` (`#518`) | Berkah suci agung memulihkan HP seluruh party. |
-| **Lv 8** | **Radiant Salvation** | `P2: Utility / Buff / Stance` | `White Magic` / `Holy` | `42 MP` | 1 Kawan | `a.mat * 6.0 + 400` | - | 📜 `Scroll: Radiant Salvation` (`#519`) | Penyelamatan jiwa memulihkan HP penuh 1 kawan. |
-| **Lv 16** | **Holy Mute** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `24 MP` | Semua Musuh | `a.mat * 1.8 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Holy Mute` (`#520`) | Kutukan suci menyegel seluruh sihir musuh -> Silence. |
-| **Lv 25** | **Sanctified Absolution** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `36 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Sanctified Absolution` (`#521`) | Membersihkan seluruh status buruk pada seluruh party! |
-| **Lv 35** | **Arise** | `P5: Jurus Pamungkas (Ultimate)` | `White Magic` / `None` | `65 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Arise` (`#522`) | Membangkitkan kawan langsung dengan 100% HP penuh. |
+| **Lv 6** | **Radiant Salvation** | `P2: Utility / Buff / Stance` | `White Magic` / `Holy` | `42 MP` | 1 Kawan | `a.mat * 6.0 + 400` | - | 📜 `Scroll: Radiant Salvation` (`#519`) | Penyelamatan jiwa memulihkan HP penuh 1 kawan. |
+| **Lv 15** | **Arise** | `P5: Jurus Pamungkas (Ultimate)` | `White Magic` / `None` | `65 MP` | 1 Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Arise` (`#522`) | Membangkitkan kawan langsung dengan 100% HP penuh. |
+| **Lv 25** | **Holy Mute** | `P3: Multi-Target AoE` | `White Magic` / `Holy` | `24 MP` | Semua Musuh | `a.mat * 1.8 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Holy Mute` (`#520`) | Kutukan suci menyegel seluruh sihir musuh -> Silence. |
+| **Lv 35** | **Sanctified Absolution** | `P4: Breaker / Status Infliction` | `White Magic` / `None` | `36 MP` | Semua Kawan | *Non-Damage / Buff* | - | 📜 `Scroll: Sanctified Absolution` (`#521`) | Membersihkan seluruh status buruk pada seluruh party! |
 
 ---
 

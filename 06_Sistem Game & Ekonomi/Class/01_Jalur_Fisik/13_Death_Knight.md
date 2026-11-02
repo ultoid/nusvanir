@@ -80,10 +80,10 @@ Kesatria kelam yang membawa jejak kematian dalam zirah dan senjatanya, ditakuti 
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Abyssal Smite** | `P1: Single Target Finisher` | `Skill` / `Dark` | `20 MP, 35 SP` | 1 Musuh | `a.atk * 3.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tebasan kegelapan abadi menguras darah lawan. |
-| **Lv 10** | **Dread Provocation** | `P2: Utility / Buff / Stance` | `Skill` / `Dark` | `20 MP, 25 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Dread Provocation` (`#434`) | Aura teror jurang: Taunt seluruh musuh + Kurangi ATK musuh -20%. |
-| **Lv 20** | **Dark Bastion** | `P3: Multi-Target AoE` | `Skill` / `Dark` | `30 MP, 20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dark Bastion` (`#435`) | Benteng kegelapan: Menyerap 40% incoming damage menjadi HP. |
-| **Lv 32** | **Soul Harvest Strike** | `P4: Breaker / Status Infliction` | `Skill` / `Dark` | `25 MP, 30 SP` | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Soul Harvest Strike` (`#436`) | Memanen jiwa musuh: Memulihkan 50% damage dealt menjadi HP. |
-| **Lv 45** | **Apocalypse Unholy Wall** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Dark` | `45 MP, 55 SP` | Semua Musuh | `a.atk * 4.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembok keputusasaan menelan seisi medan pertempuran. |
+| **Lv 8** | **Dread Provocation** | `P2: Utility / Buff / Stance` | `Skill` / `Dark` | `20 MP, 25 SP` | Semua Musuh | *Non-Damage / Buff* | Taunt (100%) | 📜 `Scroll: Dread Provocation` (`#434`) | Aura teror jurang: Taunt seluruh musuh + Kurangi ATK musuh -20%. |
+| **Lv 20** | **Apocalypse Unholy Wall** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Dark` | `45 MP, 55 SP` | Semua Musuh | `a.atk * 4.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Tembok keputusasaan menelan seisi medan pertempuran. |
+| **Lv 32** | **Dark Bastion** | `P3: Multi-Target AoE` | `Skill` / `Dark` | `30 MP, 20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dark Bastion` (`#435`) | Benteng kegelapan: Menyerap 40% incoming damage menjadi HP. |
+| **Lv 45** | **Soul Harvest Strike** | `P4: Breaker / Status Infliction` | `Skill` / `Dark` | `25 MP, 30 SP` | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Soul Harvest Strike` (`#436`) | Memanen jiwa musuh: Memulihkan 50% damage dealt menjadi HP. |
 
 ---
 

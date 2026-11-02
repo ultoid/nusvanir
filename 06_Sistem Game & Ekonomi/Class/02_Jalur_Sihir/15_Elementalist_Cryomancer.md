@@ -80,9 +80,9 @@ Penyihir unsur es yang mengendalikan dingin, embun beku, dan kristal untuk melem
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Blizzard Tempest** | `P1: Single Target Finisher` | `Black Magic` / `Ice` | `45 MP` | Semua Musuh | `a.mat * 2.6 - b.mdf * 0.2` | Freeze (100%) | 📜 `Scroll: Blizzard Tempest` (`#490`) | Badai salju area -> Mengakibatkan Slow & Freeze. |
-| **Lv 8** | **Frost Armor** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Frost Armor` (`#491`) | Zirah es kristal: DEF/MDF +30% + Membekukan penyerang. |
-| **Lv 18** | **Ice Mirror** | `P3: Multi-Target AoE` | `Black Magic` / `Ice` | `32 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Ice Mirror` (`#492`) | Cermin es: Memantulkan 35% sihir musuh kembali ke pemantul. |
-| **Lv 30** | **Glacial Cataclysm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Ice` | `55 MP` | Semua Musuh | `a.mat * 3.9 - b.mdf * 0.1` | - | 📜 `Scroll: Glacial Cataclysm` (`#493`) | Bencana gletser purba membekukan seisi ruangan. |
+| **Lv 6** | **Frost Armor** | `P2: Utility / Buff / Stance` | `Black Magic` / `Ice` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Frost Armor` (`#491`) | Zirah es kristal: DEF/MDF +30% + Membekukan penyerang. |
+| **Lv 15** | **Ice Mirror** | `P3: Multi-Target AoE` | `Black Magic` / `Ice` | `32 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Ice Mirror` (`#492`) | Cermin es: Memantulkan 35% sihir musuh kembali ke pemantul. |
+| **Lv 25** | **Glacial Cataclysm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Ice` | `55 MP` | Semua Musuh | `a.mat * 3.9 - b.mdf * 0.1` | - | 📜 `Scroll: Glacial Cataclysm` (`#493`) | Bencana gletser purba membekukan seisi ruangan. |
 
 ---
 

@@ -80,10 +80,10 @@ Ahli tombak legendaris yang menguasai langit dan medan tinggi seolah keduanya me
 | Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | **Lv 1** | **Celestial Skystrike** | `P1: Single Target Finisher` | `Skill` / `Air` | `45 SP` | 1 Musuh | `a.atk * 4.2 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Tikaman tombak cakrawala dari atas awan. |
-| **Lv 10** | **Gale Impalement** | `P2: Utility / Buff / Stance` | `Skill` / `Air` | `38 SP` | 1 Musuh | `a.atk * 3.4 - b.def * 0.05` | - | 📜 `Scroll: Gale Impalement` (`#441`) | Hembusan badai menusuk menembus 50% DEF lawan. |
-| **Lv 20** | **Sovereign Dive** | `P3: Multi-Target AoE` | `Skill` / `Air` | `50 SP` | Semua Musuh | `a.atk * 3.5 - b.def * 0.15` | - | 📜 `Scroll: Sovereign Dive` (`#442`) | Menukik dari langit laksana petir menyapu seluruh musuh. |
-| **Lv 32** | **Dragon King Awakening** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `35 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon King Awakening` (`#443`) | Kebangkitan raja langit: Kecepatan (AGI) +40% dan Critical +30%. |
-| **Lv 45** | **Heavenly Dragon Descent** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Air` | `60 SP` | Semua Musuh | `a.atk * 5.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Turunnya naga kayangan meremukkan daratan. |
+| **Lv 8** | **Gale Impalement** | `P2: Utility / Buff / Stance` | `Skill` / `Air` | `38 SP` | 1 Musuh | `a.atk * 3.4 - b.def * 0.05` | - | 📜 `Scroll: Gale Impalement` (`#441`) | Hembusan badai menusuk menembus 50% DEF lawan. |
+| **Lv 20** | **Heavenly Dragon Descent** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Air` | `60 SP` | Semua Musuh | `a.atk * 5.8 - b.def * 0.05` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Turunnya naga kayangan meremukkan daratan. |
+| **Lv 32** | **Sovereign Dive** | `P3: Multi-Target AoE` | `Skill` / `Air` | `50 SP` | Semua Musuh | `a.atk * 3.5 - b.def * 0.15` | - | 📜 `Scroll: Sovereign Dive` (`#442`) | Menukik dari langit laksana petir menyapu seluruh musuh. |
+| **Lv 45** | **Dragon King Awakening** | `P4: Breaker / Status Infliction` | `Skill` / `None` | `35 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon King Awakening` (`#443`) | Kebangkitan raja langit: Kecepatan (AGI) +40% dan Critical +30%. |
 
 ---
 

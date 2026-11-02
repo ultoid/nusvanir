@@ -27,18 +27,20 @@ Kesatria suci yang memadukan kekuatan senjata dengan keyakinan, sumpah, dan perl
 | **Promosi Dari** | `Knight` |
 | **Promosi Lanjutan** | `Death Knight, Holy Knight` |
 | **Peran Utama** | `Holy Guardian & Defensive Fortress` |
-| **Pertumbuhan Stat Alami** | `+2 VIT, +1 STR, +1 INT, +1 DEX` per Job Level |
+| **Pertumbuhan Stat Alami** | `+1.8 VIT, +1.4 STR, +1.0 INT` per Job Level |
 
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
-### A. 6 Base Stats (Atribut Dasar Kelas)
-| STR | INT | DEX | LUK | AGI | VIT |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **38** | **18** | **18** | **12** | **16** | **55** |
+### A. Class Stat Aptitude Rating & 6 Base Stats (Skala 1 – 10)
+| Parameter | STR | INT | DEX | LUK | AGI | VIT |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Stat Aptitude (1–10)** | **7** | **5** | **4** | **3** | **3** | **9** |
+| **Grade Evaluasi** | **Grade B** | **Grade C** | **Grade C** | **Grade D** | **Grade D** | **Grade A** |
+| **Growth Rate Alami** | `+1.4/Lv` | `+1.0/Lv` | `+0.8/Lv` | `+0.6/Lv` | `+0.6/Lv` | `+1.8/Lv` |
 
-* **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+2 VIT, +1 STR, +1 INT, +1 DEX`
-* **Kurva EXP Kelas:** `Tier 4` *(Batas Maksimum: Lv. 50)*
+* **Fokus Pertumbuhan Stat Alami:** `+1.8 VIT, +1.4 STR, +1.0 INT`
+* **Kurva EXP & Batas Level:** `Tier 4` *(Batas Maksimum: Lv. 50)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
 *Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
@@ -46,27 +48,27 @@ Kesatria suci yang memadukan kekuatan senjata dengan keyakinan, sumpah, dan perl
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
 | :--- | :---: | :--- |
-| **Max HP** | `1065` | `Base 50 + (VIT 55 * 15) + (STR 38 * 5)` |
-| **Max MP** | `164` | `Base 20 + (INT 18 * 8)` |
-| **Max SP** | `371` | `Base 20 + (VIT 55 * 5) + (STR 38 * 2)` *(Preserved antar battle)* |
-| **ATK** | `85` | `(STR 38 * 2) + (DEX 18 * 0.5)` |
-| **DEF** | `106` | `Base 5 + (VIT 55 * 1.5) + (STR 38 * 0.5)` |
-| **MAT** | `38` | `Base 2 + (INT 18 * 2)` |
-| **MDF** | `70` | `Base 5 + (INT 18 * 1.2) + (VIT 55 * 0.8)` |
-| **Action Speed** | `29` | `Base 5 + (AGI 16 * 1.5)` |
+| **Max HP** | `220` | `Base 50 + (VIT 9 * 15) + (STR 7 * 5)` |
+| **Max MP** | `60` | `Base 20 + (INT 5 * 8)` |
+| **Max SP** | `79` | `Base 20 + (VIT 9 * 5) + (STR 7 * 2)` *(Preserved antar battle)* |
+| **ATK** | `16` | `(STR 7 * 2) + (DEX 4 * 0.5)` |
+| **DEF** | `21` | `Base 5 + (VIT 9 * 1.5) + (STR 7 * 0.5)` |
+| **MAT** | `12` | `Base 2 + (INT 5 * 2)` |
+| **MDF** | `18` | `Base 5 + (INT 5 * 1.2) + (VIT 9 * 0.8)` |
+| **Action Speed** | `9` | `Base 5 + (AGI 3 * 1.5)` |
 
 #### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `88.6%` | `85% + (DEX 18 * 0.2%)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `5.8%` | `2% + (AGI 16 * 0.2%) + (LUK 12 * 0.05%)` |
-| **Critical Rate (CRI)** | `7.8%` | `3% + (DEX 18 * 0.2%) + (LUK 12 * 0.1%)` |
-| **Critical Evasion (CEV)** | `7.3%` | `(LUK 12 * 0.15%) + (VIT 55 * 0.1%)` |
-| **Critical Damage (CDMG)** | `165.0%` | `150% + (STR 38 * 0.3%) + (DEX 18 * 0.2%)` |
-| **Guard Efficiency (GRD)** | `127.5%` | `100% + (VIT 55 * 0.5%)` |
-| **HP Regen / Turn (HRG)** | `1.65%` | `VIT 55 * 0.03%` |
-| **MP Regen / Turn (MRG)** | `0.54%` | `INT 18 * 0.03%` |
-| **SP Regen / Turn (TRG)** | `4.74%` | `3% + (AGI 16 * 0.04%) + (VIT 55 * 0.02%)` |
+| **Hit Rate (HIT)** | `85.8%` | `85% + (DEX 4 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `2.8%` | `2% + (AGI 3 * 0.2%) + (LUK 3 * 0.05%)` |
+| **Critical Rate (CRI)** | `4.1%` | `3% + (DEX 4 * 0.2%) + (LUK 3 * 0.1%)` |
+| **Critical Evasion (CEV)** | `1.4%` | `(LUK 3 * 0.15%) + (VIT 9 * 0.1%)` |
+| **Critical Damage (CDMG)** | `152.9%` | `150% + (STR 7 * 0.3%) + (DEX 4 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `104.5%` | `100% + (VIT 9 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.27%` | `VIT 9 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `0.15%` | `INT 5 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `3.30%` | `3% + (AGI 3 * 0.04%) + (VIT 9 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
 * **Senjata yang Dapat Digunakan:** `Sword`

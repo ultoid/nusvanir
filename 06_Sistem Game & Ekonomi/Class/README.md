@@ -129,66 +129,66 @@ graph TD
 ### 🛡️ Cabang Jalur Fisik (16 Kelas)
 | Tier | CID | Nama Kelas | Promosi Dari | Promosi Lanjutan | Level Cap | Peran & Karakteristik | Pertumbuhan Stat | Senjata Utama | Tautan Berkas |
 | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| **T1** | `#1` | **Fighter** | — | Warrior, Squire, Brawler | Lv. 10 | Petarung Melee Serbaguna | `+2 STR, +1 VIT` | Sword, Long Sword | [Fighter](01_Jalur_Fisik/01_Fighter.md) |
-| **T2** | `#2` | **Warrior** | Fighter | Mercenary | Lv. 30 | Bruiser & Offense Frontliner | `+2 STR, +1 VIT` | Long Sword, Sword | [Warrior](01_Jalur_Fisik/02_Warrior.md) |
-| **T2** | `#3` | **Squire** | Fighter | Knight | Lv. 30 | Shield Tank & Protector | `+2 VIT, +1 STR` | Sword, Spear | [Squire](01_Jalur_Fisik/03_Squire.md) |
-| **T2** | `#4` | **Brawler** | Fighter | Martial Artist | Lv. 30 | Combo Striker & Dodge Fighter | `+1 STR, +1 AGI, +1 DEX` | Gloves, Spear | [Brawler](01_Jalur_Fisik/04_Brawler.md) |
-| **T3** | `#5` | **Mercenary** | Warrior | Champion | Lv. 40 | Heavy Aggressive Bruiser | `+2 STR, +1 VIT, +1 DEX` | Long Sword, Axe | [Mercenary](01_Jalur_Fisik/05_Mercenary.md) |
-| **T3** | `#6` | **Knight** | Squire | Dragoon, Paladin | Lv. 40 | Fortress Defender & Counter Protector | `+2 VIT, +1 STR, +1 DEX` | Sword | [Knight](01_Jalur_Fisik/06_Knight.md) |
-| **T3** | `#7` | **Martial Artist** | Brawler | Monk | Lv. 40 | Chi Master & Fast Evasion Striker | `+2 AGI, +1 STR, +1 DEX` | Gloves, Spear | [Martial Artist](01_Jalur_Fisik/07_Martial_Artist.md) |
-| **T4** | `#8` | **Champion** | Mercenary | Berserker | Lv. 50 | Offensive Juggernaut Tank | `+2 VIT, +2 STR, +1 DEX` | Sword, Axe | [Champion](01_Jalur_Fisik/08_Champion.md) |
-| **T4** | `#9` | **Dragoon** | Knight | Sky Sovereign | Lv. 50 | Aerial Dragoon & High-Mobility Boss Killer | `+2 STR, +2 AGI, +1 DEX` | Spear | [Dragoon](01_Jalur_Fisik/09_Dragoon.md) |
-| **T4** | `#10` | **Paladin** | Knight | Death Knight, Holy Knight | Lv. 50 | Holy Guardian & Defensive Fortress | `+2 VIT, +1 STR, +1 INT, +1 DEX` | Sword | [Paladin](01_Jalur_Fisik/10_Paladin.md) |
-| **T4** | `#11` | **Monk** | Martial Artist | Brahma | Lv. 50 | Asura Chi Burst & Evasion Master | `+2 AGI, +1 STR, +1 INT, +1 DEX` | Gloves, Spear | [Monk](01_Jalur_Fisik/11_Monk.md) |
-| **T5** | `#12` | **Berserker** | Champion | — | Lv. 60 | Rage Berserker & World-Breaker Bruiser | `+3 STR, +2 VIT` | Axe, Long Sword | [Berserker](01_Jalur_Fisik/12_Berserker.md) |
-| **T5** | `#13` | **Death Knight** | Paladin | — | Lv. 60 | Dark Bastion & Soul Siphon Dread Knight | `+2 VIT, +2 STR, +1 INT` | Sword, Long Sword | [Death Knight](01_Jalur_Fisik/13_Death_Knight.md) |
-| **T5** | `#14` | **Holy Knight** | Paladin | — | Lv. 60 | Sanctuary Avatar & Immortal Holy Vanguard | `+2 VIT, +2 INT, +1 STR` | Sword | [Holy Knight](01_Jalur_Fisik/14_Holy_Knight.md) |
-| **T5** | `#15` | **Brahma** | Monk | — | Lv. 60 | Supreme Chi Incarnate & Meridian Annihilator | `+3 AGI, +1 STR, +1 DEX` | Spear, Gloves | [Brahma](01_Jalur_Fisik/15_Brahma.md) |
-| **T5** | `#16` | **Sky Sovereign** | Dragoon | — | Lv. 60 | Sky Conqueror & Celestial Skystrike Sovereign | `+3 STR, +2 AGI` | Spear | [Sky Sovereign](01_Jalur_Fisik/16_Sky_Sovereign.md) |
+| **T1** | `#1` | **Fighter** | — | Warrior, Squire, Brawler | Lv. 10 | Petarung Melee Serbaguna | `+0.8 STR, +0.6 VIT` | Sword, Long Sword | [Fighter](01_Jalur_Fisik/01_Fighter.md) |
+| **T2** | `#2` | **Warrior** | Fighter | Mercenary | Lv. 30 | Bruiser & Offense Frontliner | `+1.2 STR, +1.0 VIT` | Long Sword, Sword | [Warrior](01_Jalur_Fisik/02_Warrior.md) |
+| **T2** | `#3` | **Squire** | Fighter | Knight | Lv. 30 | Shield Tank & Protector | `+1.2 VIT, +0.8 STR` | Sword, Spear | [Squire](01_Jalur_Fisik/03_Squire.md) |
+| **T2** | `#4` | **Brawler** | Fighter | Martial Artist | Lv. 30 | Combo Striker & Dodge Fighter | `+1.0 STR, +1.0 AGI` | Gloves, Spear | [Brawler](01_Jalur_Fisik/04_Brawler.md) |
+| **T3** | `#5` | **Mercenary** | Warrior | Champion | Lv. 40 | Heavy Aggressive Bruiser | `+1.6 STR, +1.2 VIT` | Long Sword, Axe | [Mercenary](01_Jalur_Fisik/05_Mercenary.md) |
+| **T3** | `#6` | **Knight** | Squire | Dragoon, Paladin | Lv. 40 | Fortress Defender & Counter Protector | `+1.6 VIT, +1.2 STR` | Sword | [Knight](01_Jalur_Fisik/06_Knight.md) |
+| **T3** | `#7` | **Martial Artist** | Brawler | Monk | Lv. 40 | Chi Master & Fast Evasion Striker | `+1.4 AGI, +1.4 STR` | Gloves, Spear | [Martial Artist](01_Jalur_Fisik/07_Martial_Artist.md) |
+| **T4** | `#8` | **Champion** | Mercenary | Berserker | Lv. 50 | Offensive Juggernaut Tank | `+1.8 STR, +1.6 VIT` | Sword, Axe | [Champion](01_Jalur_Fisik/08_Champion.md) |
+| **T4** | `#9` | **Dragoon** | Knight | Sky Sovereign | Lv. 50 | Aerial Dragoon & High-Mobility Boss Killer | `+1.8 STR, +1.6 AGI` | Spear | [Dragoon](01_Jalur_Fisik/09_Dragoon.md) |
+| **T4** | `#10` | **Paladin** | Knight | Death Knight, Holy Knight | Lv. 50 | Holy Guardian & Defensive Fortress | `+1.8 VIT, +1.4 STR, +1.0 INT` | Sword | [Paladin](01_Jalur_Fisik/10_Paladin.md) |
+| **T4** | `#11` | **Monk** | Martial Artist | Brahma | Lv. 50 | Asura Chi Burst & Evasion Master | `+1.8 AGI, +1.6 STR` | Gloves, Spear | [Monk](01_Jalur_Fisik/11_Monk.md) |
+| **T5** | `#12` | **Berserker** | Champion | — | Lv. 60 | Rage Berserker & World-Breaker Bruiser | `+2.0 STR, +1.6 VIT` | Axe, Long Sword | [Berserker](01_Jalur_Fisik/12_Berserker.md) |
+| **T5** | `#13` | **Death Knight** | Paladin | — | Lv. 60 | Dark Bastion & Soul Siphon Dread Knight | `+2.0 VIT, +1.6 STR, +1.2 INT` | Sword, Long Sword | [Death Knight](01_Jalur_Fisik/13_Death_Knight.md) |
+| **T5** | `#14` | **Holy Knight** | Paladin | — | Lv. 60 | Sanctuary Avatar & Immortal Holy Vanguard | `+2.0 VIT, +1.6 INT, +1.4 STR` | Sword | [Holy Knight](01_Jalur_Fisik/14_Holy_Knight.md) |
+| **T5** | `#15` | **Brahma** | Monk | — | Lv. 60 | Supreme Chi Incarnate & Meridian Annihilator | `+2.0 AGI, +1.6 STR, +1.2 DEX` | Spear, Gloves | [Brahma](01_Jalur_Fisik/15_Brahma.md) |
+| **T5** | `#16` | **Sky Sovereign** | Dragoon | — | Lv. 60 | Sky Conqueror & Celestial Skystrike Sovereign | `+2.0 STR, +1.8 AGI` | Spear | [Sky Sovereign](01_Jalur_Fisik/16_Sky_Sovereign.md) |
 
 
 ### 🔮 Cabang Jalur Sihir (21 Kelas)
 | Tier | CID | Nama Kelas | Promosi Dari | Promosi Lanjutan | Level Cap | Peran & Karakteristik | Pertumbuhan Stat | Senjata Utama | Tautan Berkas |
 | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| **T1** | `#17` | **Apprentice** | — | Magician, Acolyte, Occultist | Lv. 10 | Inisiat Sihir Arcane Pemula | `+2 INT, +1 DEX` | Staff, Rune | [Apprentice](02_Jalur_Sihir/01_Apprentice.md) |
-| **T2** | `#18` | **Magician** | Apprentice | Mage | Lv. 30 | Multi-Elemental Caster | `+2 INT, +1 DEX` | Staff, Rune | [Magician](02_Jalur_Sihir/02_Magician.md) |
-| **T2** | `#19` | **Acolyte** | Apprentice | Cleric | Lv. 30 | Healer & Holy Blessing Support | `+2 INT, +1 VIT` | Staff, Rune | [Acolyte](02_Jalur_Sihir/03_Acolyte.md) |
-| **T2** | `#20` | **Occultist** | Apprentice | Cultist | Lv. 30 | Dark Hexer & Siphon Caster | `+2 INT, +1 LUK` | Staff, Rune | [Occultist](02_Jalur_Sihir/04_Occultist.md) |
-| **T3** | `#21` | **Mage** | Magician | Elementalist - Pyromancer, Elementalist - Hydromancer, Elementalist - Geomancer, Elementalist - Aeromancer, Elementalist - Electromancer, Elementalist - Cryomancer, Elementalist - Ferromancer, Elementalist - Echomancer, Archmage, Dragon Aspect | Lv. 40 | Master Elemental Specialist | `+2 INT, +1 DEX, +1 VIT` | Staff, Rune | [Mage](02_Jalur_Sihir/05_Mage.md) |
-| **T3** | `#22` | **Cleric** | Acolyte | Priest, Shaman | Lv. 40 | Party Sustain & Cleanse Healer | `+2 INT, +1 VIT, +1 LUK` | Staff, Rune | [Cleric](02_Jalur_Sihir/06_Cleric.md) |
-| **T3** | `#23` | **Cultist** | Occultist | Necromancer | Lv. 40 | Soul Sacrifice & Minion Summoner | `+2 INT, +1 LUK, +1 VIT` | Staff, Rune | [Cultist](02_Jalur_Sihir/07_Cultist.md) |
-| **T4** | `#24` | **Elementalist - Pyromancer** | Mage | — | Lv. 50 | Fire Burst & Burn Specialist | `+3 INT, +1 DEX, +1 VIT` | Staff, Rune | [Elementalist - Pyromancer](02_Jalur_Sihir/10_Elementalist_Pyromancer.md) |
-| **T4** | `#25` | **Elementalist - Hydromancer** | Mage | — | Lv. 50 | Water Control & Sustain Caster | `+3 INT, +1 VIT, +1 DEX` | Staff, Rune | [Elementalist - Hydromancer](02_Jalur_Sihir/11_Elementalist_Hydromancer.md) |
-| **T4** | `#26` | **Elementalist - Geomancer** | Mage | — | Lv. 50 | Earth Barrier & Fortification Caster | `+2 INT, +2 VIT, +1 STR` | Staff, Rune | [Elementalist - Geomancer](02_Jalur_Sihir/12_Elementalist_Geomancer.md) |
-| **T4** | `#27` | **Elementalist - Aeromancer** | Mage | — | Lv. 50 | Wind Mobility & Swift Gale Caster | `+3 INT, +2 AGI` | Staff, Rune | [Elementalist - Aeromancer](02_Jalur_Sihir/13_Elementalist_Aeromancer.md) |
-| **T4** | `#28` | **Elementalist - Electromancer** | Mage | — | Lv. 50 | Lightning Shock & Voltage Burst Caster | `+3 INT, +1 AGI, +1 DEX` | Staff, Rune | [Elementalist - Electromancer](02_Jalur_Sihir/14_Elementalist_Electromancer.md) |
-| **T4** | `#29` | **Elementalist - Cryomancer** | Mage | — | Lv. 50 | Ice Freeze & CC Specialist Caster | `+3 INT, +1 VIT, +1 DEX` | Staff, Rune | [Elementalist - Cryomancer](02_Jalur_Sihir/15_Elementalist_Cryomancer.md) |
-| **T4** | `#30` | **Elementalist - Ferromancer** | Mage | — | Lv. 50 | Metal Shard & Armored Battle Caster | `+2 INT, +2 VIT, +1 STR` | Staff, Rune | [Elementalist - Ferromancer](02_Jalur_Sihir/16_Elementalist_Ferromancer.md) |
-| **T4** | `#31` | **Elementalist - Echomancer** | Mage | — | Lv. 50 | Sonic Vibration & Silence Disruption Caster | `+3 INT, +1 DEX, +1 AGI` | Staff, Rune | [Elementalist - Echomancer](02_Jalur_Sihir/17_Elementalist_Echomancer.md) |
-| **T4** | `#32` | **Priest** | Cleric | High Priest | Lv. 50 | High Priest of Sanctuary & Rebirth Healer | `+2 INT, +2 VIT, +1 LUK` | Staff, Rune | [Priest](02_Jalur_Sihir/08_Priest.md) |
-| **T4** | `#33` | **Necromancer** | Cultist | Warlock | Lv. 50 | Undead Commander & Corpse Explosion Necromancer | `+2 INT, +2 LUK, +1 VIT` | Staff, Rune | [Necromancer](02_Jalur_Sihir/09_Necromancer.md) |
-| **T5** | `#34` | **Archmage** | Mage | Chronomancer | Lv. 60 | Grand Elemental Archmage & Meteor Cataclysm | `+4 INT, +1 DEX` | Staff, Rune | [Archmage](02_Jalur_Sihir/18_Archmage.md) |
-| **T5** | `#35` | **High Priest** | Priest | — | Lv. 60 | Supreme Miracle & Divine Rebirth High Priest | `+3 INT, +2 VIT` | Staff, Rune | [High Priest](02_Jalur_Sihir/19_High_Priest.md) |
-| **T5** | `#36` | **Warlock** | Necromancer | Void Incarnate | Lv. 60 | Netherworld Void Singularity Warlock | `+3 INT, +2 LUK` | Staff, Rune | [Warlock](02_Jalur_Sihir/20_Warlock.md) |
-| **T5** | `#37` | **Shaman** | Cleric | — | Lv. 60 | Ancestral Totem & Primal Spirit Shaman | `+2 INT, +2 VIT, +1 LUK` | Rune, Staff | [Shaman](02_Jalur_Sihir/21_Shaman.md) |
-| **T5** | `#38` | **Dragon Aspect** | Mage | — | Lv. 60 | Primordial Dragon Awakening & Breath Aspect | `+3 INT, +1 STR, +1 VIT` | Staff, Rune | [Dragon Aspect](02_Jalur_Sihir/22_Dragon_Aspect.md) |
-| **T6** | `#49` | **Chronomancer** | Archmage | — | Lv. 70 | Time Distortion & Chronos Apocalypse Master | `+4 INT, +2 AGI, +1 DEX` | Staff, Rune | [Chronomancer](02_Jalur_Sihir/23_Chronomancer.md) |
-| **T6** | `#50` | **Void Incarnate** | Warlock | — | Lv. 70 | Void Incarnate & Absolute Matter Annihilator | `+4 INT, +2 LUK, +1 VIT` | Rune, Staff | [Void Incarnate](02_Jalur_Sihir/24_Void_Incarnate.md) |
+| **T1** | `#17` | **Apprentice** | — | Magician, Acolyte, Occultist | Lv. 10 | Inisiat Sihir Arcane Pemula | `+0.8 INT, +0.6 DEX` | Staff, Rune | [Apprentice](02_Jalur_Sihir/01_Apprentice.md) |
+| **T2** | `#18` | **Magician** | Apprentice | Mage | Lv. 30 | Multi-Elemental Caster | `+1.2 INT, +0.8 DEX` | Staff, Rune | [Magician](02_Jalur_Sihir/02_Magician.md) |
+| **T2** | `#19` | **Acolyte** | Apprentice | Cleric | Lv. 30 | Healer & Holy Blessing Support | `+1.0 INT, +1.0 VIT` | Staff, Rune | [Acolyte](02_Jalur_Sihir/03_Acolyte.md) |
+| **T2** | `#20` | **Occultist** | Apprentice | Cultist | Lv. 30 | Dark Hexer & Siphon Caster | `+1.0 INT, +1.0 LUK` | Staff, Rune | [Occultist](02_Jalur_Sihir/04_Occultist.md) |
+| **T3** | `#21` | **Mage** | Magician | Elementalist - Pyromancer, Elementalist - Hydromancer, Elementalist - Geomancer, Elementalist - Aeromancer, Elementalist - Electromancer, Elementalist - Cryomancer, Elementalist - Ferromancer, Elementalist - Echomancer, Archmage, Dragon Aspect | Lv. 40 | Master Elemental Specialist | `+1.6 INT, +1.0 DEX` | Staff, Rune | [Mage](02_Jalur_Sihir/05_Mage.md) |
+| **T3** | `#22` | **Cleric** | Acolyte | Priest, Shaman | Lv. 40 | Party Sustain & Cleanse Healer | `+1.4 INT, +1.4 VIT` | Staff, Rune | [Cleric](02_Jalur_Sihir/06_Cleric.md) |
+| **T3** | `#23` | **Cultist** | Occultist | Necromancer | Lv. 40 | Soul Sacrifice & Minion Summoner | `+1.4 INT, +1.4 LUK` | Staff, Rune | [Cultist](02_Jalur_Sihir/07_Cultist.md) |
+| **T4** | `#24` | **Elementalist - Pyromancer** | Mage | — | Lv. 50 | Fire Burst & Burn Specialist | `+1.8 INT, +1.2 DEX` | Staff, Rune | [Elementalist - Pyromancer](02_Jalur_Sihir/10_Elementalist_Pyromancer.md) |
+| **T4** | `#25` | **Elementalist - Hydromancer** | Mage | — | Lv. 50 | Water Control & Sustain Caster | `+1.8 INT, +1.4 VIT` | Staff, Rune | [Elementalist - Hydromancer](02_Jalur_Sihir/11_Elementalist_Hydromancer.md) |
+| **T4** | `#26` | **Elementalist - Geomancer** | Mage | — | Lv. 50 | Earth Barrier & Fortification Caster | `+1.6 INT, +1.6 VIT` | Staff, Rune | [Elementalist - Geomancer](02_Jalur_Sihir/12_Elementalist_Geomancer.md) |
+| **T4** | `#27` | **Elementalist - Aeromancer** | Mage | — | Lv. 50 | Wind Mobility & Swift Gale Caster | `+1.8 INT, +1.6 AGI` | Staff, Rune | [Elementalist - Aeromancer](02_Jalur_Sihir/13_Elementalist_Aeromancer.md) |
+| **T4** | `#28` | **Elementalist - Electromancer** | Mage | — | Lv. 50 | Lightning Shock & Voltage Burst Caster | `+1.8 INT, +1.4 DEX` | Staff, Rune | [Elementalist - Electromancer](02_Jalur_Sihir/14_Elementalist_Electromancer.md) |
+| **T4** | `#29` | **Elementalist - Cryomancer** | Mage | — | Lv. 50 | Ice Freeze & CC Specialist Caster | `+1.8 INT, +1.4 VIT` | Staff, Rune | [Elementalist - Cryomancer](02_Jalur_Sihir/15_Elementalist_Cryomancer.md) |
+| **T4** | `#30` | **Elementalist - Ferromancer** | Mage | — | Lv. 50 | Metal Shard & Armored Battle Caster | `+1.6 INT, +1.6 VIT, +1.2 STR` | Staff, Rune | [Elementalist - Ferromancer](02_Jalur_Sihir/16_Elementalist_Ferromancer.md) |
+| **T4** | `#31` | **Elementalist - Echomancer** | Mage | — | Lv. 50 | Sonic Vibration & Silence Disruption Caster | `+1.8 INT, +1.2 DEX, +1.2 AGI` | Staff, Rune | [Elementalist - Echomancer](02_Jalur_Sihir/17_Elementalist_Echomancer.md) |
+| **T4** | `#32` | **Priest** | Cleric | High Priest | Lv. 50 | High Priest of Sanctuary & Rebirth Healer | `+1.6 INT, +1.6 VIT, +1.0 LUK` | Staff, Rune | [Priest](02_Jalur_Sihir/08_Priest.md) |
+| **T4** | `#33` | **Necromancer** | Cultist | Warlock | Lv. 50 | Undead Commander & Corpse Explosion Necromancer | `+1.8 INT, +1.6 LUK` | Staff, Rune | [Necromancer](02_Jalur_Sihir/09_Necromancer.md) |
+| **T5** | `#34` | **Archmage** | Mage | Chronomancer | Lv. 60 | Grand Elemental Archmage & Meteor Cataclysm | `+2.0 INT, +1.4 DEX` | Staff, Rune | [Archmage](02_Jalur_Sihir/18_Archmage.md) |
+| **T5** | `#35` | **High Priest** | Priest | — | Lv. 60 | Supreme Miracle & Divine Rebirth High Priest | `+2.0 VIT, +1.8 INT` | Staff, Rune | [High Priest](02_Jalur_Sihir/19_High_Priest.md) |
+| **T5** | `#36` | **Warlock** | Necromancer | Void Incarnate | Lv. 60 | Netherworld Void Singularity Warlock | `+2.0 INT, +1.6 LUK` | Staff, Rune | [Warlock](02_Jalur_Sihir/20_Warlock.md) |
+| **T5** | `#37` | **Shaman** | Cleric | — | Lv. 60 | Ancestral Totem & Primal Spirit Shaman | `+1.8 INT, +1.6 VIT, +1.4 LUK` | Rune, Staff | [Shaman](02_Jalur_Sihir/21_Shaman.md) |
+| **T5** | `#38` | **Dragon Aspect** | Mage | — | Lv. 60 | Primordial Dragon Awakening & Breath Aspect | `+1.8 INT, +1.6 STR, +1.6 VIT` | Staff, Rune | [Dragon Aspect](02_Jalur_Sihir/22_Dragon_Aspect.md) |
+| **T6** | `#49` | **Chronomancer** | Archmage | — | Lv. 70 | Time Distortion & Chronos Apocalypse Master | `+2.0 INT, +2.0 AGI, +1.6 DEX` | Staff, Rune | [Chronomancer](02_Jalur_Sihir/23_Chronomancer.md) |
+| **T6** | `#50` | **Void Incarnate** | Warlock | — | Lv. 70 | Void Incarnate & Absolute Matter Annihilator | `+2.0 INT, +2.0 LUK, +1.6 VIT` | Rune, Staff | [Void Incarnate](02_Jalur_Sihir/24_Void_Incarnate.md) |
 
 
 ### 🏹 Cabang Jalur Lincah (13 Kelas)
 | Tier | CID | Nama Kelas | Promosi Dari | Promosi Lanjutan | Level Cap | Peran & Karakteristik | Pertumbuhan Stat | Senjata Utama | Tautan Berkas |
 | :---: | :---: | :--- | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| **T1** | `#39` | **Scout** | — | Archer, Thief | Lv. 10 | Pengintai Alam & Penjelajah Cepat | `+1 DEX, +1 AGI, +1 LUK` | Long Bow, Crossbow | [Scout](03_Jalur_Lincah/01_Scout.md) |
-| **T2** | `#40` | **Archer** | Scout | Ranger | Lv. 30 | Precision Long-Range Marksman | `+2 DEX, +1 AGI` | Long Bow, Crossbow | [Archer](03_Jalur_Lincah/02_Archer.md) |
-| **T2** | `#41` | **Thief** | Scout | Rogue | Lv. 30 | Stealth Infiltrator & Resource Stealer | `+2 AGI, +1 DEX` | Dagger | [Thief](03_Jalur_Lincah/03_Thief.md) |
-| **T3** | `#42` | **Ranger** | Archer | Sniper, Beastmaster | Lv. 40 | Wilderness Survival & Trap Specialist | `+2 DEX, +1 AGI, +1 VIT` | Long Bow, Crossbow | [Ranger](03_Jalur_Lincah/04_Ranger.md) |
-| **T3** | `#43` | **Rogue** | Thief | Assassin | Lv. 40 | Shadow Bleed & Evasive Dual Striker | `+2 AGI, +1 DEX, +1 LUK` | Dagger | [Rogue](03_Jalur_Lincah/05_Rogue.md) |
-| **T4** | `#44` | **Sniper** | Ranger | Windrunner | Lv. 50 | Ballista Sniper & Critical Executioner | `+3 DEX, +1 AGI, +1 LUK` | Long Bow, Crossbow | [Sniper](03_Jalur_Lincah/06_Sniper.md) |
-| **T4** | `#45` | **Assassin** | Rogue | Shadow Walker | Lv. 50 | Lethal Shadow & Poison Assassin | `+2 AGI, +2 DEX, +1 LUK` | Dagger | [Assassin](03_Jalur_Lincah/07_Assassin.md) |
-| **T5** | `#46` | **Beastmaster** | Ranger | — | Lv. 60 | Behemoth Commander & Primordial Beastmaster | `+2 DEX, +2 VIT, +1 AGI` | Long Bow | [Beastmaster](03_Jalur_Lincah/08_Beastmaster.md) |
-| **T5** | `#47` | **Shadow Walker** | Assassin | — | Lv. 60 | Thousand Blades & Eclipse Shadow Walker | `+3 AGI, +2 DEX` | Dagger | [Shadow Walker](03_Jalur_Lincah/09_Shadow_Walker.md) |
-| **T5** | `#48` | **Windrunner** | Sniper | — | Lv. 60 | Sonic Tempest & Celestial Windrunner | `+3 DEX, +2 AGI` | Crossbow, Dagger | [Windrunner](03_Jalur_Lincah/10_Windrunner.md) |
+| **T1** | `#39` | **Scout** | — | Archer, Thief | Lv. 10 | Pengintai Alam & Penjelajah Cepat | `+0.8 DEX, +0.8 AGI` | Long Bow, Crossbow | [Scout](03_Jalur_Lincah/01_Scout.md) |
+| **T2** | `#40` | **Archer** | Scout | Ranger | Lv. 30 | Precision Long-Range Marksman | `+1.2 DEX, +0.8 AGI` | Long Bow, Crossbow | [Archer](03_Jalur_Lincah/02_Archer.md) |
+| **T2** | `#41` | **Thief** | Scout | Rogue | Lv. 30 | Stealth Infiltrator & Resource Stealer | `+1.2 AGI, +0.8 DEX, +0.8 LUK` | Dagger | [Thief](03_Jalur_Lincah/03_Thief.md) |
+| **T3** | `#42` | **Ranger** | Archer | Sniper, Beastmaster | Lv. 40 | Wilderness Survival & Trap Specialist | `+1.6 DEX, +1.2 AGI` | Long Bow, Crossbow | [Ranger](03_Jalur_Lincah/04_Ranger.md) |
+| **T3** | `#43` | **Rogue** | Thief | Assassin | Lv. 40 | Shadow Bleed & Evasive Dual Striker | `+1.6 AGI, +1.2 DEX, +1.0 LUK` | Dagger | [Rogue](03_Jalur_Lincah/05_Rogue.md) |
+| **T4** | `#44` | **Sniper** | Ranger | Windrunner | Lv. 50 | Ballista Sniper & Critical Executioner | `+1.8 DEX, +1.4 AGI, +1.2 LUK` | Long Bow, Crossbow | [Sniper](03_Jalur_Lincah/06_Sniper.md) |
+| **T4** | `#45` | **Assassin** | Rogue | Shadow Walker | Lv. 50 | Lethal Shadow & Poison Assassin | `+1.8 AGI, +1.6 DEX, +1.2 LUK` | Dagger | [Assassin](03_Jalur_Lincah/07_Assassin.md) |
+| **T5** | `#46` | **Beastmaster** | Ranger | — | Lv. 60 | Behemoth Commander & Primordial Beastmaster | `+1.8 DEX, +1.8 VIT, +1.4 STR` | Long Bow | [Beastmaster](03_Jalur_Lincah/08_Beastmaster.md) |
+| **T5** | `#47` | **Shadow Walker** | Assassin | — | Lv. 60 | Thousand Blades & Eclipse Shadow Walker | `+2.0 AGI, +1.6 DEX, +1.4 LUK` | Dagger | [Shadow Walker](03_Jalur_Lincah/09_Shadow_Walker.md) |
+| **T5** | `#48` | **Windrunner** | Sniper | — | Lv. 60 | Sonic Tempest & Celestial Windrunner | `+2.0 DEX, +1.8 AGI` | Crossbow, Dagger | [Windrunner](03_Jalur_Lincah/10_Windrunner.md) |
 
 
 ---
@@ -200,7 +200,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 ### 🛡️ Movepool Jalur Fisik (Fighter Lineage - 16 Kelas)
 
 #### 🔹 CID 1: Fighter (Tier 1 | Level Cap: 10)
-> **Peran:** Petarung Melee Serbaguna | **Stat Growth:** `+2 STR, +1 VIT` | **Berkas Dokumen:** [01_Fighter.md](01_Jalur_Fisik/01_Fighter.md)
+> **Peran:** Petarung Melee Serbaguna | **Stat Growth:** `+0.8 STR, +0.6 VIT` | **Berkas Dokumen:** [01_Fighter.md](01_Jalur_Fisik/01_Fighter.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -211,7 +211,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 2: Warrior (Tier 2 | Level Cap: 30)
-> **Peran:** Bruiser & Offense Frontliner | **Stat Growth:** `+2 STR, +1 VIT` | **Berkas Dokumen:** [02_Warrior.md](01_Jalur_Fisik/02_Warrior.md)
+> **Peran:** Bruiser & Offense Frontliner | **Stat Growth:** `+1.2 STR, +1.0 VIT` | **Berkas Dokumen:** [02_Warrior.md](01_Jalur_Fisik/02_Warrior.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -222,7 +222,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 3: Squire (Tier 2 | Level Cap: 30)
-> **Peran:** Shield Tank & Protector | **Stat Growth:** `+2 VIT, +1 STR` | **Berkas Dokumen:** [03_Squire.md](01_Jalur_Fisik/03_Squire.md)
+> **Peran:** Shield Tank & Protector | **Stat Growth:** `+1.2 VIT, +0.8 STR` | **Berkas Dokumen:** [03_Squire.md](01_Jalur_Fisik/03_Squire.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -233,7 +233,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 4: Brawler (Tier 2 | Level Cap: 30)
-> **Peran:** Combo Striker & Dodge Fighter | **Stat Growth:** `+1 STR, +1 AGI, +1 DEX` | **Berkas Dokumen:** [04_Brawler.md](01_Jalur_Fisik/04_Brawler.md)
+> **Peran:** Combo Striker & Dodge Fighter | **Stat Growth:** `+1.0 STR, +1.0 AGI` | **Berkas Dokumen:** [04_Brawler.md](01_Jalur_Fisik/04_Brawler.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -244,7 +244,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 5: Mercenary (Tier 3 | Level Cap: 40)
-> **Peran:** Heavy Aggressive Bruiser | **Stat Growth:** `+2 STR, +1 VIT, +1 DEX` | **Berkas Dokumen:** [05_Mercenary.md](01_Jalur_Fisik/05_Mercenary.md)
+> **Peran:** Heavy Aggressive Bruiser | **Stat Growth:** `+1.6 STR, +1.2 VIT` | **Berkas Dokumen:** [05_Mercenary.md](01_Jalur_Fisik/05_Mercenary.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -255,7 +255,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 6: Knight (Tier 3 | Level Cap: 40)
-> **Peran:** Fortress Defender & Counter Protector | **Stat Growth:** `+2 VIT, +1 STR, +1 DEX` | **Berkas Dokumen:** [06_Knight.md](01_Jalur_Fisik/06_Knight.md)
+> **Peran:** Fortress Defender & Counter Protector | **Stat Growth:** `+1.6 VIT, +1.2 STR` | **Berkas Dokumen:** [06_Knight.md](01_Jalur_Fisik/06_Knight.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -266,7 +266,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 7: Martial Artist (Tier 3 | Level Cap: 40)
-> **Peran:** Chi Master & Fast Evasion Striker | **Stat Growth:** `+2 AGI, +1 STR, +1 DEX` | **Berkas Dokumen:** [07_Martial_Artist.md](01_Jalur_Fisik/07_Martial_Artist.md)
+> **Peran:** Chi Master & Fast Evasion Striker | **Stat Growth:** `+1.4 AGI, +1.4 STR` | **Berkas Dokumen:** [07_Martial_Artist.md](01_Jalur_Fisik/07_Martial_Artist.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -277,7 +277,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 8: Champion (Tier 4 | Level Cap: 50)
-> **Peran:** Offensive Juggernaut Tank | **Stat Growth:** `+2 VIT, +2 STR, +1 DEX` | **Berkas Dokumen:** [08_Champion.md](01_Jalur_Fisik/08_Champion.md)
+> **Peran:** Offensive Juggernaut Tank | **Stat Growth:** `+1.8 STR, +1.6 VIT` | **Berkas Dokumen:** [08_Champion.md](01_Jalur_Fisik/08_Champion.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -289,7 +289,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 9: Dragoon (Tier 4 | Level Cap: 50)
-> **Peran:** Aerial Dragoon & High-Mobility Boss Killer | **Stat Growth:** `+2 STR, +2 AGI, +1 DEX` | **Berkas Dokumen:** [09_Dragoon.md](01_Jalur_Fisik/09_Dragoon.md)
+> **Peran:** Aerial Dragoon & High-Mobility Boss Killer | **Stat Growth:** `+1.8 STR, +1.6 AGI` | **Berkas Dokumen:** [09_Dragoon.md](01_Jalur_Fisik/09_Dragoon.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -301,7 +301,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 10: Paladin (Tier 4 | Level Cap: 50)
-> **Peran:** Holy Guardian & Defensive Fortress | **Stat Growth:** `+2 VIT, +1 STR, +1 INT, +1 DEX` | **Berkas Dokumen:** [10_Paladin.md](01_Jalur_Fisik/10_Paladin.md)
+> **Peran:** Holy Guardian & Defensive Fortress | **Stat Growth:** `+1.8 VIT, +1.4 STR, +1.0 INT` | **Berkas Dokumen:** [10_Paladin.md](01_Jalur_Fisik/10_Paladin.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -313,7 +313,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 11: Monk (Tier 4 | Level Cap: 50)
-> **Peran:** Asura Chi Burst & Evasion Master | **Stat Growth:** `+2 AGI, +1 STR, +1 INT, +1 DEX` | **Berkas Dokumen:** [11_Monk.md](01_Jalur_Fisik/11_Monk.md)
+> **Peran:** Asura Chi Burst & Evasion Master | **Stat Growth:** `+1.8 AGI, +1.6 STR` | **Berkas Dokumen:** [11_Monk.md](01_Jalur_Fisik/11_Monk.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -325,7 +325,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 12: Berserker (Tier 5 | Level Cap: 60)
-> **Peran:** Rage Berserker & World-Breaker Bruiser | **Stat Growth:** `+3 STR, +2 VIT` | **Berkas Dokumen:** [12_Berserker.md](01_Jalur_Fisik/12_Berserker.md)
+> **Peran:** Rage Berserker & World-Breaker Bruiser | **Stat Growth:** `+2.0 STR, +1.6 VIT` | **Berkas Dokumen:** [12_Berserker.md](01_Jalur_Fisik/12_Berserker.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -337,7 +337,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 13: Death Knight (Tier 5 | Level Cap: 60)
-> **Peran:** Dark Bastion & Soul Siphon Dread Knight | **Stat Growth:** `+2 VIT, +2 STR, +1 INT` | **Berkas Dokumen:** [13_Death_Knight.md](01_Jalur_Fisik/13_Death_Knight.md)
+> **Peran:** Dark Bastion & Soul Siphon Dread Knight | **Stat Growth:** `+2.0 VIT, +1.6 STR, +1.2 INT` | **Berkas Dokumen:** [13_Death_Knight.md](01_Jalur_Fisik/13_Death_Knight.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -349,7 +349,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 14: Holy Knight (Tier 5 | Level Cap: 60)
-> **Peran:** Sanctuary Avatar & Immortal Holy Vanguard | **Stat Growth:** `+2 VIT, +2 INT, +1 STR` | **Berkas Dokumen:** [14_Holy_Knight.md](01_Jalur_Fisik/14_Holy_Knight.md)
+> **Peran:** Sanctuary Avatar & Immortal Holy Vanguard | **Stat Growth:** `+2.0 VIT, +1.6 INT, +1.4 STR` | **Berkas Dokumen:** [14_Holy_Knight.md](01_Jalur_Fisik/14_Holy_Knight.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -361,7 +361,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 15: Brahma (Tier 5 | Level Cap: 60)
-> **Peran:** Supreme Chi Incarnate & Meridian Annihilator | **Stat Growth:** `+3 AGI, +1 STR, +1 DEX` | **Berkas Dokumen:** [15_Brahma.md](01_Jalur_Fisik/15_Brahma.md)
+> **Peran:** Supreme Chi Incarnate & Meridian Annihilator | **Stat Growth:** `+2.0 AGI, +1.6 STR, +1.2 DEX` | **Berkas Dokumen:** [15_Brahma.md](01_Jalur_Fisik/15_Brahma.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -373,7 +373,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 16: Sky Sovereign (Tier 5 | Level Cap: 60)
-> **Peran:** Sky Conqueror & Celestial Skystrike Sovereign | **Stat Growth:** `+3 STR, +2 AGI` | **Berkas Dokumen:** [16_Sky_Sovereign.md](01_Jalur_Fisik/16_Sky_Sovereign.md)
+> **Peran:** Sky Conqueror & Celestial Skystrike Sovereign | **Stat Growth:** `+2.0 STR, +1.8 AGI` | **Berkas Dokumen:** [16_Sky_Sovereign.md](01_Jalur_Fisik/16_Sky_Sovereign.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -387,7 +387,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 ### 🔮 Movepool Jalur Sihir (Apprentice Lineage - 21 Kelas)
 
 #### 🔹 CID 17: Apprentice (Tier 1 | Level Cap: 10)
-> **Peran:** Inisiat Sihir Arcane Pemula | **Stat Growth:** `+2 INT, +1 DEX` | **Berkas Dokumen:** [01_Apprentice.md](02_Jalur_Sihir/01_Apprentice.md)
+> **Peran:** Inisiat Sihir Arcane Pemula | **Stat Growth:** `+0.8 INT, +0.6 DEX` | **Berkas Dokumen:** [01_Apprentice.md](02_Jalur_Sihir/01_Apprentice.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -398,7 +398,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 18: Magician (Tier 2 | Level Cap: 30)
-> **Peran:** Multi-Elemental Caster | **Stat Growth:** `+2 INT, +1 DEX` | **Berkas Dokumen:** [02_Magician.md](02_Jalur_Sihir/02_Magician.md)
+> **Peran:** Multi-Elemental Caster | **Stat Growth:** `+1.2 INT, +0.8 DEX` | **Berkas Dokumen:** [02_Magician.md](02_Jalur_Sihir/02_Magician.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -409,7 +409,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 19: Acolyte (Tier 2 | Level Cap: 30)
-> **Peran:** Healer & Holy Blessing Support | **Stat Growth:** `+2 INT, +1 VIT` | **Berkas Dokumen:** [03_Acolyte.md](02_Jalur_Sihir/03_Acolyte.md)
+> **Peran:** Healer & Holy Blessing Support | **Stat Growth:** `+1.0 INT, +1.0 VIT` | **Berkas Dokumen:** [03_Acolyte.md](02_Jalur_Sihir/03_Acolyte.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -420,7 +420,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 20: Occultist (Tier 2 | Level Cap: 30)
-> **Peran:** Dark Hexer & Siphon Caster | **Stat Growth:** `+2 INT, +1 LUK` | **Berkas Dokumen:** [04_Occultist.md](02_Jalur_Sihir/04_Occultist.md)
+> **Peran:** Dark Hexer & Siphon Caster | **Stat Growth:** `+1.0 INT, +1.0 LUK` | **Berkas Dokumen:** [04_Occultist.md](02_Jalur_Sihir/04_Occultist.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -431,7 +431,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 21: Mage (Tier 3 | Level Cap: 40)
-> **Peran:** Master Elemental Specialist | **Stat Growth:** `+2 INT, +1 DEX, +1 VIT` | **Berkas Dokumen:** [05_Mage.md](02_Jalur_Sihir/05_Mage.md)
+> **Peran:** Master Elemental Specialist | **Stat Growth:** `+1.6 INT, +1.0 DEX` | **Berkas Dokumen:** [05_Mage.md](02_Jalur_Sihir/05_Mage.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -442,7 +442,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 22: Cleric (Tier 3 | Level Cap: 40)
-> **Peran:** Party Sustain & Cleanse Healer | **Stat Growth:** `+2 INT, +1 VIT, +1 LUK` | **Berkas Dokumen:** [06_Cleric.md](02_Jalur_Sihir/06_Cleric.md)
+> **Peran:** Party Sustain & Cleanse Healer | **Stat Growth:** `+1.4 INT, +1.4 VIT` | **Berkas Dokumen:** [06_Cleric.md](02_Jalur_Sihir/06_Cleric.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -454,7 +454,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 23: Cultist (Tier 3 | Level Cap: 40)
-> **Peran:** Soul Sacrifice & Minion Summoner | **Stat Growth:** `+2 INT, +1 LUK, +1 VIT` | **Berkas Dokumen:** [07_Cultist.md](02_Jalur_Sihir/07_Cultist.md)
+> **Peran:** Soul Sacrifice & Minion Summoner | **Stat Growth:** `+1.4 INT, +1.4 LUK` | **Berkas Dokumen:** [07_Cultist.md](02_Jalur_Sihir/07_Cultist.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -465,7 +465,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 24: Elementalist - Pyromancer (Tier 4 | Level Cap: 50)
-> **Peran:** Fire Burst & Burn Specialist | **Stat Growth:** `+3 INT, +1 DEX, +1 VIT` | **Berkas Dokumen:** [10_Elementalist_Pyromancer.md](02_Jalur_Sihir/10_Elementalist_Pyromancer.md)
+> **Peran:** Fire Burst & Burn Specialist | **Stat Growth:** `+1.8 INT, +1.2 DEX` | **Berkas Dokumen:** [10_Elementalist_Pyromancer.md](02_Jalur_Sihir/10_Elementalist_Pyromancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -476,7 +476,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 25: Elementalist - Hydromancer (Tier 4 | Level Cap: 50)
-> **Peran:** Water Control & Sustain Caster | **Stat Growth:** `+3 INT, +1 VIT, +1 DEX` | **Berkas Dokumen:** [11_Elementalist_Hydromancer.md](02_Jalur_Sihir/11_Elementalist_Hydromancer.md)
+> **Peran:** Water Control & Sustain Caster | **Stat Growth:** `+1.8 INT, +1.4 VIT` | **Berkas Dokumen:** [11_Elementalist_Hydromancer.md](02_Jalur_Sihir/11_Elementalist_Hydromancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -487,7 +487,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 26: Elementalist - Geomancer (Tier 4 | Level Cap: 50)
-> **Peran:** Earth Barrier & Fortification Caster | **Stat Growth:** `+2 INT, +2 VIT, +1 STR` | **Berkas Dokumen:** [12_Elementalist_Geomancer.md](02_Jalur_Sihir/12_Elementalist_Geomancer.md)
+> **Peran:** Earth Barrier & Fortification Caster | **Stat Growth:** `+1.6 INT, +1.6 VIT` | **Berkas Dokumen:** [12_Elementalist_Geomancer.md](02_Jalur_Sihir/12_Elementalist_Geomancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -498,7 +498,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 27: Elementalist - Aeromancer (Tier 4 | Level Cap: 50)
-> **Peran:** Wind Mobility & Swift Gale Caster | **Stat Growth:** `+3 INT, +2 AGI` | **Berkas Dokumen:** [13_Elementalist_Aeromancer.md](02_Jalur_Sihir/13_Elementalist_Aeromancer.md)
+> **Peran:** Wind Mobility & Swift Gale Caster | **Stat Growth:** `+1.8 INT, +1.6 AGI` | **Berkas Dokumen:** [13_Elementalist_Aeromancer.md](02_Jalur_Sihir/13_Elementalist_Aeromancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -509,7 +509,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 28: Elementalist - Electromancer (Tier 4 | Level Cap: 50)
-> **Peran:** Lightning Shock & Voltage Burst Caster | **Stat Growth:** `+3 INT, +1 AGI, +1 DEX` | **Berkas Dokumen:** [14_Elementalist_Electromancer.md](02_Jalur_Sihir/14_Elementalist_Electromancer.md)
+> **Peran:** Lightning Shock & Voltage Burst Caster | **Stat Growth:** `+1.8 INT, +1.4 DEX` | **Berkas Dokumen:** [14_Elementalist_Electromancer.md](02_Jalur_Sihir/14_Elementalist_Electromancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -520,7 +520,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 29: Elementalist - Cryomancer (Tier 4 | Level Cap: 50)
-> **Peran:** Ice Freeze & CC Specialist Caster | **Stat Growth:** `+3 INT, +1 VIT, +1 DEX` | **Berkas Dokumen:** [15_Elementalist_Cryomancer.md](02_Jalur_Sihir/15_Elementalist_Cryomancer.md)
+> **Peran:** Ice Freeze & CC Specialist Caster | **Stat Growth:** `+1.8 INT, +1.4 VIT` | **Berkas Dokumen:** [15_Elementalist_Cryomancer.md](02_Jalur_Sihir/15_Elementalist_Cryomancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -531,7 +531,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 30: Elementalist - Ferromancer (Tier 4 | Level Cap: 50)
-> **Peran:** Metal Shard & Armored Battle Caster | **Stat Growth:** `+2 INT, +2 VIT, +1 STR` | **Berkas Dokumen:** [16_Elementalist_Ferromancer.md](02_Jalur_Sihir/16_Elementalist_Ferromancer.md)
+> **Peran:** Metal Shard & Armored Battle Caster | **Stat Growth:** `+1.6 INT, +1.6 VIT, +1.2 STR` | **Berkas Dokumen:** [16_Elementalist_Ferromancer.md](02_Jalur_Sihir/16_Elementalist_Ferromancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -542,7 +542,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 31: Elementalist - Echomancer (Tier 4 | Level Cap: 50)
-> **Peran:** Sonic Vibration & Silence Disruption Caster | **Stat Growth:** `+3 INT, +1 DEX, +1 AGI` | **Berkas Dokumen:** [17_Elementalist_Echomancer.md](02_Jalur_Sihir/17_Elementalist_Echomancer.md)
+> **Peran:** Sonic Vibration & Silence Disruption Caster | **Stat Growth:** `+1.8 INT, +1.2 DEX, +1.2 AGI` | **Berkas Dokumen:** [17_Elementalist_Echomancer.md](02_Jalur_Sihir/17_Elementalist_Echomancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -553,7 +553,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 32: Priest (Tier 4 | Level Cap: 50)
-> **Peran:** High Priest of Sanctuary & Rebirth Healer | **Stat Growth:** `+2 INT, +2 VIT, +1 LUK` | **Berkas Dokumen:** [08_Priest.md](02_Jalur_Sihir/08_Priest.md)
+> **Peran:** High Priest of Sanctuary & Rebirth Healer | **Stat Growth:** `+1.6 INT, +1.6 VIT, +1.0 LUK` | **Berkas Dokumen:** [08_Priest.md](02_Jalur_Sihir/08_Priest.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -565,7 +565,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 33: Necromancer (Tier 4 | Level Cap: 50)
-> **Peran:** Undead Commander & Corpse Explosion Necromancer | **Stat Growth:** `+2 INT, +2 LUK, +1 VIT` | **Berkas Dokumen:** [09_Necromancer.md](02_Jalur_Sihir/09_Necromancer.md)
+> **Peran:** Undead Commander & Corpse Explosion Necromancer | **Stat Growth:** `+1.8 INT, +1.6 LUK` | **Berkas Dokumen:** [09_Necromancer.md](02_Jalur_Sihir/09_Necromancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -576,7 +576,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 34: Archmage (Tier 5 | Level Cap: 60)
-> **Peran:** Grand Elemental Archmage & Meteor Cataclysm | **Stat Growth:** `+4 INT, +1 DEX` | **Berkas Dokumen:** [18_Archmage.md](02_Jalur_Sihir/18_Archmage.md)
+> **Peran:** Grand Elemental Archmage & Meteor Cataclysm | **Stat Growth:** `+2.0 INT, +1.4 DEX` | **Berkas Dokumen:** [18_Archmage.md](02_Jalur_Sihir/18_Archmage.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -588,7 +588,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 35: High Priest (Tier 5 | Level Cap: 60)
-> **Peran:** Supreme Miracle & Divine Rebirth High Priest | **Stat Growth:** `+3 INT, +2 VIT` | **Berkas Dokumen:** [19_High_Priest.md](02_Jalur_Sihir/19_High_Priest.md)
+> **Peran:** Supreme Miracle & Divine Rebirth High Priest | **Stat Growth:** `+2.0 VIT, +1.8 INT` | **Berkas Dokumen:** [19_High_Priest.md](02_Jalur_Sihir/19_High_Priest.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -600,7 +600,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 36: Warlock (Tier 5 | Level Cap: 60)
-> **Peran:** Netherworld Void Singularity Warlock | **Stat Growth:** `+3 INT, +2 LUK` | **Berkas Dokumen:** [20_Warlock.md](02_Jalur_Sihir/20_Warlock.md)
+> **Peran:** Netherworld Void Singularity Warlock | **Stat Growth:** `+2.0 INT, +1.6 LUK` | **Berkas Dokumen:** [20_Warlock.md](02_Jalur_Sihir/20_Warlock.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -612,7 +612,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 37: Shaman (Tier 5 | Level Cap: 60)
-> **Peran:** Ancestral Totem & Primal Spirit Shaman | **Stat Growth:** `+2 INT, +2 VIT, +1 LUK` | **Berkas Dokumen:** [21_Shaman.md](02_Jalur_Sihir/21_Shaman.md)
+> **Peran:** Ancestral Totem & Primal Spirit Shaman | **Stat Growth:** `+1.8 INT, +1.6 VIT, +1.4 LUK` | **Berkas Dokumen:** [21_Shaman.md](02_Jalur_Sihir/21_Shaman.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -624,7 +624,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 38: Dragon Aspect (Tier 5 | Level Cap: 60)
-> **Peran:** Primordial Dragon Awakening & Breath Aspect | **Stat Growth:** `+3 INT, +1 STR, +1 VIT` | **Berkas Dokumen:** [22_Dragon_Aspect.md](02_Jalur_Sihir/22_Dragon_Aspect.md)
+> **Peran:** Primordial Dragon Awakening & Breath Aspect | **Stat Growth:** `+1.8 INT, +1.6 STR, +1.6 VIT` | **Berkas Dokumen:** [22_Dragon_Aspect.md](02_Jalur_Sihir/22_Dragon_Aspect.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -636,7 +636,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 49: Chronomancer (Tier 6 | Level Cap: 70)
-> **Peran:** Time Distortion & Chronos Apocalypse Master | **Stat Growth:** `+4 INT, +2 AGI, +1 DEX` | **Berkas Dokumen:** [23_Chronomancer.md](02_Jalur_Sihir/23_Chronomancer.md)
+> **Peran:** Time Distortion & Chronos Apocalypse Master | **Stat Growth:** `+2.0 INT, +2.0 AGI, +1.6 DEX` | **Berkas Dokumen:** [23_Chronomancer.md](02_Jalur_Sihir/23_Chronomancer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -647,7 +647,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 50: Void Incarnate (Tier 6 | Level Cap: 70)
-> **Peran:** Void Incarnate & Absolute Matter Annihilator | **Stat Growth:** `+4 INT, +2 LUK, +1 VIT` | **Berkas Dokumen:** [24_Void_Incarnate.md](02_Jalur_Sihir/24_Void_Incarnate.md)
+> **Peran:** Void Incarnate & Absolute Matter Annihilator | **Stat Growth:** `+2.0 INT, +2.0 LUK, +1.6 VIT` | **Berkas Dokumen:** [24_Void_Incarnate.md](02_Jalur_Sihir/24_Void_Incarnate.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -660,7 +660,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 ### 🏹 Movepool Jalur Lincah (Scout Lineage - 13 Kelas)
 
 #### 🔹 CID 39: Scout (Tier 1 | Level Cap: 10)
-> **Peran:** Pengintai Alam & Penjelajah Cepat | **Stat Growth:** `+1 DEX, +1 AGI, +1 LUK` | **Berkas Dokumen:** [01_Scout.md](03_Jalur_Lincah/01_Scout.md)
+> **Peran:** Pengintai Alam & Penjelajah Cepat | **Stat Growth:** `+0.8 DEX, +0.8 AGI` | **Berkas Dokumen:** [01_Scout.md](03_Jalur_Lincah/01_Scout.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -671,7 +671,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 40: Archer (Tier 2 | Level Cap: 30)
-> **Peran:** Precision Long-Range Marksman | **Stat Growth:** `+2 DEX, +1 AGI` | **Berkas Dokumen:** [02_Archer.md](03_Jalur_Lincah/02_Archer.md)
+> **Peran:** Precision Long-Range Marksman | **Stat Growth:** `+1.2 DEX, +0.8 AGI` | **Berkas Dokumen:** [02_Archer.md](03_Jalur_Lincah/02_Archer.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -682,7 +682,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 41: Thief (Tier 2 | Level Cap: 30)
-> **Peran:** Stealth Infiltrator & Resource Stealer | **Stat Growth:** `+2 AGI, +1 DEX` | **Berkas Dokumen:** [03_Thief.md](03_Jalur_Lincah/03_Thief.md)
+> **Peran:** Stealth Infiltrator & Resource Stealer | **Stat Growth:** `+1.2 AGI, +0.8 DEX, +0.8 LUK` | **Berkas Dokumen:** [03_Thief.md](03_Jalur_Lincah/03_Thief.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -693,7 +693,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 42: Ranger (Tier 3 | Level Cap: 40)
-> **Peran:** Wilderness Survival & Trap Specialist | **Stat Growth:** `+2 DEX, +1 AGI, +1 VIT` | **Berkas Dokumen:** [04_Ranger.md](03_Jalur_Lincah/04_Ranger.md)
+> **Peran:** Wilderness Survival & Trap Specialist | **Stat Growth:** `+1.6 DEX, +1.2 AGI` | **Berkas Dokumen:** [04_Ranger.md](03_Jalur_Lincah/04_Ranger.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -704,7 +704,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 43: Rogue (Tier 3 | Level Cap: 40)
-> **Peran:** Shadow Bleed & Evasive Dual Striker | **Stat Growth:** `+2 AGI, +1 DEX, +1 LUK` | **Berkas Dokumen:** [05_Rogue.md](03_Jalur_Lincah/05_Rogue.md)
+> **Peran:** Shadow Bleed & Evasive Dual Striker | **Stat Growth:** `+1.6 AGI, +1.2 DEX, +1.0 LUK` | **Berkas Dokumen:** [05_Rogue.md](03_Jalur_Lincah/05_Rogue.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -715,7 +715,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 44: Sniper (Tier 4 | Level Cap: 50)
-> **Peran:** Ballista Sniper & Critical Executioner | **Stat Growth:** `+3 DEX, +1 AGI, +1 LUK` | **Berkas Dokumen:** [06_Sniper.md](03_Jalur_Lincah/06_Sniper.md)
+> **Peran:** Ballista Sniper & Critical Executioner | **Stat Growth:** `+1.8 DEX, +1.4 AGI, +1.2 LUK` | **Berkas Dokumen:** [06_Sniper.md](03_Jalur_Lincah/06_Sniper.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -727,7 +727,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 45: Assassin (Tier 4 | Level Cap: 50)
-> **Peran:** Lethal Shadow & Poison Assassin | **Stat Growth:** `+2 AGI, +2 DEX, +1 LUK` | **Berkas Dokumen:** [07_Assassin.md](03_Jalur_Lincah/07_Assassin.md)
+> **Peran:** Lethal Shadow & Poison Assassin | **Stat Growth:** `+1.8 AGI, +1.6 DEX, +1.2 LUK` | **Berkas Dokumen:** [07_Assassin.md](03_Jalur_Lincah/07_Assassin.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -739,7 +739,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 46: Beastmaster (Tier 5 | Level Cap: 60)
-> **Peran:** Behemoth Commander & Primordial Beastmaster | **Stat Growth:** `+2 DEX, +2 VIT, +1 AGI` | **Berkas Dokumen:** [08_Beastmaster.md](03_Jalur_Lincah/08_Beastmaster.md)
+> **Peran:** Behemoth Commander & Primordial Beastmaster | **Stat Growth:** `+1.8 DEX, +1.8 VIT, +1.4 STR` | **Berkas Dokumen:** [08_Beastmaster.md](03_Jalur_Lincah/08_Beastmaster.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -751,7 +751,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 47: Shadow Walker (Tier 5 | Level Cap: 60)
-> **Peran:** Thousand Blades & Eclipse Shadow Walker | **Stat Growth:** `+3 AGI, +2 DEX` | **Berkas Dokumen:** [09_Shadow_Walker.md](03_Jalur_Lincah/09_Shadow_Walker.md)
+> **Peran:** Thousand Blades & Eclipse Shadow Walker | **Stat Growth:** `+2.0 AGI, +1.6 DEX, +1.4 LUK` | **Berkas Dokumen:** [09_Shadow_Walker.md](03_Jalur_Lincah/09_Shadow_Walker.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -763,7 +763,7 @@ Di bawah ini tercantum seluruh jurus yang dipelajari secara alami oleh setiap ke
 
 
 #### 🔹 CID 48: Windrunner (Tier 5 | Level Cap: 60)
-> **Peran:** Sonic Tempest & Celestial Windrunner | **Stat Growth:** `+3 DEX, +2 AGI` | **Berkas Dokumen:** [10_Windrunner.md](03_Jalur_Lincah/10_Windrunner.md)
+> **Peran:** Sonic Tempest & Celestial Windrunner | **Stat Growth:** `+2.0 DEX, +1.8 AGI` | **Berkas Dokumen:** [10_Windrunner.md](03_Jalur_Lincah/10_Windrunner.md)
 
 | Level | Nama Jurus | Pilar Tempur | Tipe / Elemen | Biaya | Target | Formula Kerusakan / Skala | Efek Status / Tambahan | Status Scroll | Deskripsi Taktis |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |

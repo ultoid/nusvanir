@@ -27,18 +27,20 @@ Pemanah lincah yang memanfaatkan kecepatan, medan terbuka, dan hembusan angin un
 | **Promosi Dari** | `Sniper` |
 | **Promosi Lanjutan** | `—` |
 | **Peran Utama** | `Sonic Tempest & Celestial Windrunner` |
-| **Pertumbuhan Stat Alami** | `+3 DEX, +2 AGI` per Job Level |
+| **Pertumbuhan Stat Alami** | `+2.0 DEX, +1.8 AGI` per Job Level |
 
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
-### A. 6 Base Stats (Atribut Dasar Kelas)
-| STR | INT | DEX | LUK | AGI | VIT |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **25** | **12** | **75** | **26** | **62** | **26** |
+### A. Class Stat Aptitude Rating & 6 Base Stats (Skala 1 – 10)
+| Parameter | STR | INT | DEX | LUK | AGI | VIT |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Stat Aptitude (1–10)** | **5** | **2** | **10** | **6** | **9** | **4** |
+| **Grade Evaluasi** | **Grade C** | **Grade D** | **Grade S** | **Grade B** | **Grade A** | **Grade C** |
+| **Growth Rate Alami** | `+1.0/Lv` | `+0.4/Lv` | `+2.0/Lv` | `+1.2/Lv` | `+1.8/Lv` | `+0.8/Lv` |
 
-* **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+3 DEX, +2 AGI`
-* **Kurva EXP Kelas:** `Tier 5` *(Batas Maksimum: Lv. 60)*
+* **Fokus Pertumbuhan Stat Alami:** `+2.0 DEX, +1.8 AGI`
+* **Kurva EXP & Batas Level:** `Tier 5` *(Batas Maksimum: Lv. 60)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
 *Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
@@ -46,27 +48,27 @@ Pemanah lincah yang memanfaatkan kecepatan, medan terbuka, dan hembusan angin un
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
 | :--- | :---: | :--- |
-| **Max HP** | `565` | `Base 50 + (VIT 26 * 15) + (STR 25 * 5)` |
-| **Max MP** | `116` | `Base 20 + (INT 12 * 8)` |
-| **Max SP** | `200` | `Base 20 + (VIT 26 * 5) + (STR 25 * 2)` *(Preserved antar battle)* |
-| **ATK** | `162` | `(STR 25 * 2) + (DEX 75 * 0.5)` |
-| **DEF** | `56` | `Base 5 + (VIT 26 * 1.5) + (STR 25 * 0.5)` |
-| **MAT** | `26` | `Base 2 + (INT 12 * 2)` |
-| **MDF** | `39` | `Base 5 + (INT 12 * 1.2) + (VIT 26 * 0.8)` |
-| **Action Speed** | `98` | `Base 5 + (AGI 62 * 1.5)` |
+| **Max HP** | `135` | `Base 50 + (VIT 4 * 15) + (STR 5 * 5)` |
+| **Max MP** | `36` | `Base 20 + (INT 2 * 8)` |
+| **Max SP** | `50` | `Base 20 + (VIT 4 * 5) + (STR 5 * 2)` *(Preserved antar battle)* |
+| **ATK** | `22` | `(STR 5 * 2) + (DEX 10 * 0.5)` |
+| **DEF** | `13` | `Base 5 + (VIT 4 * 1.5) + (STR 5 * 0.5)` |
+| **MAT** | `6` | `Base 2 + (INT 2 * 2)` |
+| **MDF** | `10` | `Base 5 + (INT 2 * 1.2) + (VIT 4 * 0.8)` |
+| **Action Speed** | `18` | `Base 5 + (AGI 9 * 1.5)` |
 
 #### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `100.0%` | `85% + (DEX 75 * 0.2%)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `15.7%` | `2% + (AGI 62 * 0.2%) + (LUK 26 * 0.05%)` |
-| **Critical Rate (CRI)** | `20.6%` | `3% + (DEX 75 * 0.2%) + (LUK 26 * 0.1%)` |
-| **Critical Evasion (CEV)** | `6.5%` | `(LUK 26 * 0.15%) + (VIT 26 * 0.1%)` |
-| **Critical Damage (CDMG)** | `172.5%` | `150% + (STR 25 * 0.3%) + (DEX 75 * 0.2%)` |
-| **Guard Efficiency (GRD)** | `113.0%` | `100% + (VIT 26 * 0.5%)` |
-| **HP Regen / Turn (HRG)** | `0.78%` | `VIT 26 * 0.03%` |
-| **MP Regen / Turn (MRG)** | `0.36%` | `INT 12 * 0.03%` |
-| **SP Regen / Turn (TRG)** | `6.00%` | `3% + (AGI 62 * 0.04%) + (VIT 26 * 0.02%)` |
+| **Hit Rate (HIT)** | `87.0%` | `85% + (DEX 10 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `4.1%` | `2% + (AGI 9 * 0.2%) + (LUK 6 * 0.05%)` |
+| **Critical Rate (CRI)** | `5.6%` | `3% + (DEX 10 * 0.2%) + (LUK 6 * 0.1%)` |
+| **Critical Evasion (CEV)** | `1.3%` | `(LUK 6 * 0.15%) + (VIT 4 * 0.1%)` |
+| **Critical Damage (CDMG)** | `153.5%` | `150% + (STR 5 * 0.3%) + (DEX 10 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `102.0%` | `100% + (VIT 4 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.12%` | `VIT 4 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `0.06%` | `INT 2 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `3.44%` | `3% + (AGI 9 * 0.04%) + (VIT 4 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
 * **Senjata yang Dapat Digunakan:** `Crossbow`, `Dagger`

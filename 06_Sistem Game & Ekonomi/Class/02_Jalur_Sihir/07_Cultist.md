@@ -27,18 +27,20 @@ Pengikut ajaran terlarang yang menukar batas moral dengan pengetahuan, ritual, d
 | **Promosi Dari** | `Occultist` |
 | **Promosi Lanjutan** | `Necromancer` |
 | **Peran Utama** | `Soul Sacrifice & Minion Summoner` |
-| **Pertumbuhan Stat Alami** | `+2 INT, +1 LUK, +1 VIT` per Job Level |
+| **Pertumbuhan Stat Alami** | `+1.4 INT, +1.4 LUK` per Job Level |
 
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
-### A. 6 Base Stats (Atribut Dasar Kelas)
-| STR | INT | DEX | LUK | AGI | VIT |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **4** | **34** | **14** | **20** | **10** | **14** |
+### A. Class Stat Aptitude Rating & 6 Base Stats (Skala 1 – 10)
+| Parameter | STR | INT | DEX | LUK | AGI | VIT |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Stat Aptitude (1–10)** | **2** | **7** | **4** | **7** | **2** | **3** |
+| **Grade Evaluasi** | **Grade D** | **Grade B** | **Grade C** | **Grade B** | **Grade D** | **Grade D** |
+| **Growth Rate Alami** | `+0.4/Lv` | `+1.4/Lv` | `+0.8/Lv` | `+1.4/Lv` | `+0.4/Lv` | `+0.6/Lv` |
 
-* **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+2 INT, +1 LUK, +1 VIT`
-* **Kurva EXP Kelas:** `Tier 3` *(Batas Maksimum: Lv. 40)*
+* **Fokus Pertumbuhan Stat Alami:** `+1.4 INT, +1.4 LUK`
+* **Kurva EXP & Batas Level:** `Tier 3` *(Batas Maksimum: Lv. 40)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
 *Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
@@ -46,27 +48,27 @@ Pengikut ajaran terlarang yang menukar batas moral dengan pengetahuan, ritual, d
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
 | :--- | :---: | :--- |
-| **Max HP** | `280` | `Base 50 + (VIT 14 * 15) + (STR 4 * 5)` |
-| **Max MP** | `292` | `Base 20 + (INT 34 * 8)` |
-| **Max SP** | `98` | `Base 20 + (VIT 14 * 5) + (STR 4 * 2)` *(Preserved antar battle)* |
-| **ATK** | `11` | `(STR 4 * 2) + (DEX 14 * 0.5)` |
-| **DEF** | `28` | `Base 5 + (VIT 14 * 1.5) + (STR 4 * 0.5)` |
-| **MAT** | `70` | `Base 2 + (INT 34 * 2)` |
-| **MDF** | `56` | `Base 5 + (INT 34 * 1.2) + (VIT 14 * 0.8)` |
-| **Action Speed** | `20` | `Base 5 + (AGI 10 * 1.5)` |
+| **Max HP** | `105` | `Base 50 + (VIT 3 * 15) + (STR 2 * 5)` |
+| **Max MP** | `76` | `Base 20 + (INT 7 * 8)` |
+| **Max SP** | `39` | `Base 20 + (VIT 3 * 5) + (STR 2 * 2)` *(Preserved antar battle)* |
+| **ATK** | `4` | `(STR 2 * 2) + (DEX 4 * 0.5)` |
+| **DEF** | `10` | `Base 5 + (VIT 3 * 1.5) + (STR 2 * 0.5)` |
+| **MAT** | `16` | `Base 2 + (INT 7 * 2)` |
+| **MDF** | `15` | `Base 5 + (INT 7 * 1.2) + (VIT 3 * 0.8)` |
+| **Action Speed** | `8` | `Base 5 + (AGI 2 * 1.5)` |
 
 #### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `87.8%` | `85% + (DEX 14 * 0.2%)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `5.0%` | `2% + (AGI 10 * 0.2%) + (LUK 20 * 0.05%)` |
-| **Critical Rate (CRI)** | `7.8%` | `3% + (DEX 14 * 0.2%) + (LUK 20 * 0.1%)` |
-| **Critical Evasion (CEV)** | `4.4%` | `(LUK 20 * 0.15%) + (VIT 14 * 0.1%)` |
-| **Critical Damage (CDMG)** | `154.0%` | `150% + (STR 4 * 0.3%) + (DEX 14 * 0.2%)` |
-| **Guard Efficiency (GRD)** | `107.0%` | `100% + (VIT 14 * 0.5%)` |
-| **HP Regen / Turn (HRG)** | `0.42%` | `VIT 14 * 0.03%` |
-| **MP Regen / Turn (MRG)** | `1.02%` | `INT 34 * 0.03%` |
-| **SP Regen / Turn (TRG)** | `3.68%` | `3% + (AGI 10 * 0.04%) + (VIT 14 * 0.02%)` |
+| **Hit Rate (HIT)** | `85.8%` | `85% + (DEX 4 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `2.8%` | `2% + (AGI 2 * 0.2%) + (LUK 7 * 0.05%)` |
+| **Critical Rate (CRI)** | `4.5%` | `3% + (DEX 4 * 0.2%) + (LUK 7 * 0.1%)` |
+| **Critical Evasion (CEV)** | `1.4%` | `(LUK 7 * 0.15%) + (VIT 3 * 0.1%)` |
+| **Critical Damage (CDMG)** | `151.4%` | `150% + (STR 2 * 0.3%) + (DEX 4 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `101.5%` | `100% + (VIT 3 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.09%` | `VIT 3 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `0.21%` | `INT 7 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `3.14%` | `3% + (AGI 2 * 0.04%) + (VIT 3 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
 * **Senjata yang Dapat Digunakan:** `Staff`, `Rune`

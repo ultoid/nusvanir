@@ -27,18 +27,20 @@ Petarung yang mengandalkan keberanian, latihan dasar, dan naluri tempur untuk me
 | **Promosi Dari** | `—` |
 | **Promosi Lanjutan** | `Warrior, Squire, Brawler` |
 | **Peran Utama** | `Petarung Melee Serbaguna` |
-| **Pertumbuhan Stat Alami** | `+2 STR, +1 VIT` per Job Level |
+| **Pertumbuhan Stat Alami** | `+0.8 STR, +0.6 VIT` per Job Level |
 
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
-### A. 6 Base Stats (Atribut Dasar Kelas)
-| STR | INT | DEX | LUK | AGI | VIT |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **9** | **1** | **3** | **4** | **4** | **7** |
+### A. Class Stat Aptitude Rating & 6 Base Stats (Skala 1 – 10)
+| Parameter | STR | INT | DEX | LUK | AGI | VIT |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Stat Aptitude (1–10)** | **4** | **1** | **2** | **1** | **2** | **3** |
+| **Grade Evaluasi** | **Grade C** | **Grade E** | **Grade D** | **Grade E** | **Grade D** | **Grade D** |
+| **Growth Rate Alami** | `+0.8/Lv` | `+0.2/Lv` | `+0.4/Lv` | `+0.2/Lv` | `+0.4/Lv` | `+0.6/Lv` |
 
-* **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+2 STR, +1 VIT`
-* **Kurva EXP Kelas:** `Tier 1` *(Batas Maksimum: Lv. 10)*
+* **Fokus Pertumbuhan Stat Alami:** `+0.8 STR, +0.6 VIT`
+* **Kurva EXP & Batas Level:** `Tier 1` *(Batas Maksimum: Lv. 10)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
 *Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
@@ -46,27 +48,27 @@ Petarung yang mengandalkan keberanian, latihan dasar, dan naluri tempur untuk me
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
 | :--- | :---: | :--- |
-| **Max HP** | `200` | `Base 50 + (VIT 7 * 15) + (STR 9 * 5)` |
+| **Max HP** | `115` | `Base 50 + (VIT 3 * 15) + (STR 4 * 5)` |
 | **Max MP** | `28` | `Base 20 + (INT 1 * 8)` |
-| **Max SP** | `73` | `Base 20 + (VIT 7 * 5) + (STR 9 * 2)` *(Preserved antar battle)* |
-| **ATK** | `19` | `(STR 9 * 2) + (DEX 3 * 0.5)` |
-| **DEF** | `19` | `Base 5 + (VIT 7 * 1.5) + (STR 9 * 0.5)` |
+| **Max SP** | `43` | `Base 20 + (VIT 3 * 5) + (STR 4 * 2)` *(Preserved antar battle)* |
+| **ATK** | `9` | `(STR 4 * 2) + (DEX 2 * 0.5)` |
+| **DEF** | `11` | `Base 5 + (VIT 3 * 1.5) + (STR 4 * 0.5)` |
 | **MAT** | `4` | `Base 2 + (INT 1 * 2)` |
-| **MDF** | `11` | `Base 5 + (INT 1 * 1.2) + (VIT 7 * 0.8)` |
-| **Action Speed** | `11` | `Base 5 + (AGI 4 * 1.5)` |
+| **MDF** | `8` | `Base 5 + (INT 1 * 1.2) + (VIT 3 * 0.8)` |
+| **Action Speed** | `8` | `Base 5 + (AGI 2 * 1.5)` |
 
 #### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `85.6%` | `85% + (DEX 3 * 0.2%)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `3.0%` | `2% + (AGI 4 * 0.2%) + (LUK 4 * 0.05%)` |
-| **Critical Rate (CRI)** | `4.0%` | `3% + (DEX 3 * 0.2%) + (LUK 4 * 0.1%)` |
-| **Critical Evasion (CEV)** | `1.3%` | `(LUK 4 * 0.15%) + (VIT 7 * 0.1%)` |
-| **Critical Damage (CDMG)** | `153.3%` | `150% + (STR 9 * 0.3%) + (DEX 3 * 0.2%)` |
-| **Guard Efficiency (GRD)** | `103.5%` | `100% + (VIT 7 * 0.5%)` |
-| **HP Regen / Turn (HRG)** | `0.21%` | `VIT 7 * 0.03%` |
+| **Hit Rate (HIT)** | `85.4%` | `85% + (DEX 2 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `2.4%` | `2% + (AGI 2 * 0.2%) + (LUK 1 * 0.05%)` |
+| **Critical Rate (CRI)** | `3.5%` | `3% + (DEX 2 * 0.2%) + (LUK 1 * 0.1%)` |
+| **Critical Evasion (CEV)** | `0.5%` | `(LUK 1 * 0.15%) + (VIT 3 * 0.1%)` |
+| **Critical Damage (CDMG)** | `151.6%` | `150% + (STR 4 * 0.3%) + (DEX 2 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `101.5%` | `100% + (VIT 3 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.09%` | `VIT 3 * 0.03%` |
 | **MP Regen / Turn (MRG)** | `0.03%` | `INT 1 * 0.03%` |
-| **SP Regen / Turn (TRG)** | `3.30%` | `3% + (AGI 4 * 0.04%) + (VIT 7 * 0.02%)` |
+| **SP Regen / Turn (TRG)** | `3.14%` | `3% + (AGI 2 * 0.04%) + (VIT 3 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
 * **Senjata yang Dapat Digunakan:** `Sword`, `Long Sword`, `Gloves`, `Spear`, `Axe`

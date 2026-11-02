@@ -1,10 +1,10 @@
 ---
 title: Elementalist - Electromancer
-class_id: 41
+class_id: 28
 tier: 4
-branch: Jalur Sihir (Magic / Support)
+branch: Jalur Sihir (Arcane / Elemen)
 level_cap: 50
-primary_role: Fast Burst / Stack Caster
+primary_role: Lightning Shock & Voltage Burst Caster
 tags:
   - Class_Database
   - Tier_4
@@ -12,22 +12,23 @@ tags:
 ---
 
 # 🛡️ Database Kelas: Elementalist - Electromancer
-> **Cabang:** `Jalur Sihir (Magic / Support)` | **Tingkat:** `Tier 4` | **Batas Level:** `Lv. 1 – 50`
+> **Cabang:** `Jalur Sihir (Arcane / Elemen)` | **Tingkat:** `Tier 4` | **Batas Level:** `Lv. 1 – 50`
 
 Penyihir unsur petir yang menyalurkan kilat dan muatan listrik menjadi serangan cepat dan berbahaya.
 
 ---
 
 ## 1. Profil & Identitas Peran
-| Atribut Kelas | Rincian / Status |
+| Atribut Kelas | Rincian / Status Resmi |
 | :--- | :--- |
 | **Nama Resmi** | **Elementalist - Electromancer** |
-| **Class ID Database** | `CID: 41` |
-| **Tier Penguasaan** | `Tier 4` *(Level Cap: 50)* |
+| **Class ID Database** | `CID: 28` |
+| **Tier Penguasaan** | `Tier 4` *(Level Cap: Lv. 50)* |
 | **Promosi Dari** | `Mage` |
-| **Promosi Lanjutan** | `Archmage (Tier 5)` |
-| **Peran Utama** | `Fast Burst / Stack Caster` |
-| **Kelemahan Taktis** | *Fragile and setup-dependent for peak stack burst.* |
+| **Promosi Lanjutan** | `—` |
+| **Peran Utama** | `Lightning Shock & Voltage Burst Caster` |
+| **Pertumbuhan Stat Alami** | `+3 INT, +1 AGI, +1 DEX` per Job Level |
+
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
@@ -36,12 +37,11 @@ Penyihir unsur petir yang menyalurkan kilat dan muatan listrik menjadi serangan 
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **8** | **62** | **26** | **18** | **28** | **18** |
 
-* **Peringkat Atribut Dasar:** `STR: E | INT: S+ | DEX: A | LUK: A | AGI: A | VIT: C`
 * **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+3 INT, +1 AGI, +1 DEX`
-* **Kurva Kebutuhan EXP:** `Tier 4 [40, 30, 40, 40]`
+* **Kurva EXP Kelas:** `Tier 4` *(Batas Maksimum: Lv. 50)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
-*Nilai di bawah dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi Nusvanir (sebelum bonus perlengkapan & alokasi poin pemain):*
+*Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
 
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
@@ -49,58 +49,46 @@ Penyihir unsur petir yang menyalurkan kilat dan muatan listrik menjadi serangan 
 | **Max HP** | `360` | `Base 50 + (VIT 18 * 15) + (STR 8 * 5)` |
 | **Max MP** | `516` | `Base 20 + (INT 62 * 8)` |
 | **Max SP** | `126` | `Base 20 + (VIT 18 * 5) + (STR 8 * 2)` *(Preserved antar battle)* |
-| **ATK** | `29` | `(STR 8 * 2) + (DEX 26 * 0.5)` *(Melee)* |
-| **DEF** | `31` | `Base + (VIT 18 * 1.5) + (STR 8 * 0.5)` |
-| **MAT** | `124` | `Base + (INT 62 * 2)` |
-| **MDF** | `89` | `Base + (INT 62 * 1.2) + (VIT 18 * 0.8)` |
-| **Action Speed** | `42` | `Base + (AGI 28 * 1.5)` |
+| **ATK** | `21` | `(STR 8 * 2) + (DEX 26 * 0.5)` |
+| **DEF** | `36` | `Base 5 + (VIT 18 * 1.5) + (STR 8 * 0.5)` |
+| **MAT** | `126` | `Base 2 + (INT 62 * 2)` |
+| **MDF** | `93` | `Base 5 + (INT 62 * 1.2) + (VIT 18 * 0.8)` |
+| **Action Speed** | `47` | `Base 5 + (AGI 28 * 1.5)` |
 
-#### 2. Presisi, Kritikal & Regenerasi Giliran (X-Param & S-Param)
+#### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `90.2%` | `0.85 + (DEX 26 * 0.002)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `8.5%` | `0.02 + (AGI 28 * 0.002) + (LUK 18 * 0.0005)` (Cap 80%) |
-| **Critical Rate (CRI)** | `10.0%` | `0.03 + (DEX 26 * 0.002) + (LUK 18 * 0.001)` (Cap 85%) |
-| **Critical Evasion (CEV)** | `4.5%` | `(LUK 18 * 0.0015) + (VIT 18 * 0.001)` |
-| **Critical Damage (CDMG)** | `157.6%` | `1.5 + (STR 8 * 0.003) + (DEX 26 * 0.002)` |
-| **Guard Efficiency (GRD)** | `109.0%` | `1.0 + (VIT 18 * 0.005)` *(Mitigasi saat bertahan)* |
-| **HP Regen / Turn (HRG)** | `0.54%` | `VIT 18 * 0.0003` |
-| **MP Regen / Turn (MRG)** | `1.86%` | `INT 62 * 0.0003` |
-| **SP Regen / Turn (TRG)** | `4.48%` | `0.03 + (AGI 28 * 0.0004) + (VIT 18 * 0.0002)` |
+| **Hit Rate (HIT)** | `90.2%` | `85% + (DEX 26 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `8.5%` | `2% + (AGI 28 * 0.2%) + (LUK 18 * 0.05%)` |
+| **Critical Rate (CRI)** | `10.0%` | `3% + (DEX 26 * 0.2%) + (LUK 18 * 0.1%)` |
+| **Critical Evasion (CEV)** | `4.5%` | `(LUK 18 * 0.15%) + (VIT 18 * 0.1%)` |
+| **Critical Damage (CDMG)** | `157.6%` | `150% + (STR 8 * 0.3%) + (DEX 26 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `109.0%` | `100% + (VIT 18 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.54%` | `VIT 18 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `1.86%` | `INT 62 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `4.48%` | `3% + (AGI 28 * 0.04%) + (VIT 18 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
-* **Innate Trait:** `Stormwired Chassis`
-* **Senjata yang Dapat Digunakan:** 06 Staff, 07 Rune
-* **Zirah & Pelindung:** 02 Magic Robe
-* **Tipe Skill yang Dibuka (Skill Types):** `02 Black Magic, 05 Ultimate` *(Skill pasif aktif otomatis via YEP_AutoPassiveStates)*
+* **Senjata yang Dapat Digunakan:** `Staff`, `Rune`
+* **Zirah & Pelindung:** `Magic Robe`, `Basic Clothes`
+* **Tipe Skill yang Dibuka (Skill Types):** `Black Magic`, `Ultimate`
+* **Skill Pasif:** Aktif otomatis via plugin `YEP_AutoPassiveStates` berdasarkan traits kelas.
 
 ## 3. Daftar Lengkap Skill & Pembelajaran (Learnings)
-*Seluruh skill di bawah ini otomatis terbuka saat mencapai Class Level yang ditentukan.*
+*Seluruh skill di bawah otomatis terbuka saat mencapai Job Level yang ditentukan dan tetap tersimpan permanen saat berpindah kelas:*
 
-| Level | Nama Skill | Tipe / Elemen | Biaya | Target | Formula / Efek Matematis | Deskripsi & Catatan |
-| :---: | :--- | :--- | :---: | :--- | :--- | :--- |
-| **1.0** | **Lightning Essence** | `Passive` / `06 Electric` | `0 SP` | User | `-` | Lightning Damage +25%, AGI +20%, 15% Paralyze chance when casting electric magic |
-| **1.0** | **Flash Zap** | `02 Black Magic` / `06 Electric` | `12 SP` | One Enemy | `Math.max(1, a.mat * 2.1 - b.mdf * 0.2)` | a.mat * 2.1 - b.mdef * 0.2 (Priority +3) |
-| **5.0** | **Chain Lightning** | `02 Black Magic` / `06 Electric` | `22 SP` | All Enemies | `Math.max(1, a.mat * 1.3 - b.mdf * 0.3)` | a.mat * 1.3 - b.mdef * 0.3; each jump after the first deals 15% less damage |
-| **12.0** | **Conductors** | `Passive` / `06 Electric` | `0 SP` | User | `-` | Lightning Damage +15%; Metal accuracy against user -20%; Sleep Immunity; physical attackers have 15% Shock chance |
-| **18.0** | **Plasma Burst** | `02 Black Magic` / `06 Electric` | `28 SP` | All Enemies (exact 3 targets need plugin) | `Math.max(1, a.mat * 1.2 - b.mdf * 0.2)` | a.mat * 1.2 - b.mdef * 0.2; ignores 20% M.DEF; x1.75 vs Shock |
-| **22.0** | **Voltage Charge** | `02 Black Magic` / `06 Electric` | `24 SP` | User | `-` | Max 5 stacks. Each stack: Lightning Damage +15%, SP cost +8%. Electric skills consume all stacks and gain +10% bonus damage per stack. | Voltage stacks max 5; +15% Lightning Damage and +8% SP Cost per stack; consumed by electric skills for +10% bonus damage per stack. *(Efek: Apply FX State 407 (FX 1215 - Voltage Charge) as specified)* |
-| **25.0** | **Volt Phantom** | `02 Black Magic` / `06 Electric` | `20 SP` | User | `-` | Sacrifice 15% Max HP. Decoy has 20% caster Max HP, absorbs 80% incoming damage, lasts up to 3 turns; destroyed decoy grants 1 Voltage stack. | Lightning Decoy: 20% caster Max HP, absorbs 80% damage, 3 turns; grants 1 Voltage stack when destroyed. *(Efek: Apply FX State 408 (FX 1216 - Volt Phantom) as specified)* |
-| **28.0** | **Thunder's Wrath** | `02 Black Magic` / `06 Electric` | `34 SP` | All Enemies | `Math.max(1, a.mat * 1.25 - b.mdf * 0.2)` | a.mat * 1.25 - b.mdef * 0.2 per hit (2 hits) | Generates 1 Voltage stack per cast; Sure Hit during Rain |
-| **45.0** | **Fulmination** | `05 Ultimate` / `06 Electric` | `55 SP` | All Enemies | `Math.max(1, a.mat * 7.5 - b.mdf * 0.0)` | a.mat * 7.5 - b.mdf * 0.0 | Sure Hit; removes up to 2 positive buffs; Shock 100% on non-Bosses and 50% on Bosses. *(Efek: Add State 219 Shock: 100%)* |
+| Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
+| :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Lv 40** | **Heaven's Fulmination** | `P1: Single Target Finisher` | `Black Magic` / `Electric` | `45 MP` | Semua Musuh | `a.mat * 2.7 - b.mdf * 0.2` | Paralyze (100%) | 📜 `Scroll: Heaven's Fulmination` (`#486`) | Badai kilat langit menyengat seluruh musuh -> Paralyze. |
+| **Lv 42** | **Thunder Spear** | `P2: Utility / Buff / Stance` | `Black Magic` / `Electric` | `34 MP` | 1 Musuh | `a.mat * 3.2 - b.mdf * 0.1` | Paralyze (100%) | 📜 `Scroll: Thunder Spear` (`#487`) | Tombak petir menembus musuh -> Mengakibatkan Paralyze. |
+| **Lv 45** | **Voltage Arc** | `P3: Multi-Target AoE` | `Black Magic` / `Electric` | `30 MP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Voltage Arc` (`#488`) | Medan tegangan tinggi: Kecepatan casting dan AGI +35%. |
+| **Lv 48** | **Judgement Storm** | `P4: Breaker / Status Infliction` | `Black Magic` / `Electric` | `55 MP` | Semua Musuh | `a.mat * 4.0 - b.mdf * 0.1` | - | 📜 `Scroll: Judgement Storm` (`#489`) | Badai petir penghakiman meratakan medan laga. |
 
 ---
 
 ## 4. Alur Evolusi & Percabangan Kelas
 ```mermaid
 graph LR
-    Apprentice["Apprentice (T1)"] --> Magician["Magician (T2: Caster)"]
-    Apprentice --> Acolyte["Acolyte (T2: Healer)"]
-    Apprentice --> Occultist["Occultist (T2: Dark)"]
-    Magician --> Mage["Mage (T3)"]
-    Acolyte --> Cleric["Cleric (T3)"]
-    Occultist --> Cultist["Cultist (T3)"]
-    Mage --> Elementalist["Elementalist (T4: 8 Cabang Elemen)"]
-    Cleric --> Priest["Priest (T4: Holy Vanguard)"]
-    Cultist --> Necromancer["Necromancer (T4: Dark Summoner)"]
+    Parent_Mage ["Mage"] --> Current ["Elementalist - Electromancer (T4)"]
+    Current --> MaxMastery ["Penguasaan Tertinggi (Mastery)"]
 ```

@@ -1,6 +1,6 @@
 # 🗝️ Database Item: Key Items (Barang Kunci, Segel & Perjanjian)
 
-Dokumen ini mencakup seluruh **21 Barang Kunci (Key Items)** dalam dunia Nusvanir yang terkait erat dengan alur narasi ekspedisi, gerbang wilayah sakral, dan ritual kontrak pemanggilan iblis untuk profesi khusus.
+Dokumen ini mencakup seluruh **25 Barang Kunci (Key Items)** dalam dunia Nusvanir yang terkait erat dengan alur narasi ekspedisi, gerbang wilayah sakral, ritual kontrak pemanggilan iblis, dan kitab pusaka utilitas eksplorasi (Grimoires).
 
 > [!NOTE]
 > **Aturan Mekanik Barang Kunci (Key Items):**
@@ -247,4 +247,45 @@ Dokumen ini mencakup seluruh **21 Barang Kunci (Key Items)** dalam dunia Nusvani
 - **Wilayah Terkait:** Raksamala / Endgame
 - **Deskripsi Lore:** *"Kontrak hitam tertinggi yang memungkinkan Necromancer memanggil Demon Lord Sangrahal."*
 - **Kegunaan Mekanik Game:** Item kunci tingkat Endgame tertinggi. Membuka pintu ke tahta Raja Iblis Sangrahal dan memungkinkan Necromancer mengakses sihir pemanggilan puncak *Dark Lord Descent*.
+
+
+---
+
+## 6. Kitab Pusaka Utilitas Eksplorasi (Field Utility Grimoires / HM System)
+
+| Nama Key Item | Subkategori | Rarity | Sumber Perolehan | Wilayah | Kegunaan Kunci |
+|---|---|---|---|---|---|
+| **Grimoire: Lumos** | `Grimoire` | 🟣 Epic | Quest / Kuil Cahaya | Dungeon / Anywhere | Mengajarkan mantra *Lumos* untuk menerangi gua gelap dan dungeon bawah tanah. |
+| **Grimoire: Garuda's Wings** | `Grimoire` | 🟣 Epic | Kuil Suci Sayendra | Nusa Sayendra | Mengajarkan teknik *Garuda's Wings* untuk melakukan Fast Travel instan antar waypoint aman. |
+| **Grimoire: Trailblaze** | `Grimoire` | 🟣 Epic | Petualang Senior / Gilda | Anywhere | Mengajarkan jurus *Trailblaze* untuk meremukkan rintangan batu padas dan reruntuhan di dungeon. |
+| **Grimoire: Water Strider** | `Grimoire` | 🟣 Epic | Roh Baruna / Rawa Purba | Danau & Dungeon Air | Mengajarkan mantra *Water Strider* untuk melangkah di atas permukaan air tenang di dalam dungeon. |
+
+
+### 🗝️ Grimoire: Lumos
+- **Subkategori:** `Grimoire` | **Kelangkaan:** 🟣 Epic
+- **Status Kepemilikan:** Barang Kunci Tidak Dijual (`0 Saka`)
+- **Sifat Item:** Permanen (Tidak habis saat digunakan)
+- **Mantra Terkait:** Skill #560 `Lumos`
+- **Kegunaan Mekanik Game:** Menerangi kegelapan pekat di gua bawah tanah, katakomba, atau makam kuno sehingga pandangan pemain terbuka luas. Di dalam pertarungan, dapat menyilaukan musuh (*Blind*).
+
+### 🗝️ Grimoire: Garuda's Wings
+- **Subkategori:** `Grimoire` | **Kelangkaan:** 🟣 Epic
+- **Status Kepemilikan:** Barang Kunci Tidak Dijual (`0 Saka`)
+- **Sifat Item:** Permanen (Tidak habis saat digunakan)
+- **Teknik Terkait:** Skill #561 `Garuda's Wings`
+- **Kegunaan Mekanik Game:** Memanggil hembusan angin suci Garuda untuk memindahkan party secara instan ke perkemahan, gerbang kota, atau waypoint kuil yang telah diaktifkan sebelumnya.
+
+### 🗝️ Grimoire: Trailblaze
+- **Subkategori:** `Grimoire` | **Kelangkaan:** 🟣 Epic
+- **Status Kepemilikan:** Barang Kunci Tidak Dijual (`0 Saka`)
+- **Sifat Item:** Permanen (Tidak habis saat digunakan)
+- **Jurus Terkait:** Skill #562 `Trailblaze`
+- **Kegunaan Mekanik Game:** Mengerahkan daya hantam fisik kinetik dahsyat untuk meremukkan batu padas rintangan, menyingkirkan reruntuhan kayu lapuk, dan menebas semak belukar berduri yang menutup akses rahasia dungeon.
+
+### 🗝️ Grimoire: Water Strider
+- **Subkategori:** `Grimoire` | **Kelangkaan:** 🟣 Epic
+- **Status Kepemilikan:** Barang Kunci Tidak Dijual (`0 Saka`)
+- **Sifat Item:** Permanen (Tidak habis saat digunakan)
+- **Mantra Terkait:** Skill #563 `Water Strider`
+- **Kegunaan Mekanik Game:** Membentuk pijakan heksagonal arus air di bawah kaki party sehingga mereka dapat menyeberangi danau bawah tanah atau rawa dungeon (khusus dungeon, tidak untuk world map laut lepas).
 

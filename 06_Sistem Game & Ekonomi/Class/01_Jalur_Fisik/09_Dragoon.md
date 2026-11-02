@@ -1,10 +1,10 @@
 ---
 title: Dragoon
-class_id: 27
+class_id: 9
 tier: 4
 branch: Jalur Fisik (Melee / Tank)
 level_cap: 50
-primary_role: Boss Killer / Burst Bruiser
+primary_role: Aerial Dragoon & High-Mobility Boss Killer
 tags:
   - Class_Database
   - Tier_4
@@ -19,15 +19,16 @@ Prajurit tombak yang menguasai lompatan dan serangan dari atas, meniru keganasan
 ---
 
 ## 1. Profil & Identitas Peran
-| Atribut Kelas | Rincian / Status |
+| Atribut Kelas | Rincian / Status Resmi |
 | :--- | :--- |
 | **Nama Resmi** | **Dragoon** |
-| **Class ID Database** | `CID: 27` |
-| **Tier Penguasaan** | `Tier 4` *(Level Cap: 50)* |
-| **Promosi Dari** | `Mercenary` |
-| **Promosi Lanjutan** | `Sky Sovereign (Tier 5)` |
-| **Peran Utama** | `Boss Killer / Burst Bruiser` |
-| **Kelemahan Taktis** | *High offense; not a full tank and still resource-dependent.* |
+| **Class ID Database** | `CID: 9` |
+| **Tier Penguasaan** | `Tier 4` *(Level Cap: Lv. 50)* |
+| **Promosi Dari** | `Knight` |
+| **Promosi Lanjutan** | `Sky Sovereign` |
+| **Peran Utama** | `Aerial Dragoon & High-Mobility Boss Killer` |
+| **Pertumbuhan Stat Alami** | `+2 STR, +2 AGI, +1 DEX` per Job Level |
+
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
@@ -36,12 +37,11 @@ Prajurit tombak yang menguasai lompatan dan serangan dari atas, meniru keganasan
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **56** | **6** | **22** | **12** | **36** | **30** |
 
-* **Peringkat Atribut Dasar:** `STR: S | INT: E | DEX: A | LUK: B | AGI: S | VIT: A`
 * **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+2 STR, +2 AGI, +1 DEX`
-* **Kurva Kebutuhan EXP:** `Tier 4 [38, 28, 38, 38]`
+* **Kurva EXP Kelas:** `Tier 4` *(Batas Maksimum: Lv. 50)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
-*Nilai di bawah dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi Nusvanir (sebelum bonus perlengkapan & alokasi poin pemain):*
+*Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
 
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
@@ -49,61 +49,47 @@ Prajurit tombak yang menguasai lompatan dan serangan dari atas, meniru keganasan
 | **Max HP** | `780` | `Base 50 + (VIT 30 * 15) + (STR 56 * 5)` |
 | **Max MP** | `68` | `Base 20 + (INT 6 * 8)` |
 | **Max SP** | `282` | `Base 20 + (VIT 30 * 5) + (STR 56 * 2)` *(Preserved antar battle)* |
-| **ATK** | `123` | `(STR 56 * 2) + (DEX 22 * 0.5)` *(Melee)* |
-| **DEF** | `73` | `Base + (VIT 30 * 1.5) + (STR 56 * 0.5)` |
-| **MAT** | `12` | `Base + (INT 6 * 2)` |
-| **MDF** | `31` | `Base + (INT 6 * 1.2) + (VIT 30 * 0.8)` |
-| **Action Speed** | `54` | `Base + (AGI 36 * 1.5)` |
+| **ATK** | `123` | `(STR 56 * 2) + (DEX 22 * 0.5)` |
+| **DEF** | `78` | `Base 5 + (VIT 30 * 1.5) + (STR 56 * 0.5)` |
+| **MAT** | `14` | `Base 2 + (INT 6 * 2)` |
+| **MDF** | `36` | `Base 5 + (INT 6 * 1.2) + (VIT 30 * 0.8)` |
+| **Action Speed** | `59` | `Base 5 + (AGI 36 * 1.5)` |
 
-#### 2. Presisi, Kritikal & Regenerasi Giliran (X-Param & S-Param)
+#### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `89.4%` | `0.85 + (DEX 22 * 0.002)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `9.8%` | `0.02 + (AGI 36 * 0.002) + (LUK 12 * 0.0005)` (Cap 80%) |
-| **Critical Rate (CRI)** | `8.6%` | `0.03 + (DEX 22 * 0.002) + (LUK 12 * 0.001)` (Cap 85%) |
-| **Critical Evasion (CEV)** | `4.8%` | `(LUK 12 * 0.0015) + (VIT 30 * 0.001)` |
-| **Critical Damage (CDMG)** | `171.2%` | `1.5 + (STR 56 * 0.003) + (DEX 22 * 0.002)` |
-| **Guard Efficiency (GRD)** | `115.0%` | `1.0 + (VIT 30 * 0.005)` *(Mitigasi saat bertahan)* |
-| **HP Regen / Turn (HRG)** | `0.90%` | `VIT 30 * 0.0003` |
-| **MP Regen / Turn (MRG)** | `0.18%` | `INT 6 * 0.0003` |
-| **SP Regen / Turn (TRG)** | `5.04%` | `0.03 + (AGI 36 * 0.0004) + (VIT 30 * 0.0002)` |
+| **Hit Rate (HIT)** | `89.4%` | `85% + (DEX 22 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `9.8%` | `2% + (AGI 36 * 0.2%) + (LUK 12 * 0.05%)` |
+| **Critical Rate (CRI)** | `8.6%` | `3% + (DEX 22 * 0.2%) + (LUK 12 * 0.1%)` |
+| **Critical Evasion (CEV)** | `4.8%` | `(LUK 12 * 0.15%) + (VIT 30 * 0.1%)` |
+| **Critical Damage (CDMG)** | `171.2%` | `150% + (STR 56 * 0.3%) + (DEX 22 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `115.0%` | `100% + (VIT 30 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.90%` | `VIT 30 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `0.18%` | `INT 6 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `5.04%` | `3% + (AGI 36 * 0.04%) + (VIT 30 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
-* **Innate Trait:** `Skyhunter Physique`
-* **Senjata yang Dapat Digunakan:** 04 Spear
-* **Zirah & Pelindung:** 04 Heavy Armor, 03 Light Armor
-* **Tipe Skill yang Dibuka (Skill Types):** `03 Skill, 04 Summon, 05 Ultimate` *(Skill pasif aktif otomatis via YEP_AutoPassiveStates)*
+* **Senjata yang Dapat Digunakan:** `Spear`
+* **Zirah & Pelindung:** `Heavy Armor`, `Light Armor`, `Basic Clothes`
+* **Tipe Skill yang Dibuka (Skill Types):** `Skill`, `Ultimate`
+* **Skill Pasif:** Aktif otomatis via plugin `YEP_AutoPassiveStates` berdasarkan traits kelas.
 
 ## 3. Daftar Lengkap Skill & Pembelajaran (Learnings)
-*Seluruh skill di bawah ini otomatis terbuka saat mencapai Class Level yang ditentukan.*
+*Seluruh skill di bawah otomatis terbuka saat mencapai Job Level yang ditentukan dan tetap tersimpan permanen saat berpindah kelas:*
 
-| Level | Nama Skill | Tipe / Elemen | Biaya | Target | Formula / Efek Matematis | Deskripsi & Catatan |
-| :---: | :--- | :--- | :---: | :--- | :--- | :--- |
-| **1.0** | **Dragon Hunter's Instinct** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | - |
-| **1.0** | **Draconic Thrust** | `03 Skill` / `01 Neutral` | `10 SP` | One Enemy | `Math.max(1, a.atk * 2.1 - b.def * 0.3)` | a.atk * 2.1 - b.def * 0.3 |
-| **5.0** | **Dragon Leap** | `03 Skill` / `01 Neutral` | `14 SP` | One Enemy | `Math.max(1, a.atk * 2.5 - b.def * 0.2)` | a.atk * 2.5 - b.def * 0.2 | High Jump: becomes untargetable until next action, then strikes target |
-| **10.0** | **Scale Hardening** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | Physical Damage -15%, Dragon/Boss Damage +10% |
-| **15.0** | **Dragon Dance** | `03 Skill` / `01 Neutral` | `16 SP` | All Enemies | `Math.max(1, a.atk * 1.3 - b.def * 0.4)` | a.atk * 1.3 - b.def * 0.4 |
-| **20.0** | **Draconic Pact Transformation** | `03 Skill` / `01 Neutral` | `24 SP` | User | `-` | For 3 turns: ATK +25%, DEF +20%, gains Dragon element; damage taken +10% | Draconic Form: ATK +25%, DEF +20%, Dragon element; damage taken +10% (3 turns) *(Efek: Apply FX State 333 (FX 1060 - Draconic Pact Transformation) as specified)* |
-| **25.0** | **Dragon Fang** | `03 Skill` / `01 Neutral` | `22 SP` | One Enemy | `Math.max(1, a.atk * 1.35 - b.def * 0.3)` | a.atk * 1.35 - b.def * 0.3 per hit (2 hits) |
-| **31.0** | **Wyvern Summon** | `04 Summon` / `01 Neutral` | `30 SP` | Custom Mixed Scope | `-` | Wyvern auto-attack: a.atk * 1.0; duration 4 turns | Summons a Wyvern for 4 turns. Wyvern auto-attack deals a.atk * 1.0. *(Efek: Apply FX State 334 (FX 1062 - Wyvern Summon) as specified)* |
-| **36.0** | **Dragon's Wrath** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | ATK +15%; attacks against Boss/Dragon targets gain +10% damage |
-| **40.0** | **Skyfall Descending** | `03 Skill` / `01 Neutral` | `35 SP` | All Enemies | `Math.max(1, a.atk * 2.2 - b.def * 0.2)` | a.atk * 2.2 - b.def * 0.2 | If riding Wyvern: damage x1.35 |
-| **45.0** | **Dragon Slayer's Judgment** | `05 Ultimate` / `01 Neutral` | `45 SP` | One Enemy | `Math.max(1, a.atk * 5.0 - b.def * 0.0)` | a.atk * 5.0 - b.def * 0.0 | True physical damage that ignores DEF; +30% damage against Boss targets |
+| Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
+| :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Lv 35** | **Dragon Leap** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `30 SP` | 1 Musuh | `a.atk * 3.0 - b.def * 0.2` | - | 📜 `Scroll: Dragon Leap` (`#437`) | Melompat tinggi ke angkasa lalu menghujam dengan tombak naga. |
+| **Lv 38** | **Draconic Thrust** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `24 SP` | 1 Musuh | `a.atk * 2.4 - b.def * 0.1` | - | 📜 `Scroll: Draconic Thrust` (`#438`) | Tikaman tombak naga menembus 35% DEF target. |
+| **Lv 40** | **Dragon Scale Guard** | `P3: Multi-Target AoE` | `Skill` / `None` | `20 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Dragon Scale Guard` (`#439`) | Sisik pelindung naga: Kebal efek status buruk + DEF +30%. |
+| **Lv 42** | **Wyvern Dive** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `38 SP` | Semua Musuh | `a.atk * 2.5 - b.def * 0.2` | - | 📜 `Scroll: Wyvern Dive` (`#440`) | Hantaman menyelam dari langit menyapu seluruh musuh. |
+| **Lv 45** | **Dragon King Roar** | `P5: Jurus Pamungkas (Ultimate)` | `Ultimate` / `Fire` | `50 SP` | Semua Musuh | `a.atk * 4.5 - b.def * 0.1` | - | ⭐ **Eksklusif (Ultimate)** | Ultimate: Raungan naga purba membakar seisi ruangan. |
 
 ---
 
 ## 4. Alur Evolusi & Percabangan Kelas
 ```mermaid
 graph LR
-    Fighter["Fighter (T1)"] --> Warrior["Warrior (T2: Offense)"]
-    Fighter --> Squire["Squire (T2: Defense)"]
-    Fighter --> Brawler["Brawler (T2: Agility)"]
-    Warrior --> Mercenary["Mercenary (T3)"]
-    Squire --> Knight["Knight (T3)"]
-    Brawler --> MartialArtist["Martial Artist (T3)"]
-    Mercenary --> Dragoon["Dragoon (T4: Aerial)"]
-    Knight --> Champion["Champion (T4: Tank Juggernaut)"]
-    Knight --> Paladin["Paladin (T4: Holy Guard)"]
-    MartialArtist --> Monk["Monk (T4: Chi Burst)"]
+    Parent_Knight ["Knight"] --> Current ["Dragoon (T4)"]
+    Current --> Next_Sky_Sovereign ["Sky Sovereign"]
 ```

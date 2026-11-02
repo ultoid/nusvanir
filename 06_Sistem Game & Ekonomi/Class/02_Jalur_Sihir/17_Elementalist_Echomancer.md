@@ -1,10 +1,10 @@
 ---
 title: Elementalist - Echomancer
-class_id: 44
+class_id: 31
 tier: 4
-branch: Jalur Sihir (Magic / Support)
+branch: Jalur Sihir (Arcane / Elemen)
 level_cap: 50
-primary_role: Accuracy / Sonic Utility
+primary_role: Sonic Vibration & Silence Disruption Caster
 tags:
   - Class_Database
   - Tier_4
@@ -12,22 +12,23 @@ tags:
 ---
 
 # 🛡️ Database Kelas: Elementalist - Echomancer
-> **Cabang:** `Jalur Sihir (Magic / Support)` | **Tingkat:** `Tier 4` | **Batas Level:** `Lv. 1 – 50`
+> **Cabang:** `Jalur Sihir (Arcane / Elemen)` | **Tingkat:** `Tier 4` | **Batas Level:** `Lv. 1 – 50`
 
 Penyihir gema yang menjadikan suara, resonansi, dan getaran sebagai medium untuk sihir yang tidak biasa.
 
 ---
 
 ## 1. Profil & Identitas Peran
-| Atribut Kelas | Rincian / Status |
+| Atribut Kelas | Rincian / Status Resmi |
 | :--- | :--- |
 | **Nama Resmi** | **Elementalist - Echomancer** |
-| **Class ID Database** | `CID: 44` |
-| **Tier Penguasaan** | `Tier 4` *(Level Cap: 50)* |
+| **Class ID Database** | `CID: 31` |
+| **Tier Penguasaan** | `Tier 4` *(Level Cap: Lv. 50)* |
 | **Promosi Dari** | `Mage` |
-| **Promosi Lanjutan** | `Archmage (Tier 5)` |
-| **Peran Utama** | `Accuracy / Sonic Utility` |
-| **Kelemahan Taktis** | *Utility-heavy; lower raw burst than Pyro/Electro.* |
+| **Promosi Lanjutan** | `—` |
+| **Peran Utama** | `Sonic Vibration & Silence Disruption Caster` |
+| **Pertumbuhan Stat Alami** | `+3 INT, +1 DEX, +1 AGI` per Job Level |
+
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
@@ -36,12 +37,11 @@ Penyihir gema yang menjadikan suara, resonansi, dan getaran sebagai medium untuk
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **8** | **58** | **28** | **18** | **26** | **22** |
 
-* **Peringkat Atribut Dasar:** `STR: E | INT: S+ | DEX: A+ | LUK: A | AGI: A | VIT: B`
 * **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+3 INT, +1 DEX, +1 AGI`
-* **Kurva Kebutuhan EXP:** `Tier 4 [40, 30, 40, 40]`
+* **Kurva EXP Kelas:** `Tier 4` *(Batas Maksimum: Lv. 50)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
-*Nilai di bawah dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi Nusvanir (sebelum bonus perlengkapan & alokasi poin pemain):*
+*Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
 
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
@@ -49,58 +49,46 @@ Penyihir gema yang menjadikan suara, resonansi, dan getaran sebagai medium untuk
 | **Max HP** | `420` | `Base 50 + (VIT 22 * 15) + (STR 8 * 5)` |
 | **Max MP** | `484` | `Base 20 + (INT 58 * 8)` |
 | **Max SP** | `146` | `Base 20 + (VIT 22 * 5) + (STR 8 * 2)` *(Preserved antar battle)* |
-| **ATK** | `30` | `(STR 8 * 2) + (DEX 28 * 0.5)` *(Melee)* |
-| **DEF** | `37` | `Base + (VIT 22 * 1.5) + (STR 8 * 0.5)` |
-| **MAT** | `116` | `Base + (INT 58 * 2)` |
-| **MDF** | `87` | `Base + (INT 58 * 1.2) + (VIT 22 * 0.8)` |
-| **Action Speed** | `39` | `Base + (AGI 26 * 1.5)` |
+| **ATK** | `22` | `(STR 8 * 2) + (DEX 28 * 0.5)` |
+| **DEF** | `42` | `Base 5 + (VIT 22 * 1.5) + (STR 8 * 0.5)` |
+| **MAT** | `118` | `Base 2 + (INT 58 * 2)` |
+| **MDF** | `91` | `Base 5 + (INT 58 * 1.2) + (VIT 22 * 0.8)` |
+| **Action Speed** | `44` | `Base 5 + (AGI 26 * 1.5)` |
 
-#### 2. Presisi, Kritikal & Regenerasi Giliran (X-Param & S-Param)
+#### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `90.6%` | `0.85 + (DEX 28 * 0.002)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `8.1%` | `0.02 + (AGI 26 * 0.002) + (LUK 18 * 0.0005)` (Cap 80%) |
-| **Critical Rate (CRI)** | `10.4%` | `0.03 + (DEX 28 * 0.002) + (LUK 18 * 0.001)` (Cap 85%) |
-| **Critical Evasion (CEV)** | `4.9%` | `(LUK 18 * 0.0015) + (VIT 22 * 0.001)` |
-| **Critical Damage (CDMG)** | `158.0%` | `1.5 + (STR 8 * 0.003) + (DEX 28 * 0.002)` |
-| **Guard Efficiency (GRD)** | `111.0%` | `1.0 + (VIT 22 * 0.005)` *(Mitigasi saat bertahan)* |
-| **HP Regen / Turn (HRG)** | `0.66%` | `VIT 22 * 0.0003` |
-| **MP Regen / Turn (MRG)** | `1.74%` | `INT 58 * 0.0003` |
-| **SP Regen / Turn (TRG)** | `4.48%` | `0.03 + (AGI 26 * 0.0004) + (VIT 22 * 0.0002)` |
+| **Hit Rate (HIT)** | `90.6%` | `85% + (DEX 28 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `8.1%` | `2% + (AGI 26 * 0.2%) + (LUK 18 * 0.05%)` |
+| **Critical Rate (CRI)** | `10.4%` | `3% + (DEX 28 * 0.2%) + (LUK 18 * 0.1%)` |
+| **Critical Evasion (CEV)** | `4.9%` | `(LUK 18 * 0.15%) + (VIT 22 * 0.1%)` |
+| **Critical Damage (CDMG)** | `158.0%` | `150% + (STR 8 * 0.3%) + (DEX 28 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `111.0%` | `100% + (VIT 22 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.66%` | `VIT 22 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `1.74%` | `INT 58 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `4.48%` | `3% + (AGI 26 * 0.04%) + (VIT 22 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
-* **Innate Trait:** `Resonant Mind`
-* **Senjata yang Dapat Digunakan:** 06 Staff, 07 Rune
-* **Zirah & Pelindung:** 02 Magic Robe
-* **Tipe Skill yang Dibuka (Skill Types):** `02 Black Magic, 05 Ultimate` *(Skill pasif aktif otomatis via YEP_AutoPassiveStates)*
+* **Senjata yang Dapat Digunakan:** `Staff`, `Rune`
+* **Zirah & Pelindung:** `Magic Robe`, `Basic Clothes`
+* **Tipe Skill yang Dibuka (Skill Types):** `Black Magic`, `Ultimate`
+* **Skill Pasif:** Aktif otomatis via plugin `YEP_AutoPassiveStates` berdasarkan traits kelas.
 
 ## 3. Daftar Lengkap Skill & Pembelajaran (Learnings)
-*Seluruh skill di bawah ini otomatis terbuka saat mencapai Class Level yang ditentukan.*
+*Seluruh skill di bawah otomatis terbuka saat mencapai Job Level yang ditentukan dan tetap tersimpan permanen saat berpindah kelas:*
 
-| Level | Nama Skill | Tipe / Elemen | Biaya | Target | Formula / Efek Matematis | Deskripsi & Catatan |
-| :---: | :--- | :--- | :---: | :--- | :--- | :--- |
-| **1.0** | **Sonic Resonance** | `Passive` / `09 Sound` | `0 SP` | User | `-` | Sonic Damage +25%; Hit Rate +10%; Silence Resistance +30% |
-| **1.0** | **Sonar Ping** | `02 Black Magic` / `09 Sound` | `10 SP` | One Enemy | `Math.max(1, a.mat * 1.5 - b.mdf * 0.1)` | a.mat * 1.5 - b.mdf * 0.1; ignores 30% M.DEF | Ignores 30% M.DEF |
-| **5.0** | **Ultrasonic Pulse** | `02 Black Magic` / `09 Sound` | `22 SP` | All Enemies | `Math.max(1, a.mat * 1.3 - b.mdf * 0.3)` | a.mat * 1.3 - b.mdf * 0.3 |
-| **12.0** | **Active Echolocation** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | Hit Rate +15%; reveals Stealth; Sonic skills ignore 15% Evasion |
-| **18.0** | **Super Sonic Blast** | `02 Black Magic` / `09 Sound` | `28 SP` | All Enemies (exact 3 targets need plugin) | `Math.max(1, a.mat * 2.0 - b.mdf * 0.0)` | a.mat * 2.0 - b.mdf * 0.0; ignores 50% M.DEF |
-| **22.0** | **Frequency Tuning** | `02 Black Magic` / `09 Sound` | `24 SP` | User | `-` | Sonic Damage +25%; Skill Accuracy +20% (3 turns) *(Efek: Apply FX State 420 (FX 1242 - Frequency Tuning) as specified)* |
-| **25.0** | **Infrasonic Suppression** | `02 Black Magic` / `01 Neutral` | `26 SP` | All Enemies | `-` | Enemy ATK/M.ATK -15% and Silence Resistance -20% (3 turns) *(Efek: Apply FX State 421 (FX 1243 - Infrasonic Suppression) as specified)* |
-| **28.0** | **Vibrational Implosion** | `02 Black Magic` / `09 Sound` | `32 SP` | One Enemy | `Math.max(1, a.mat * 2.0 - b.mdf * 0.1)` | a.mat * 2.0 - b.mdf * 0.1; ignores 30% M.DEF |
-| **45.0** | **Absolute Vacuum Void** | `05 Ultimate` / `09 Sound` | `55 SP` | Field / Custom Scope | `Math.max(1, a.mat * 7.5 - b.mdf * 0.0)` | a.mat * 7.5 - b.mdf * 0.0 | Sure Hit; creates Vacuum Field for 3 turns: enemy Hit Rate -15% and Sonic damage taken +15%. No extra collapse damage. *(Efek: Apply FX State 422 (FX 1245 - Absolute Vacuum Void) as specified)* |
+| Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
+| :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Lv 40** | **Ultrasonic Pulse** | `P1: Single Target Finisher` | `Black Magic` / `Sound` | `40 MP` | Semua Musuh | `a.mat * 2.5 - b.mdf * 0.2` | Silence (100%) | 📜 `Scroll: Ultrasonic Pulse` (`#498`) | Gelombang ultrasonik memekakkan telinga -> Silence. |
+| **Lv 42** | **Sonic Screech** | `P2: Utility / Buff / Stance` | `Black Magic` / `Sound` | `32 MP` | 1 Musuh | `a.mat * 3.0 - b.mdf * 0.1` | Confuse (100%) | 📜 `Scroll: Sonic Screech` (`#499`) | Jeritan sonik menusuk gendang telinga -> Confuse. |
+| **Lv 45** | **Infrasonic Mute** | `P3: Multi-Target AoE` | `Black Magic` / `Sound` | `28 MP` | 1 Musuh | *Non-Damage / Buff* | Silence (100%) | 📜 `Scroll: Infrasonic Mute` (`#500`) | Getaran infrasonik mematikan mantra -> Mengakibatkan Silence. |
+| **Lv 48** | **Vibrational Burst** | `P4: Breaker / Status Infliction` | `Black Magic` / `Sound` | `55 MP` | Semua Musuh | `a.mat * 3.8 - b.mdf * 0.1` | - | 📜 `Scroll: Vibrational Burst` (`#501`) | Ledakan resonansi getaran memecahkan organ dalam lawan. |
 
 ---
 
 ## 4. Alur Evolusi & Percabangan Kelas
 ```mermaid
 graph LR
-    Apprentice["Apprentice (T1)"] --> Magician["Magician (T2: Caster)"]
-    Apprentice --> Acolyte["Acolyte (T2: Healer)"]
-    Apprentice --> Occultist["Occultist (T2: Dark)"]
-    Magician --> Mage["Mage (T3)"]
-    Acolyte --> Cleric["Cleric (T3)"]
-    Occultist --> Cultist["Cultist (T3)"]
-    Mage --> Elementalist["Elementalist (T4: 8 Cabang Elemen)"]
-    Cleric --> Priest["Priest (T4: Holy Vanguard)"]
-    Cultist --> Necromancer["Necromancer (T4: Dark Summoner)"]
+    Parent_Mage ["Mage"] --> Current ["Elementalist - Echomancer (T4)"]
+    Current --> MaxMastery ["Penguasaan Tertinggi (Mastery)"]
 ```

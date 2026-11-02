@@ -1,10 +1,10 @@
 ---
 title: Brawler
-class_id: 23
+class_id: 4
 tier: 2
 branch: Jalur Fisik (Melee / Tank)
 level_cap: 30
-primary_role: Dodge / Combo Fighter
+primary_role: Combo Striker & Dodge Fighter
 tags:
   - Class_Database
   - Tier_2
@@ -19,15 +19,16 @@ Petarung keras yang mengandalkan tinju, refleks, dan ketangguhan tubuh untuk men
 ---
 
 ## 1. Profil & Identitas Peran
-| Atribut Kelas | Rincian / Status |
+| Atribut Kelas | Rincian / Status Resmi |
 | :--- | :--- |
 | **Nama Resmi** | **Brawler** |
-| **Class ID Database** | `CID: 23` |
-| **Tier Penguasaan** | `Tier 2` *(Level Cap: 30)* |
-| **Promosi Dari** | `—` |
+| **Class ID Database** | `CID: 4` |
+| **Tier Penguasaan** | `Tier 2` *(Level Cap: Lv. 30)* |
+| **Promosi Dari** | `Fighter` |
 | **Promosi Lanjutan** | `Martial Artist` |
-| **Peran Utama** | `Dodge / Combo Fighter` |
-| **Kelemahan Taktis** | *Lower DEF; relies on evasion and SP flow.* |
+| **Peran Utama** | `Combo Striker & Dodge Fighter` |
+| **Pertumbuhan Stat Alami** | `+1 STR, +1 AGI, +1 DEX` per Job Level |
+
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
@@ -36,12 +37,11 @@ Petarung keras yang mengandalkan tinju, refleks, dan ketangguhan tubuh untuk men
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **14** | **2** | **8** | **6** | **14** | **8** |
 
-* **Peringkat Atribut Dasar:** `STR: A | INT: E | DEX: B | LUK: C | AGI: A | VIT: C`
 * **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+1 STR, +1 AGI, +1 DEX`
-* **Kurva Kebutuhan EXP:** `Tier 2 [28, 18, 25, 25]`
+* **Kurva EXP Kelas:** `Tier 2` *(Batas Maksimum: Lv. 30)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
-*Nilai di bawah dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi Nusvanir (sebelum bonus perlengkapan & alokasi poin pemain):*
+*Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
 
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
@@ -49,58 +49,46 @@ Petarung keras yang mengandalkan tinju, refleks, dan ketangguhan tubuh untuk men
 | **Max HP** | `240` | `Base 50 + (VIT 8 * 15) + (STR 14 * 5)` |
 | **Max MP** | `36` | `Base 20 + (INT 2 * 8)` |
 | **Max SP** | `88` | `Base 20 + (VIT 8 * 5) + (STR 14 * 2)` *(Preserved antar battle)* |
-| **ATK** | `32` | `(STR 14 * 2) + (DEX 8 * 0.5)` *(Melee)* |
-| **DEF** | `19` | `Base + (VIT 8 * 1.5) + (STR 14 * 0.5)` |
-| **MAT** | `4` | `Base + (INT 2 * 2)` |
-| **MDF** | `9` | `Base + (INT 2 * 1.2) + (VIT 8 * 0.8)` |
-| **Action Speed** | `21` | `Base + (AGI 14 * 1.5)` |
+| **ATK** | `32` | `(STR 14 * 2) + (DEX 8 * 0.5)` |
+| **DEF** | `24` | `Base 5 + (VIT 8 * 1.5) + (STR 14 * 0.5)` |
+| **MAT** | `6` | `Base 2 + (INT 2 * 2)` |
+| **MDF** | `13` | `Base 5 + (INT 2 * 1.2) + (VIT 8 * 0.8)` |
+| **Action Speed** | `26` | `Base 5 + (AGI 14 * 1.5)` |
 
-#### 2. Presisi, Kritikal & Regenerasi Giliran (X-Param & S-Param)
+#### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `86.6%` | `0.85 + (DEX 8 * 0.002)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `5.1%` | `0.02 + (AGI 14 * 0.002) + (LUK 6 * 0.0005)` (Cap 80%) |
-| **Critical Rate (CRI)** | `5.2%` | `0.03 + (DEX 8 * 0.002) + (LUK 6 * 0.001)` (Cap 85%) |
-| **Critical Evasion (CEV)** | `1.7%` | `(LUK 6 * 0.0015) + (VIT 8 * 0.001)` |
-| **Critical Damage (CDMG)** | `155.8%` | `1.5 + (STR 14 * 0.003) + (DEX 8 * 0.002)` |
-| **Guard Efficiency (GRD)** | `104.0%` | `1.0 + (VIT 8 * 0.005)` *(Mitigasi saat bertahan)* |
-| **HP Regen / Turn (HRG)** | `0.24%` | `VIT 8 * 0.0003` |
-| **MP Regen / Turn (MRG)** | `0.06%` | `INT 2 * 0.0003` |
-| **SP Regen / Turn (TRG)** | `3.72%` | `0.03 + (AGI 14 * 0.0004) + (VIT 8 * 0.0002)` |
+| **Hit Rate (HIT)** | `86.6%` | `85% + (DEX 8 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `5.1%` | `2% + (AGI 14 * 0.2%) + (LUK 6 * 0.05%)` |
+| **Critical Rate (CRI)** | `5.2%` | `3% + (DEX 8 * 0.2%) + (LUK 6 * 0.1%)` |
+| **Critical Evasion (CEV)** | `1.7%` | `(LUK 6 * 0.15%) + (VIT 8 * 0.1%)` |
+| **Critical Damage (CDMG)** | `155.8%` | `150% + (STR 14 * 0.3%) + (DEX 8 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `104.0%` | `100% + (VIT 8 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.24%` | `VIT 8 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `0.06%` | `INT 2 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `3.72%` | `3% + (AGI 14 * 0.04%) + (VIT 8 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
-* **Innate Trait:** `Flowing Momentum`
-* **Senjata yang Dapat Digunakan:** 03 Gloves, 04 Spear
-* **Zirah & Pelindung:** 01 Basic Clothes, 03 Light Armor
-* **Tipe Skill yang Dibuka (Skill Types):** `03 Skill, 05 Ultimate` *(Skill pasif aktif otomatis via YEP_AutoPassiveStates)*
+* **Senjata yang Dapat Digunakan:** `Gloves`, `Spear`
+* **Zirah & Pelindung:** `Basic Clothes`, `Light Armor`
+* **Tipe Skill yang Dibuka (Skill Types):** `Skill`, `Ultimate`
+* **Skill Pasif:** Aktif otomatis via plugin `YEP_AutoPassiveStates` berdasarkan traits kelas.
 
 ## 3. Daftar Lengkap Skill & Pembelajaran (Learnings)
-*Seluruh skill di bawah ini otomatis terbuka saat mencapai Class Level yang ditentukan.*
+*Seluruh skill di bawah otomatis terbuka saat mencapai Job Level yang ditentukan dan tetap tersimpan permanen saat berpindah kelas:*
 
-| Level | Nama Skill | Tipe / Elemen | Biaya | Target | Formula / Efek Matematis | Deskripsi & Catatan |
-| :---: | :--- | :--- | :---: | :--- | :--- | :--- |
-| **1.0** | **Rapid Fists** | `03 Skill` / `01 Neutral` | `10 SP` | One Enemy | `Math.max(1, a.atk * 0.45 - b.def * 0.15)` | a.atk * 0.45 - b.def * 0.15 per hit (3 hits, Crit: Yes) |
-| **3.0** | **Muscle Training** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | Agility +8% & Evasion Rate +5% |
-| **7.0** | **Inner Focus** | `03 Skill` / `01 Neutral` | `5 MP / 12 SP` | User | `-` | Critical Rate +20% (2 turns) *(Efek: Apply FX State 312 (FX 1020 - Inner Focus) as specified)* |
-| **11.0** | **Low Sweep** | `03 Skill` / `01 Neutral` | `16 SP` | One Enemy | `Math.max(1, a.atk * 1.1 - b.def * 0.5)` | a.atk * 1.1 - b.def * 0.5; Enemy AGI -15% (2 turns) *(Efek: Apply FX State 313 (FX 1021 - Low Sweep) as specified)* |
-| **16.0** | **Adrenaline Rush** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | SP Charge Rate +15% when dealing damage |
-| **21.0** | **Counter Stance** | `03 Skill` / `01 Neutral` | `15 SP` | User | `-` | Counter Attack +30% (1 turn) *(Efek: Apply FX State 315 (FX 1023 - Counter Stance) as specified)* |
-| **26.0** | **Iron Fist** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | Attack +12% & Ignore 8% DEF |
-| **30.0** | **Falling Comet Fist** | `05 Ultimate` / `01 Neutral` | `30 SP` | One Enemy | `Math.max(1, a.atk * 2.4 - b.def * 0.25)` | a.atk * 2.4 - b.def * 0.25 (Crit: Yes) |
+| Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
+| :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Lv 10** | **Flurry Punches** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `(a.atk * 0.7 - b.def * 0.1) * 3` | - | 📜 `Scroll: Flurry Punches` (`#444`) | 3 rentetan pukulan cepat beruntun. |
+| **Lv 12** | **Adrenaline Surge** | `P2: Utility / Buff / Stance` | `Skill` / `None` | `15 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Adrenaline Surge` (`#445`) | Lonjakan adrenalin: Memulihkan 25% Max SP seketika. |
+| **Lv 15** | **Chi Blast** | `P3: Multi-Target AoE` | `Skill` / `Neutral` | `16 SP` | 1 Musuh | `a.atk * 1.8 - b.def * 0.2` | - | 📜 `Scroll: Chi Blast` (`#446`) | Tembakan hawa chi jarak dekat mengabaikan 20% DEF. |
+| **Lv 18** | **Nerve Strike** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `20 SP` | 1 Musuh | `a.atk * 1.5 - b.def * 0.3` | Paralyze (100%) | 📜 `Scroll: Nerve Strike` (`#447`) | Menotok saraf musuh -> Mengakibatkan Paralyze. |
 
 ---
 
 ## 4. Alur Evolusi & Percabangan Kelas
 ```mermaid
 graph LR
-    Fighter["Fighter (T1)"] --> Warrior["Warrior (T2: Offense)"]
-    Fighter --> Squire["Squire (T2: Defense)"]
-    Fighter --> Brawler["Brawler (T2: Agility)"]
-    Warrior --> Mercenary["Mercenary (T3)"]
-    Squire --> Knight["Knight (T3)"]
-    Brawler --> MartialArtist["Martial Artist (T3)"]
-    Mercenary --> Dragoon["Dragoon (T4: Aerial)"]
-    Knight --> Champion["Champion (T4: Tank Juggernaut)"]
-    Knight --> Paladin["Paladin (T4: Holy Guard)"]
-    MartialArtist --> Monk["Monk (T4: Chi Burst)"]
+    Parent_Fighter ["Fighter"] --> Current ["Brawler (T2)"]
+    Current --> Next_Martial_Artist ["Martial Artist"]
 ```

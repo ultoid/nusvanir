@@ -1,10 +1,10 @@
 ---
 title: Archer
-class_id: 47
+class_id: 40
 tier: 2
-branch: Jalur Lincah (Ranged / Assassin)
+branch: Jalur Lincah (Ranged / Speed)
 level_cap: 30
-primary_role: Ranged Precision DPS
+primary_role: Precision Long-Range Marksman
 tags:
   - Class_Database
   - Tier_2
@@ -12,22 +12,23 @@ tags:
 ---
 
 # 🛡️ Database Kelas: Archer
-> **Cabang:** `Jalur Lincah (Ranged / Assassin)` | **Tingkat:** `Tier 2` | **Batas Level:** `Lv. 1 – 30`
+> **Cabang:** `Jalur Lincah (Ranged / Speed)` | **Tingkat:** `Tier 2` | **Batas Level:** `Lv. 1 – 30`
 
 Pemanah terlatih yang mengandalkan ketenangan, ketepatan, dan jarak untuk menjatuhkan musuh sebelum mereka mendekat.
 
 ---
 
 ## 1. Profil & Identitas Peran
-| Atribut Kelas | Rincian / Status |
+| Atribut Kelas | Rincian / Status Resmi |
 | :--- | :--- |
 | **Nama Resmi** | **Archer** |
-| **Class ID Database** | `CID: 47` |
-| **Tier Penguasaan** | `Tier 2` *(Level Cap: 30)* |
-| **Promosi Dari** | `—` |
+| **Class ID Database** | `CID: 40` |
+| **Tier Penguasaan** | `Tier 2` *(Level Cap: Lv. 30)* |
+| **Promosi Dari** | `Scout` |
 | **Promosi Lanjutan** | `Ranger` |
-| **Peran Utama** | `Ranged Precision DPS` |
-| **Kelemahan Taktis** | *Low physical durability; limited melee safety.* |
+| **Peran Utama** | `Precision Long-Range Marksman` |
+| **Pertumbuhan Stat Alami** | `+2 DEX, +1 AGI` per Job Level |
+
 
 ## 2. Parameter Pertumbuhan & Karakteristik (Turn-Based RPG)
 
@@ -36,12 +37,11 @@ Pemanah terlatih yang mengandalkan ketenangan, ketepatan, dan jarak untuk menjat
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **6** | **2** | **16** | **7** | **12** | **6** |
 
-* **Peringkat Atribut Dasar:** `STR: C | INT: E | DEX: A | LUK: B | AGI: B | VIT: D`
 * **Pertumbuhan Stat Alami (Fixed Stat Growth per Class Level):** `+2 DEX, +1 AGI`
-* **Kurva Kebutuhan EXP:** `Tier 2 [28, 18, 28, 28]`
+* **Kurva EXP Kelas:** `Tier 2` *(Batas Maksimum: Lv. 30)*
 
 ### B. Stat Turunan Awal (Baseline Derived Stats)
-*Nilai di bawah dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi Nusvanir (sebelum bonus perlengkapan & alokasi poin pemain):*
+*Dihitung deterministik dari 6 Base Stats awal kelas menggunakan formula resmi dunia Nusvanir:*
 
 #### 1. Sumber Daya Vital & Tempur Utama
 | Parameter | Nilai Baseline | Formula / Perhitungan Resmi |
@@ -49,55 +49,46 @@ Pemanah terlatih yang mengandalkan ketenangan, ketepatan, dan jarak untuk menjat
 | **Max HP** | `170` | `Base 50 + (VIT 6 * 15) + (STR 6 * 5)` |
 | **Max MP** | `36` | `Base 20 + (INT 2 * 8)` |
 | **Max SP** | `62` | `Base 20 + (VIT 6 * 5) + (STR 6 * 2)` *(Preserved antar battle)* |
-| **ATK** | `35` | `(DEX 16 * 2) + (STR 6 * 0.5)` *(Ranged/Finesse)* |
-| **DEF** | `12` | `Base + (VIT 6 * 1.5) + (STR 6 * 0.5)` |
-| **MAT** | `4` | `Base + (INT 2 * 2)` |
-| **MDF** | `7` | `Base + (INT 2 * 1.2) + (VIT 6 * 0.8)` |
-| **Action Speed** | `18` | `Base + (AGI 12 * 1.5)` |
+| **ATK** | `35` | `(STR 6 * 2) + (DEX 16 * 0.5)` |
+| **DEF** | `17` | `Base 5 + (VIT 6 * 1.5) + (STR 6 * 0.5)` |
+| **MAT** | `6` | `Base 2 + (INT 2 * 2)` |
+| **MDF** | `11` | `Base 5 + (INT 2 * 1.2) + (VIT 6 * 0.8)` |
+| **Action Speed** | `23` | `Base 5 + (AGI 12 * 1.5)` |
 
-#### 2. Presisi, Kritikal & Regenerasi Giliran (X-Param & S-Param)
+#### 2. Presisi, Kritikal & Regenerasi Giliran
 | Parameter | Nilai (%) | Formula Perhitungan |
 | :--- | :---: | :--- |
-| **Hit Rate (HIT)** | `88.2%` | `0.85 + (DEX 16 * 0.002)` (Cap 100%) |
-| **Evasion Rate (EVA)** | `4.8%` | `0.02 + (AGI 12 * 0.002) + (LUK 7 * 0.0005)` (Cap 80%) |
-| **Critical Rate (CRI)** | `6.9%` | `0.03 + (DEX 16 * 0.002) + (LUK 7 * 0.001)` (Cap 85%) |
-| **Critical Evasion (CEV)** | `1.7%` | `(LUK 7 * 0.0015) + (VIT 6 * 0.001)` |
-| **Critical Damage (CDMG)** | `155.0%` | `1.5 + (STR 6 * 0.003) + (DEX 16 * 0.002)` |
-| **Guard Efficiency (GRD)** | `103.0%` | `1.0 + (VIT 6 * 0.005)` *(Mitigasi saat bertahan)* |
-| **HP Regen / Turn (HRG)** | `0.18%` | `VIT 6 * 0.0003` |
-| **MP Regen / Turn (MRG)** | `0.06%` | `INT 2 * 0.0003` |
-| **SP Regen / Turn (TRG)** | `3.60%` | `0.03 + (AGI 12 * 0.0004) + (VIT 6 * 0.0002)` |
+| **Hit Rate (HIT)** | `88.2%` | `85% + (DEX 16 * 0.2%)` (Cap 100%) |
+| **Evasion Rate (EVA)** | `4.8%` | `2% + (AGI 12 * 0.2%) + (LUK 7 * 0.05%)` |
+| **Critical Rate (CRI)** | `6.9%` | `3% + (DEX 16 * 0.2%) + (LUK 7 * 0.1%)` |
+| **Critical Evasion (CEV)** | `1.7%` | `(LUK 7 * 0.15%) + (VIT 6 * 0.1%)` |
+| **Critical Damage (CDMG)** | `155.0%` | `150% + (STR 6 * 0.3%) + (DEX 16 * 0.2%)` |
+| **Guard Efficiency (GRD)** | `103.0%` | `100% + (VIT 6 * 0.5%)` |
+| **HP Regen / Turn (HRG)** | `0.18%` | `VIT 6 * 0.03%` |
+| **MP Regen / Turn (MRG)** | `0.06%` | `INT 2 * 0.03%` |
+| **SP Regen / Turn (TRG)** | `3.60%` | `3% + (AGI 12 * 0.04%) + (VIT 6 * 0.02%)` |
 
 ### C. Karakteristik, Sasis & Peralatan
-* **Innate Trait:** `Field Marksman`
-* **Senjata yang Dapat Digunakan:** 08 Long Bow, 09 Crossbow
-* **Zirah & Pelindung:** 03 Light Armor
-* **Tipe Skill yang Dibuka (Skill Types):** `03 Skill, 05 Ultimate` *(Skill pasif aktif otomatis via YEP_AutoPassiveStates)*
+* **Senjata yang Dapat Digunakan:** `Long Bow`, `Crossbow`
+* **Zirah & Pelindung:** `Light Armor`, `Basic Clothes`
+* **Tipe Skill yang Dibuka (Skill Types):** `Skill`, `Ultimate`
+* **Skill Pasif:** Aktif otomatis via plugin `YEP_AutoPassiveStates` berdasarkan traits kelas.
 
 ## 3. Daftar Lengkap Skill & Pembelajaran (Learnings)
-*Seluruh skill di bawah ini otomatis terbuka saat mencapai Class Level yang ditentukan.*
+*Seluruh skill di bawah otomatis terbuka saat mencapai Job Level yang ditentukan dan tetap tersimpan permanen saat berpindah kelas:*
 
-| Level | Nama Skill | Tipe / Elemen | Biaya | Target | Formula / Efek Matematis | Deskripsi & Catatan |
-| :---: | :--- | :--- | :---: | :--- | :--- | :--- |
-| **1.0** | **Quick Shot** | `03 Skill` / `01 Neutral` | `4 SP` | One Enemy | `Math.max(1, a.atk * 1.15 - b.def * 0.5)` | a.atk * 1.15 - b.def * 0.5 (Priority +2) |
-| **1.0** | **Hunter's Mark** | `03 Skill` / `01 Neutral` | `6 SP` | One Enemy | `-` | Marks target for 3 turns; marked target takes +10% damage from Archer skills | Status: Marked *(Efek: Add State 222 Marked: 100%)* |
-| **3.0** | **Eagle Eye** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | Hit Rate +12% & Critical Rate +4% |
-| **8.0** | **Piercing Arrow** | `03 Skill` / `01 Neutral` | `6 SP` | One Enemy | `Math.max(1, a.atk * 1.5 - b.def * 0.3)` | a.atk * 1.5 - b.def * 0.3 (Ignore 20% DEF) |
-| **12.0** | **Scatter Shot** | `03 Skill` / `01 Neutral` | `8 SP` | One Random Enemy (repeat handles multi-hit) | `Math.max(1, a.atk * 0.9 - b.def * 0.15)` | a.atk * 0.9 - b.def * 0.15 per hit (3 hits) |
-| **17.0** | **Swift Reflexes** | `Passive` / `01 Neutral` | `0 SP` | User | `-` | Agility +12% & Evasion +8% |
-| **22.0** | **Poison Arrow** | `03 Skill` / `01 Neutral` | `8 SP` | One Enemy | `Math.max(1, a.atk * 1.15 - b.def * 0.5)` | a.atk * 1.15 - b.def * 0.5 (Poison 60%) *(Efek: Add State 203 Poison: 60%)* |
-| **26.0** | **Precision Shot** | `03 Skill` / `01 Neutral` | `14 SP` | One Enemy | `Math.max(1, a.atk * 2.2 - b.def * 0.2)` | a.atk * 2.2 - b.def * 0.2 (Crit Rate +40%) |
-| **30.0** | **Arrow Storm** | `05 Ultimate` / `01 Neutral` | `22 SP` | All Enemies | `Math.max(1, a.atk * 0.7 - b.def * 0.10)` | a.atk * 0.7 - b.def * 0.10 per hit (4 hits; +15% total damage vs Hunter's Mark) | +20% damage vs Hunter's Mark | Status: 4 hits; +20% damage vs Hunter's Mark *(Efek: Add State 222 Marked: 100%)* |
+| Level | Nama Skill | Pilar | Tipe / Elemen | Biaya | Target | Formula / Skala | Efek Tambahan | Status Scroll | Deskripsi Taktis |
+| :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
+| **Lv 7** | **Pin Down** | `P1: Single Target Finisher` | `Skill` / `Neutral` | `14 SP` | 1 Musuh | `a.atk * 1.4 - b.def * 0.3` | Slow (100%) | 📜 `Scroll: Pin Down` (`#548`) | Menembak kaki lawan -> Mengakibatkan Slow. |
+| **Lv 10** | **Piercing Arrow** | `P2: Utility / Buff / Stance` | `Skill` / `Neutral` | `18 SP` | 1 Musuh | `a.atk * 2.0 - b.def * 0.2` | - | 📜 `Scroll: Piercing Arrow` (`#549`) | Tembakan busur menembus 25% DEF target. |
+| **Lv 12** | **Eagle Eye** | `P3: Multi-Target AoE` | `Skill` / `None` | `10 SP` | Diri Sendiri | *Non-Damage / Buff* | - | 📜 `Scroll: Eagle Eye` (`#550`) | Fokus bidik: Hit Rate +30% & Critical Rate +20% (3 turn). |
+| **Lv 15** | **Scatter Shot** | `P4: Breaker / Status Infliction` | `Skill` / `Neutral` | `20 SP` | Semua Musuh | `a.atk * 1.3 - b.def * 0.4` | - | 📜 `Scroll: Scatter Shot` (`#551`) | Menembakkan hujan panah ke seluruh musuh. |
 
 ---
 
 ## 4. Alur Evolusi & Percabangan Kelas
 ```mermaid
 graph LR
-    Scout["Scout (T1)"] --> Archer["Archer (T2: Bow)"]
-    Scout --> Thief["Thief (T2: Dagger & Stealth)"]
-    Archer --> Ranger["Ranger (T3: Trap & Wilderness)"]
-    Thief --> Rogue["Rogue (T3: Ambush & Dual Blade)"]
-    Ranger --> Sniper["Sniper (T4: Absolute Precision)"]
-    Rogue --> Assassin["Assassin (T4: Fatal Execution)"]
+    Parent_Scout ["Scout"] --> Current ["Archer (T2)"]
+    Current --> Next_Ranger ["Ranger"]
 ```

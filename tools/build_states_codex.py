@@ -37,20 +37,20 @@ md.append("---\n")
 md.append("# 📜 Kamus Status Efek & State Tempur Nusvanir\n")
 md.append("> **Arsitektur State Sederhana, Intuitif, dan Terstruktur (Model Turn-Based JRPG / Pokémon-Style)**\n")
 md.append("Dokumen ini adalah **kodifikasi resmi seluruh State, Status Efek, Buff/Debuff Stat Stages, Stance Tempur, serta Pasif Ras & Kelas** dalam game RPG *Tales of The Dark Time* (Nusvanir).")
-md.append("Seluruh state telah disederhanakan dan disolidkan agar mudah dipahami oleh pemain, tanpa *bloatware* atau state redundant yang membebani memori.")
+md.append("Seluruh state telah disederhanakan dan dipadatkan menjadi **109 State Terstruktur** agar mudah dipahami oleh pemain, tanpa *bloatware* atau state redundant yang membebani memori.")
 md.append("\n---\n")
 
 # SECTION 1
 md.append("## 🧭 1. Arsitektur & Filosofi Desain State Tempur\n")
 md.append("### A. Eliminasi State Bloat & Adopsi Sistem Universal")
 md.append("Sebelum pembaruan ini, database memiliki lebih dari 275 entri state yang tumpang tindih dan membingungkan. Sistem kini dirampingkan mengikuti prinsip **konsistensi universal ala Pokémon / classic JRPG**:")
-md.append("1. **Status Ailments Pokok (ID 1–20):** Kondisi abnormal klasik (Poison, Burn, Bleed, Paralyze, Freeze, Sleep, Stun, Confuse, Blind, Silence, Curse, Slow, Root, Vulnerable, Taunt).")
+md.append("1. **Status Ailments Pokok (ID 1–20):** Kondisi abnormal klasik (Death, Defend, Poison, Burn, Bleed, Paralyze, Sleep, Confuse, Curse, Stun, Slow, Freeze, Blind, Fear, Silence, Root, Vulnerable, Haste, Taunt).")
 md.append("2. **Penanda Taktikal & Reaksi Elemen (ID 21–25):** Efek status elemental situasional (Soaked, Shock, Petrify, Float, Marked).")
-md.append("3. **Pengubah Stat Universal / Stat Stages (ID 30–41):** Seluruh skill buff dan debuff dari 50 kelas menerapkan pengubah stat seragam (*ATK Up/Down, DEF Up/Down, MAT Up/Down, MDF Up/Down, Speed Up, Crit Focus, Evasion Up, Barrier*). Pemain langsung memahami efeknya secara instan tanpa perlu membaca puluhan nama state berbeda.")
-md.append("4. **Mode Tempur & Stance Spesifik (ID 50–56):** Stance unik untuk kelas spesifik (*Berserk Mode, Dragon Stance, Shadow Mode, Avatar of Guardian, State of Nirvana, Chi Hyper-Burst, Ancestral Protection*).")
-md.append("5. **Pasif Universal (ID 60–62):** State pasif untuk trait aksesoris (*Iron Skin, Mind Focus, Fleet Footed*).")
-md.append("6. **Pasif Alami Ras (ID 214–225):** 12 sifat bawaan ras karakter aktif permanen via `NUSV_RaceSystem`.")
-md.append("7. **Pasif Alami Kelas (ID 226–275):** 50 pasif kelas bawaan terhubung langsung via notetag `<Passive State: ID>` di `Classes.json`.\n")
+md.append("3. **Pengubah Stat Universal / Stat Stages (ID 26–37):** Seluruh skill buff dan debuff dari 50 kelas menerapkan pengubah stat seragam (*ATK Up/Down, DEF Up/Down, MAT Up/Down, MDF Up/Down, Speed Up, Crit Focus, Evasion Up, Barrier*). Pemain langsung memahami efeknya secara instan tanpa perlu membaca puluhan nama state berbeda.")
+md.append("4. **Mode Tempur & Stance Spesifik (ID 38–44):** Stance unik untuk kelas spesifik (*Berserk Mode, Dragon Stance, Shadow Mode, Avatar of Guardian, State of Nirvana, Chi Hyper-Burst, Ancestral Protection*).")
+md.append("5. **Pasif Universal (ID 45–47):** State pasif untuk trait aksesoris (*Iron Skin, Mind Focus, Fleet Footed*).")
+md.append("6. **Pasif Alami Ras (ID 48–59):** 12 sifat bawaan ras karakter aktif permanen via `NUSV_RaceSystem`.")
+md.append("7. **Pasif Alami Kelas (ID 60–109):** 50 pasif kelas bawaan terhubung langsung via notetag `<Passive State: ID>` di `Classes.json`.\n")
 
 # Helper function
 def format_traits(traits):
@@ -152,68 +152,68 @@ for sid in range(21, 26):
     md.append(f"- **Deskripsi:** *{s.get('note','').strip()}*")
     md.append("")
 
-# SECTION 4: UNIVERSAL STAT STAGES
+# SECTION 4: UNIVERSAL STAT STAGES (ID 26 - 37)
 md.append("---\n")
-md.append("## 📊 4. Pengubah Stat Universal / Stat Stages (ID 30 – 41)\n")
+md.append("## 📊 4. Pengubah Stat Universal / Stat Stages (ID 26 – 37)\n")
 md.append("Sistem ini bekerja seperti kenaikan/penurunan *Stage* pada Pokémon. Seluruh jurus penguat dan pelemah dari 50 kelas menerapkan salah satu dari ID berikut:\n")
 md.append("| ID | Nama Modifikasi Stat | Ikon | Durasi | Nilai Modifikasi (*Stage*) | Keterangan & Skill Pengguna Contoh |")
 md.append("|:---:|:---|:---:|:---:|:---:|:---|")
 
 stage_info = {
-    30: ("ATK Up", "Serangan Fisik (ATK) +25%", "Battle Cry (Fighter), War Howl (Warrior), King's Dominion (Champion)"),
-    31: ("ATK Down", "Serangan Fisik (ATK) -25%", "Dread Provocation (Death Knight), Suppressing Strike"),
-    32: ("DEF Up", "Pertahanan Fisik (DEF) +30%", "War Howl, Granite Wall, Frost Armor, Knight's Challenge"),
-    33: ("DEF Down", "Pertahanan Fisik (DEF) -30%", "Sunder Armor, Bone Crusher, Colossus Shatter"),
-    34: ("MAT Up", "Serangan Sihir (MAT) +25%", "Inner Focus, Arcane Charge"),
-    35: ("MAT Down", "Serangan Sihir (MAT) -25%", "Magic Dampener, Mana Disrupt"),
-    36: ("MDF Up", "Pertahanan Sihir (MDF) +30%", "Granite Wall (Geomancer), Sacred Ward (Cleric)"),
-    37: ("MDF Down", "Pertahanan Sihir (MDF) -30%", "Spirit Cleave, Hex of Frailty"),
-    38: ("Speed Up", "Kecepatan Aksi (AGI) +35%", "Tailwind Aura (Windrunner), Grand Haste (Chronon), Gale Step"),
-    39: ("Critical Focus", "Peluang Kritikal (CRI) +30%", "Eagle Eye (Archer), Hawkeye Precision, Focus Energy"),
-    40: ("Evasion Up", "Peluang Elakan (EVA) +25%", "Tailwind Aura, Magnetic Repulsion, Shadow Clone Trick"),
-    41: ("Barrier", "Damage Diterima (PDR & MDR) -30%", "Dragon Scale Guard, Aether Barrier, Intercept")
+    26: ("ATK Up", "Serangan Fisik (ATK) +25%", "Battle Cry (Fighter), War Howl (Warrior), King's Dominion (Champion)"),
+    27: ("ATK Down", "Serangan Fisik (ATK) -25%", "Dread Provocation (Death Knight), Suppressing Strike"),
+    28: ("DEF Up", "Pertahanan Fisik (DEF) +30%", "War Howl, Granite Wall, Frost Armor, Knight's Challenge"),
+    29: ("DEF Down", "Pertahanan Fisik (DEF) -30%", "Sunder Armor, Bone Crusher, Colossus Shatter"),
+    30: ("MAT Up", "Serangan Sihir (MAT) +25%", "Inner Focus, Arcane Charge"),
+    31: ("MAT Down", "Serangan Sihir (MAT) -25%", "Magic Dampener, Mana Disrupt"),
+    32: ("MDF Up", "Pertahanan Sihir (MDF) +30%", "Granite Wall (Geomancer), Sacred Ward (Cleric)"),
+    33: ("MDF Down", "Pertahanan Sihir (MDF) -30%", "Spirit Cleave, Hex of Frailty"),
+    34: ("Speed Up", "Kecepatan Aksi (AGI) +35%", "Tailwind Aura (Windrunner), Grand Haste (Chronon), Gale Step"),
+    35: ("Critical Focus", "Peluang Kritikal (CRI) +30%", "Eagle Eye (Archer), Hawkeye Precision, Focus Energy"),
+    36: ("Evasion Up", "Peluang Elakan (EVA) +25%", "Tailwind Aura, Magnetic Repulsion, Shadow Clone Trick"),
+    37: ("Barrier", "Damage Diterima (PDR & MDR) -30%", "Dragon Scale Guard, Aether Barrier, Intercept")
 }
 
-for sid in range(30, 42):
+for sid in range(26, 38):
     s = states[sid]
     if not s or not s.get("name"): continue
     name, val, ex = stage_info.get(sid, (s.get("name"), format_traits(s.get("traits", [])), "-"))
     md.append(f"| **#{sid}** | **{name}** | `{s.get('iconIndex')}` | `3 Turn` | **{val}** | {ex} |")
 
-# SECTION 5: SPECIAL BATTLE STANCES
+# SECTION 5: SPECIAL BATTLE STANCES (ID 38 - 44)
 md.append("\n---\n")
-md.append("## 🥋 5. Mode Tempur & Kuda-kuda Khusus (ID 50 – 56)\n")
+md.append("## 🥋 5. Mode Tempur & Kuda-kuda Khusus (ID 38 – 44)\n")
 md.append("| ID | Nama Mode Tempur | Ikon | Durasi | Kelas Terkait | Efek & Mekanik Khusus |")
 md.append("|:---:|:---|:---:|:---:|:---:|:---|")
 
 stance_info = {
-    50: ("Berserk Mode", "Berserker (#30 Berserker Frenzy)", "ATK +50%, DEF -25%, menguras 5% HP per turn"),
-    51: ("Dragon Stance", "Dragoon (#72 Dragon Stance)", "ATK +25%, AGI +20%, Counter Rate +30%"),
-    52: ("Shadow Mode", "Thief / Shadow Walker (#221 Shadow Meld)", "Tidak dapat ditarget (TGR 5%), Evasion +60%, Serangan berikutnya pasti Critical"),
-    53: ("Avatar of Guardian", "Paladin / Guardian (#347 Avatar of Guardian)", "Mengunci target (Taunt 1000%), DEF +50%, MDF +50%, Efisiensi Bertahan +50%"),
-    54: ("State of Nirvana", "Monk / Asura (#81 State of Nirvana)", "Kebal total 100% terhadap seluruh debuff & ailments, SP Regen +10%, MDF +30%"),
-    55: ("Chi Hyper-Burst", "Qi Master (#76 Chi Hyper-Burst)", "Imun penurunan debuff stat, ATK & MAT +25%, SP Regen +8%"),
-    56: ("Ancestral Protection", "Shaman (#163 Ancestral Spirit Ward)", "Mengurangi damage 20% dan menolak 1 serangan fatal (Endure 1 HP)")
+    38: ("Berserk Mode", "Berserker (#30 Berserker Frenzy)", "ATK +50%, DEF -25%, menguras 5% HP per turn"),
+    39: ("Dragon Stance", "Dragoon (#72 Dragon Stance)", "ATK +25%, AGI +20%, Counter Rate +30%"),
+    40: ("Shadow Mode", "Thief / Shadow Walker (#221 Shadow Meld)", "Tidak dapat ditarget (TGR 5%), Evasion +60%, Serangan berikutnya pasti Critical"),
+    41: ("Avatar of Guardian", "Paladin / Guardian (#347 Avatar of Guardian)", "Mengunci target (Taunt 1000%), DEF +50%, MDF +50%, Efisiensi Bertahan +50%"),
+    42: ("State of Nirvana", "Monk / Asura (#81 State of Nirvana)", "Kebal total 100% terhadap seluruh debuff & ailments, SP Regen +10%, MDF +30%"),
+    43: ("Chi Hyper-Burst", "Qi Master (#76 Chi Hyper-Burst)", "Imun penurunan debuff stat, ATK & MAT +25%, SP Regen +8%"),
+    44: ("Ancestral Protection", "Shaman (#163 Ancestral Spirit Ward)", "Mengurangi damage 20% dan menolak 1 serangan fatal (Endure 1 HP)")
 }
 
-for sid in range(50, 57):
+for sid in range(38, 45):
     s = states[sid]
     if not s or not s.get("name"): continue
     name, cls, ef = stance_info.get(sid, (s.get("name"), "-", format_traits(s.get("traits", []))))
     md.append(f"| **#{sid}** | **{name}** | `{s.get('iconIndex')}` | `{s.get('minTurns')} Turn` | **{cls}** | {ef} |")
 
-# SECTION 6: UNIVERSAL PASSIVES
+# SECTION 6: UNIVERSAL PASSIVES (ID 45 - 47)
 md.append("\n---\n")
-md.append("## 🛡️ 6. Pasif Universal Peralatan (ID 60 – 62)\n")
+md.append("## 🛡️ 6. Pasif Universal Peralatan (ID 45 – 47)\n")
 md.append("| ID | Nama Pasif | Ikon | Tipe | Efek Modifikasi Permanen |")
 md.append("|:---:|:---|:---:|:---:|:---|")
-md.append("| **#60** | **Pasif: Iron Skin** | `81` | Auto-Passive | Meningkatkan Pertahanan Fisik (**DEF +10%**) permanen |")
-md.append("| **#61** | **Pasif: Mind Focus** | `64` | Auto-Passive | Meningkatkan Serangan Sihir (**MAT +10%**) dan Max MP +10% permanen |")
-md.append("| **#62** | **Pasif: Fleet Footed** | `82` | Auto-Passive | Meningkatkan Kecepatan (**AGI +15%**) dan Elakan (**EVA +5%**) permanen |")
+md.append("| **#45** | **Pasif: Iron Skin** | `81` | Auto-Passive | Meningkatkan Pertahanan Fisik (**DEF +10%**) permanen |")
+md.append("| **#46** | **Pasif: Mind Focus** | `64` | Auto-Passive | Meningkatkan Serangan Sihir (**MAT +10%**) dan Max MP +10% permanen |")
+md.append("| **#47** | **Pasif: Fleet Footed** | `82` | Auto-Passive | Meningkatkan Kecepatan (**AGI +15%**) dan Elakan (**EVA +5%**) permanen |")
 
-# SECTION 7: 12 RACE PASSIVES
+# SECTION 7: 12 RACE PASSIVES (ID 48 - 59)
 md.append("\n---\n")
-md.append("## 🧬 7. 12 Pasif Alami Ras Karakter (ID 214 – 225)\n")
+md.append("## 🧬 7. 12 Pasif Alami Ras Karakter (ID 48 – 59)\n")
 md.append("Pasif alami ras terpasang otomatis ke aktor berdasarkan penentuan ras bawaan di `NUSV_RaceSystem`:\n")
 md.append("| State ID | Nama Ras | Nama Internasional | Ikon | Modifikator Atribut Dasar (6 Base Stats) | Lore & Karakteristik |")
 md.append("|:---:|:---|:---:|:---:|:---|:---|")
@@ -223,7 +223,7 @@ for r in races_data:
     if r and r.get("stateId"):
         race_map[r["stateId"]] = r
 
-for sid in range(214, 226):
+for sid in range(48, 60):
     s = states[sid]
     if not s or not s.get("name"): continue
     r = race_map.get(sid, {})
@@ -234,17 +234,17 @@ for sid in range(214, 226):
     desc = r.get("description", "-")
     md.append(f"| **#{sid}** | **{r_name}** | *{eng_name}* | `{s.get('iconIndex')}` | {mod_str} | {desc} |")
 
-# SECTION 8: 50 CLASS PASSIVES
+# SECTION 8: 50 CLASS PASSIVES (ID 60 - 109)
 md.append("\n---\n")
-md.append("## ⚔️ 8. 50 Pasif Alami Kelas (ID 226 – 275)\n")
+md.append("## ⚔️ 8. 50 Pasif Alami Kelas (ID 60 – 109)\n")
 md.append("Setiap kelas memiliki 1 pasif alami eksklusif yang disematkan langsung via notetag `<Passive State: ID>` di `Classes.json`:\n")
 md.append("| State ID | Nama Pasif Kelas | Ikon | Target Kelas & Tier | Efek Modifikasi Parameter & Traits |")
 md.append("|:---:|:---|:---:|:---|:---|")
 
-for sid in range(226, 276):
+for sid in range(60, 110):
     s = states[sid]
     if not s or not s.get("name"): continue
-    cid = sid - 225
+    cid = sid - 59
     cls = classes_data[cid] if cid < len(classes_data) and classes_data[cid] else {}
     cname = cls.get("name", f"Class #{cid}")
     traits_desc = format_traits(s.get("traits", []))

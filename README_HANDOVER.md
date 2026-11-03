@@ -11,11 +11,11 @@
    - Database State disederhanakan dari 275+ entri usang menjadi sistem solid tanpa bloat:
      - **ID 1–20:** Status Ailments Kanonikal (*Death, Defend, Poison, Burn, Bleed, Paralyze, Sleep, Confuse, Curse, Stun, Slow, Freeze, Blind, Fear, Silence, Root, Vulnerable, Haste, Taunt*).
      - **ID 21–25:** Penanda Taktikal & Elemen (*Soaked, Shock, Petrify, Float, Marked*).
-     - **ID 30–41:** Universal Stat Stages (+/- 1 stage seragam): *ATK Up/Down (±25%), DEF Up/Down (±30%), MAT Up/Down (±25%), MDF Up/Down (±30%), Speed Up (+35%), Crit Focus (+30%), Evasion Up (+25%), Barrier (-30% damage)*.
-     - **ID 50–56:** Mode Tempur & Stance Spesifik (*Berserk Mode, Dragon Stance, Shadow Mode, Avatar of Guardian, State of Nirvana, Chi Hyper-Burst, Ancestral Protection*).
-     - **ID 60–62:** Pasif Universal Aksesoris (*Iron Skin, Mind Focus, Fleet Footed*).
-     - **ID 214–225:** 12 Pasif Alami Ras Karakter.
-     - **ID 226–275:** 50 Pasif Alami Kelas via notetag `<Passive State: ID>`.
+      - **ID 26–37:** Universal Stat Stages (+/- 1 stage seragam): *ATK Up/Down (±25%), DEF Up/Down (±30%), MAT Up/Down (±25%), MDF Up/Down (±30%), Speed Up (+35%), Crit Focus (+30%), Evasion Up (+25%), Barrier (-30% damage)*.
+      - **ID 38–44:** Mode Tempur & Stance Spesifik (*Berserk Mode, Dragon Stance, Shadow Mode, Avatar of Guardian, State of Nirvana, Chi Hyper-Burst, Ancestral Protection*).
+      - **ID 45–47:** Pasif Universal Aksesoris (*Iron Skin, Mind Focus, Fleet Footed*).
+      - **ID 48–59:** 12 Pasif Alami Ras Karakter.
+      - **ID 60–109:** 50 Pasif Alami Kelas via notetag `<Passive State: ID>` di `Classes.json`.
    - Integritas database 100% tervalidasi (**0 broken references / 0 issues**).
    - Dokumen resmi diperbarui di `06_Sistem Game & Ekonomi/Kamus_State_&_Status_Efek.md`.
 
@@ -30,6 +30,17 @@
 4. **Optimasi Sidebar Database Studio:**
    - Memperlebar panel sidebar menjadi `330px` dengan tata letak 2 baris agar nama skill tidak lagi terpotong elipsis (`...`).
    - Re-bundling selesai pada `editor.html` dan `editor.bundled.html`.
+
+5. **Perombakan Total & Penataan Ulang Katalog Items (109 Item Terstruktur):**
+   - Merampingkan database master dari 398 item lama menjadi **109 Item Terstruktur**:
+     - **Consumables (#01–#29):** Pemulih HP/MP/SP (Tier 1–3), Elixir (Tier 1–2), Phoenix Feather, 10 Obat Penawar Status Kanonikal, 5 Tonik Buff (+1 Stat Stage), dan Smoke Bomb.
+     - **Crafting Materials (#30–#62):** 33 Material linier Tier 1–5 (Logam, Kayu, Kulit, Kain, Herbal, & Inti Elemen).
+     - **Forge & Socket (#63–#87):** 25 Kristal soket 6 Base Stat (T1–T3), 3 Kristal Vitalitas (HP/MP/SP), Enhance Stone, dan Socket Chisel.
+     - **Valuables (#88–#97):** 10 Komoditas murni jual Saka (Tembaga, Perak, Emas, Permata, Relik Naga).
+     - **Key Items (#98–#109):** 8 Kontrak Iblis Necromancer, Lencana Gilda, Kunci Reruntuhan, Peta Dunia, dan Memory Shard.
+   - **Perlindungan Scroll & Grimoire:** 182 Scroll Pusaka (#400–#581) dan 4 Grimoire (#582–#585) tetap utuh di posisinya (0 broken references).
+   - **Sinkronisasi Drop Musuh:** Memperbarui 193 referensi drop item pada `Enemies.json` agar selaras dengan material & valuable baru.
+   - Dokumentasi master vault diperbarui dalam bentuk tabel konsisten di `06_Sistem Game & Ekonomi/Items/`.
 
 ---
 

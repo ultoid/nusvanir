@@ -1,492 +1,89 @@
-# 🧪 Database Item: Consumables (Barang Konsumsi)
+---
+title: Database_Consumables
+tags:
+  - Sistem_Game_Ekonomi
+  - Items
+  - Consumables
+  - Turn_Based_RPG
+---
 
-Dokumen ini mencakup seluruh **Item Konsumsi (Consumables)** dalam dunia Nusvanir yang dapat digunakan oleh karakter selama pertempuran (*Turn-Based Combat*) maupun di luar pertempuran (*Field/Menu*).
+# 🧪 Database Item: Consumables (Barang Konsumsi & Obat Tempur)
+
+Dokumen ini mencakup seluruh **Item Konsumsi (Consumables)** resmi dalam dunia Nusvanir yang dapat digunakan oleh karakter selama pertempuran (*Turn-Based Combat*) maupun saat penjelajahan lapangan (*Menu/Field*).
 
 > [!NOTE]
 > **Aturan Mekanik Pertempuran Turn-Based Nusvanir:**
 > - Menggunakan item dalam pertempuran mengonsumsi **1 Tindakan Giliran (Action Turn)** karakter.
-> - Item pemulihan SP (*Focus Drop / Essence / Elixir*) sangat krusial bagi kelas fisik (*Fighter, Warrior, Rogue, Martial Artist*) karena sistem turn-based mempertahankan SP (*Preserve SP*) antar pertempuran.
+> - **Sistem 3 Sumber Daya:** HP (Darah), MP (Sihir), dan SP (Stamina) dipulihkan menggunakan kategori ramuan yang spesifik.
+> - **Rasio Jual:** Seluruh item konsumsi dapat dijual kembali ke toko dengan harga **40% (0.4x)** dari harga beli pasar.
 
 ---
 
-## 1. Ramuan Pemulih HP (Health Recovery)
-
-Memulihkan Hit Points secara instan dalam pertarungan turn-based atau saat eksplorasi menu.
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Potion** | ⚪ Common | 1 Ally | Always | 1R | 40T | Restore HP (small) |
-| **Hi Potion** | 🟢 Uncommon | 1 Ally | Always | 1K | 40R | Restore HP (medium) |
-| **Max Potion** | 🔵 Rare | 1 Ally | Always | 3K | 1K 20R | Restore HP 100% |
-
-
-### 🔹 Potion
-- **Kategori / Subkategori:** Consumable / `Recovery - HP`
-- **Tingkat Kelangkaan (Rarity):** ⚪ Common
-- **Harga Beli Pasar:** 1 Rajata (100 Tamra)
-- **Harga Jual Standar (40%):** 40 Tamra (40 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Restores a small amount of HP."*
-- **Efek Mekanik Game:** **Restore HP (small)**
-- **Sumber Perolehan:** Shop / Alchemy (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Hi Potion
-- **Kategori / Subkategori:** Consumable / `Recovery - HP`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 1 Kencana (10,000 Tamra)
-- **Harga Jual Standar (40%):** 40 Rajata (4,000 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Restores a moderate amount of HP."*
-- **Efek Mekanik Game:** **Restore HP (medium)**
-- **Sumber Perolehan:** Shop / Alchemy (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Max Potion
-- **Kategori / Subkategori:** Consumable / `Recovery - HP`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 3 Kencana (30,000 Tamra)
-- **Harga Jual Standar (40%):** 1 Kencana 20 Rajata (12,000 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Fully restores HP."*
-- **Efek Mekanik Game:** **Restore HP 100%**
-- **Sumber Perolehan:** Advanced Alchemy / Rare Shop (Major Cities)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 2. Ramuan Pemulih MP (Mana Recovery)
-
-Memulihkan Mana Points untuk menjaga ketersediaan spellcaster (Mage, Cleric, Cultist).
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Ether** | ⚪ Common | 1 Ally | Always | 1R 20T | 48T | Restore MP (small) |
-| **Hi Ether** | 🟢 Uncommon | 1 Ally | Always | 12R | 4R 80T | Restore MP (medium) |
-| **Max Ether** | 🔵 Rare | 1 Ally | Always | 40R | 16R | Restore MP 100% |
-
-
-### 🔹 Ether
-- **Kategori / Subkategori:** Consumable / `Recovery - MP`
-- **Tingkat Kelangkaan (Rarity):** ⚪ Common
-- **Harga Beli Pasar:** 1 Rajata 20 Tamra (120 Tamra)
-- **Harga Jual Standar (40%):** 48 Tamra (48 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Restores a small amount of MP."*
-- **Efek Mekanik Game:** **Restore MP (small)**
-- **Sumber Perolehan:** Shop / Alchemy (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Hi Ether
-- **Kategori / Subkategori:** Consumable / `Recovery - MP`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 12 Rajata (1,200 Tamra)
-- **Harga Jual Standar (40%):** 4 Rajata 80 Tamra (480 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Restores a moderate amount of MP."*
-- **Efek Mekanik Game:** **Restore MP (medium)**
-- **Sumber Perolehan:** Shop / Alchemy (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Max Ether
-- **Kategori / Subkategori:** Consumable / `Recovery - MP`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 40 Rajata (4,000 Tamra)
-- **Harga Jual Standar (40%):** 16 Rajata (1,600 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Fully restores MP."*
-- **Efek Mekanik Game:** **Restore MP 100%**
-- **Sumber Perolehan:** Advanced Alchemy / Rare Shop (Major Cities)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 3. Ramuan Pemulih Campuran (Elixir HP + MP)
-
-Pemulihan ganda darurat tingkat tinggi untuk skenario boss battle yang intens.
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Elixir** | 🔵 Rare | 1 Ally | Always | 60R | 24R | Restore HP + MP (large) |
-| **Max Elixir** | 🟣 Epic | 1 Ally | Always | 2K 50R | 1K | Restore HP + MP 100% |
-
-
-### 🔹 Elixir
-- **Kategori / Subkategori:** Consumable / `Recovery - HP+MP`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 60 Rajata (6,000 Tamra)
-- **Harga Jual Standar (40%):** 24 Rajata (2,400 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Restores a large amount of HP and MP."*
-- **Efek Mekanik Game:** **Restore HP + MP (large)**
-- **Sumber Perolehan:** Advanced Alchemy (Major Cities)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Max Elixir
-- **Kategori / Subkategori:** Consumable / `Recovery - HP+MP`
-- **Tingkat Kelangkaan (Rarity):** 🟣 Epic
-- **Harga Beli Pasar:** 2 Kencana 50 Rajata (25,000 Tamra)
-- **Harga Jual Standar (40%):** 1 Kencana (10,000 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Fully restores HP and MP."*
-- **Efek Mekanik Game:** **Restore HP + MP 100%**
-- **Sumber Perolehan:** Rare Reward / Master Alchemy (High-tier Regions)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 4. Ramuan Pemulih SP (Stamina Points Recovery)
-
-Memulihkan Stamina Points (SP) karakter fisik untuk mengeksekusi skill jurus dan kombo fisik tanpa henti.
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Focus Drop** | ⚪ Common | 1 Ally | Battle Screen | 80T | 32T | Restore SP (small) |
-| **Focus Essence** | 🟢 Uncommon | 1 Ally | Battle Screen | 6R | 2R 40T | Restore SP (medium) |
-| **Focus Elixir** | 🔵 Rare | 1 Ally | Battle Screen | 30R | 12R | Restore SP 100% |
-
-
-### 🔹 Focus Drop
-- **Kategori / Subkategori:** Consumable / `Recovery - SP`
-- **Tingkat Kelangkaan (Rarity):** ⚪ Common
-- **Harga Beli Pasar:** 80 Tamra (80 Tamra)
-- **Harga Jual Standar (40%):** 32 Tamra (32 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Restores a small amount of Skill Points (SP)."*
-- **Efek Mekanik Game:** **Restore SP (small)**
-- **Sumber Perolehan:** Shop / Alchemy (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Focus Essence
-- **Kategori / Subkategori:** Consumable / `Recovery - SP`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 6 Rajata (600 Tamra)
-- **Harga Jual Standar (40%):** 2 Rajata 40 Tamra (240 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Restores a moderate amount of Skill Points (SP)."*
-- **Efek Mekanik Game:** **Restore SP (medium)**
-- **Sumber Perolehan:** Alchemy (Mandala / Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Focus Elixir
-- **Kategori / Subkategori:** Consumable / `Recovery - SP`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 30 Rajata (3,000 Tamra)
-- **Harga Jual Standar (40%):** 12 Rajata (1,200 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Restores SP to maximum."*
-- **Efek Mekanik Game:** **Restore SP 100%**
-- **Sumber Perolehan:** Advanced Alchemy (High-tier Regions)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 5. Ramuan Kebangkitan (Revival & Anti-Death)
-
-Membangkitkan sekutu dari status Death/Knockout dalam giliran tempur.
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Revive** | 🟢 Uncommon | 1 Ally (Dead) | Always | 15R | 6R | Remove Death; HP 10% |
-| **Max Revive** | 🟣 Epic | 1 Ally (Dead) | Always | 2K | 80R | Remove Death; HP 100% |
-
-
-### 🔹 Revive
-- **Kategori / Subkategori:** Consumable / `Revival`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 15 Rajata (1,500 Tamra)
-- **Harga Jual Standar (40%):** 6 Rajata (600 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally (Dead)`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Revives a fallen ally with 10% HP."*
-- **Efek Mekanik Game:** **Remove Death; HP 10%**
-- **Sumber Perolehan:** Shop / Alchemy (Major Cities)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Max Revive
-- **Kategori / Subkategori:** Consumable / `Revival`
-- **Tingkat Kelangkaan (Rarity):** 🟣 Epic
-- **Harga Beli Pasar:** 2 Kencana (20,000 Tamra)
-- **Harga Jual Standar (40%):** 80 Rajata (8,000 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally (Dead)`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Revives a fallen ally with full HP."*
-- **Efek Mekanik Game:** **Remove Death; HP 100%**
-- **Sumber Perolehan:** Rare Reward / Master Alchemy (High-tier Regions)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 6. Obat & Penawar Status Ailment
-
-Menghilangkan status abnormal spesifik (Bleed, Burn, Poison, Chill, Paralyze, Confusion, Silence, Blind, Curse).
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Remedy** | 🟢 Uncommon | 1 Ally | Always | 5R | 2R | Cure Burn/Poison/Chill/Paralyze/Confusion |
-| **Bandage** | ⚪ Common | 1 Ally | Always | 30T | 12T | Cure Bleed |
-| **Clarity Tonic** | 🟢 Uncommon | 1 Ally | Always | 5R | 2R | Cure Silence/Blind |
-| **Holy Water** | 🔵 Rare | 1 Ally | Always | 25R | 10R | Cure Cursed |
-
-
-### 🔹 Remedy
-- **Kategori / Subkategori:** Consumable / `Status Cure`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 5 Rajata (500 Tamra)
-- **Harga Jual Standar (40%):** 2 Rajata (200 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Cures Burn, Poison, Chill, Paralyze, and Confusion."*
-- **Efek Mekanik Game:** **Cure Burn/Poison/Chill/Paralyze/Confusion**
-- **Sumber Perolehan:** Alchemy (Mandala / Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Bandage
-- **Kategori / Subkategori:** Consumable / `Status Cure`
-- **Tingkat Kelangkaan (Rarity):** ⚪ Common
-- **Harga Beli Pasar:** 30 Tamra (30 Tamra)
-- **Harga Jual Standar (40%):** 12 Tamra (12 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Stops Bleeding."*
-- **Efek Mekanik Game:** **Cure Bleed**
-- **Sumber Perolehan:** Shop / Crafting (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Clarity Tonic
-- **Kategori / Subkategori:** Consumable / `Status Cure`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 5 Rajata (500 Tamra)
-- **Harga Jual Standar (40%):** 2 Rajata (200 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Clears Silence and Blind."*
-- **Efek Mekanik Game:** **Cure Silence/Blind**
-- **Sumber Perolehan:** Alchemy (Mandala / Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Holy Water
-- **Kategori / Subkategori:** Consumable / `Status Cure`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 25 Rajata (2,500 Tamra)
-- **Harga Jual Standar (40%):** 10 Rajata (1,000 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Always`
-- **Deskripsi Lore:** *"Purifies Cursed status."*
-- **Efek Mekanik Game:** **Cure Cursed**
-- **Sumber Perolehan:** Temple / Alchemy (Avalerion / Tirta Amarta)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 7. Tonik Penguat Tempur (Battle Stat Tonics)
-
-Memberikan peningkatan atribut sementara (+25% / 1 Stage Buff) selama pertempuran (3-5 Turn).
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Might Tonic** | 🟢 Uncommon | 1 Ally | Battle Screen | 4R 50T | 1R 80T | Buff ATK |
-| **Guard Tonic** | 🟢 Uncommon | 1 Ally | Battle Screen | 4R 50T | 1R 80T | Buff DEF |
-| **Arcane Tonic** | 🟢 Uncommon | 1 Ally | Battle Screen | 5R | 2R | Buff MAT |
-| **Ward Tonic** | 🟢 Uncommon | 1 Ally | Battle Screen | 5R | 2R | Buff MDF |
-| **Swift Tonic** | 🟢 Uncommon | 1 Ally | Battle Screen | 5R 50T | 2R 20T | Buff AGI |
-| **Fortune Tonic** | 🔵 Rare | 1 Ally | Battle Screen | 15R | 6R | Buff LUK |
-
-
-### 🔹 Might Tonic
-- **Kategori / Subkategori:** Consumable / `Battle Buff`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 4 Rajata 50 Tamra (450 Tamra)
-- **Harga Jual Standar (40%):** 1 Rajata 80 Tamra (180 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Temporarily increases ATK during battle."*
-- **Efek Mekanik Game:** **Buff ATK**
-- **Sumber Perolehan:** Combat Supply (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Guard Tonic
-- **Kategori / Subkategori:** Consumable / `Battle Buff`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 4 Rajata 50 Tamra (450 Tamra)
-- **Harga Jual Standar (40%):** 1 Rajata 80 Tamra (180 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Temporarily increases DEF during battle."*
-- **Efek Mekanik Game:** **Buff DEF**
-- **Sumber Perolehan:** Combat Supply (Mandala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Arcane Tonic
-- **Kategori / Subkategori:** Consumable / `Battle Buff`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 5 Rajata (500 Tamra)
-- **Harga Jual Standar (40%):** 2 Rajata (200 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Temporarily increases MAT during battle."*
-- **Efek Mekanik Game:** **Buff MAT**
-- **Sumber Perolehan:** Combat Supply / Alchemy (Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Ward Tonic
-- **Kategori / Subkategori:** Consumable / `Battle Buff`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 5 Rajata (500 Tamra)
-- **Harga Jual Standar (40%):** 2 Rajata (200 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Temporarily increases MDF during battle."*
-- **Efek Mekanik Game:** **Buff MDF**
-- **Sumber Perolehan:** Combat Supply / Alchemy (Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Swift Tonic
-- **Kategori / Subkategori:** Consumable / `Battle Buff`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 5 Rajata 50 Tamra (550 Tamra)
-- **Harga Jual Standar (40%):** 2 Rajata 20 Tamra (220 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Temporarily increases AGI during battle."*
-- **Efek Mekanik Game:** **Buff AGI**
-- **Sumber Perolehan:** Combat Supply / Alchemy (Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-### 🔹 Fortune Tonic
-- **Kategori / Subkategori:** Consumable / `Battle Buff`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 15 Rajata (1,500 Tamra)
-- **Harga Jual Standar (40%):** 6 Rajata (600 Tamra)
-- **Target Penggunaan (Scope):** `1 Ally`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Temporarily increases LUK during battle."*
-- **Efek Mekanik Game:** **Buff LUK**
-- **Sumber Perolehan:** Rare Alchemy (Cakrawala)
-- **Catatan Implementasi:** Craftable unless source/reward restriction applies.
-
-
-## 8. Gulungan Sihir Tempur (Combat Magic Scrolls)
-
-Memicu mantra sihir elemental langsung ke target musuh tanpa menghabiskan MP pengguna (skala MAT caster).
-
-| Nama Item | Rarity | Target / Scope | Penggunaan | Harga Beli | Harga Jual | Efek Utama |
-|---|---|---|---|---|---|---|
-| **Fire Scroll** | 🟢 Uncommon | One Enemy | Battle Screen | 9R | 3R 60T | Basic Fire magic damage |
-| **Water Scroll** | 🟢 Uncommon | One Enemy | Battle Screen | 9R | 3R 60T | Basic Water magic damage |
-| **Wind Scroll** | 🟢 Uncommon | One Enemy | Battle Screen | 9R | 3R 60T | Basic Wind magic damage |
-| **Earth Scroll** | 🟢 Uncommon | One Enemy | Battle Screen | 9R | 3R 60T | Basic Earth magic damage |
-| **Light Scroll** | 🔵 Rare | One Enemy | Battle Screen | 25R | 10R | Basic Light magic damage |
-| **Dark Scroll** | 🔵 Rare | One Enemy | Battle Screen | 25R | 10R | Basic Dark magic damage |
-
-
-### 🔹 Fire Scroll
-- **Kategori / Subkategori:** Consumable / `Magic Scroll`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 9 Rajata (900 Tamra)
-- **Harga Jual Standar (40%):** 3 Rajata 60 Tamra (360 Tamra)
-- **Target Penggunaan (Scope):** `One Enemy`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Unleashes a basic Fire-element magic attack."*
-- **Efek Mekanik Game:** **Basic Fire magic damage**
-- **Formula Efek / Damage:** `100 + a.mat * 2`
-- **Elemen Kerusakan:** `Fire`
-- **Sumber Perolehan:** Scroll Crafting / Magic Shop (Nusvanir)
-- **Catatan Implementasi:** Wuru Loka — Api (Pyrowisp). Craftable.
-
-
-### 🔹 Water Scroll
-- **Kategori / Subkategori:** Consumable / `Magic Scroll`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 9 Rajata (900 Tamra)
-- **Harga Jual Standar (40%):** 3 Rajata 60 Tamra (360 Tamra)
-- **Target Penggunaan (Scope):** `One Enemy`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Unleashes a basic Water-element magic attack."*
-- **Efek Mekanik Game:** **Basic Water magic damage**
-- **Formula Efek / Damage:** `100 + a.mat * 2`
-- **Elemen Kerusakan:** `Water`
-- **Sumber Perolehan:** Scroll Crafting / Magic Shop (Nusvanir)
-- **Catatan Implementasi:** Wuru Loka — Air (Aqua). Craftable.
-
-
-### 🔹 Wind Scroll
-- **Kategori / Subkategori:** Consumable / `Magic Scroll`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 9 Rajata (900 Tamra)
-- **Harga Jual Standar (40%):** 3 Rajata 60 Tamra (360 Tamra)
-- **Target Penggunaan (Scope):** `One Enemy`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Unleashes a basic Wind-element magic attack."*
-- **Efek Mekanik Game:** **Basic Wind magic damage**
-- **Formula Efek / Damage:** `100 + a.mat * 2`
-- **Elemen Kerusakan:** `Wind`
-- **Sumber Perolehan:** Scroll Crafting / Magic Shop (Nusvanir)
-- **Catatan Implementasi:** Wuru Loka — Udara (Vayu). Craftable.
-
-
-### 🔹 Earth Scroll
-- **Kategori / Subkategori:** Consumable / `Magic Scroll`
-- **Tingkat Kelangkaan (Rarity):** 🟢 Uncommon
-- **Harga Beli Pasar:** 9 Rajata (900 Tamra)
-- **Harga Jual Standar (40%):** 3 Rajata 60 Tamra (360 Tamra)
-- **Target Penggunaan (Scope):** `One Enemy`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Unleashes a basic Earth-element magic attack."*
-- **Efek Mekanik Game:** **Basic Earth magic damage**
-- **Formula Efek / Damage:** `100 + a.mat * 2`
-- **Elemen Kerusakan:** `Earth`
-- **Sumber Perolehan:** Scroll Crafting / Magic Shop (Nusvanir)
-- **Catatan Implementasi:** Wuru Loka — Tanah (Terra). Craftable.
-
-
-### 🔹 Light Scroll
-- **Kategori / Subkategori:** Consumable / `Magic Scroll`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 25 Rajata (2,500 Tamra)
-- **Harga Jual Standar (40%):** 10 Rajata (1,000 Tamra)
-- **Target Penggunaan (Scope):** `One Enemy`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Unleashes a basic Light magic attack."*
-- **Efek Mekanik Game:** **Basic Light magic damage**
-- **Formula Efek / Damage:** `100 + a.mat * 2`
-- **Elemen Kerusakan:** `Light`
-- **Sumber Perolehan:** Sacred Scroll Crafting / Temple (Avalerion / Tirta Amarta)
-- **Catatan Implementasi:** Poros Sang Hyang Cahaya. Craftable through sacred sources.
-
-
-### 🔹 Dark Scroll
-- **Kategori / Subkategori:** Consumable / `Magic Scroll`
-- **Tingkat Kelangkaan (Rarity):** 🔵 Rare
-- **Harga Beli Pasar:** 25 Rajata (2,500 Tamra)
-- **Harga Jual Standar (40%):** 10 Rajata (1,000 Tamra)
-- **Target Penggunaan (Scope):** `One Enemy`
-- **Waktu Penggunaan (Occasion):** `Battle Screen`
-- **Deskripsi Lore:** *"Unleashes a basic Dark magic attack."*
-- **Efek Mekanik Game:** **Basic Dark magic damage**
-- **Formula Efek / Damage:** `100 + a.mat * 2`
-- **Elemen Kerusakan:** `Dark`
-- **Sumber Perolehan:** Occult Scroll Crafting / Rare Drop (Raksamala)
-- **Catatan Implementasi:** Poros Kala Laksana. Restricted occult crafting.
-
+## 1. Ramuan Pemulih HP (Health Recovery — 3 Tier)
+
+| ID | Nama Item | Tier | Target | Efek Mekanik Tempur | Harga Beli | Harga Jual (40%) | Deskripsi In-Game |
+| :---: | :---| :---: | :---: | :---| :---: | :---: | :---|
+| **#01** | **Potion** | T1 | 1 Sekutu | Pulihkan **200 HP** flat (~25%) | 50 Tamra | 20 Tamra | Ramuan obat dasar penutup luka dan pemulih sedikit darah. |
+| **#02** | **Hi-Potion** | T2 | 1 Sekutu | Pulihkan **800 HP** flat (~50%) | 250 Tamra | 1 Rajata | Ramuan pekat berkhasiat tinggi pemulih separuh darah. |
+| **#03** | **Max Potion** | T3 | 1 Sekutu | Pulihkan **100% HP** | 1 Kencana | 40 Rajata | Eliksir darah murni yang menyembuhkan total seluruh luka fisik. |
+
+---
+
+## 2. Ramuan Pemulih MP (Mana Recovery — 3 Tier)
+
+| ID | Nama Item | Tier | Target | Efek Mekanik Tempur | Harga Beli | Harga Jual (40%) | Deskripsi In-Game |
+| :---: | :---| :---: | :---: | :---| :---: | :---: | :---|
+| **#04** | **Ether** | T1 | 1 Sekutu | Pulihkan **50 MP** flat (~25%) | 80 Tamra | 32 Tamra | Cairan bening penyegar aliran mana dan fokus mantra dasar. |
+| **#05** | **Hi-Ether** | T2 | 1 Sekutu | Pulihkan **150 MP** flat (~50%) | 400 Tamra | 1R 60T | Ekstrak kristal mana pekat pemulih cadangan energi sihir. |
+| **#06** | **Max Ether** | T3 | 1 Sekutu | Pulihkan **100% MP** | 1K 50R | 60 Rajata | Mata air aether mistis yang memulihkan total energi sihir. |
+
+---
+
+## 3. Ramuan Pemulih SP (Stamina Points — 3 Tier)
+
+| ID | Nama Item | Tier | Target | Efek Mekanik Tempur | Harga Beli | Harga Jual (40%) | Deskripsi In-Game |
+| :---: | :---| :---: | :---: | :---| :---: | :---: | :---|
+| **#07** | **Stamina Drop** | T1 | 1 Sekutu | Pulihkan **25 SP** | 60 Tamra | 24 Tamra | Tetesan tonik penyegar napas pemulih stamina fisik dasar. |
+| **#08** | **Hi-Stamina** | T2 | 1 Sekutu | Pulihkan **60 SP** | 300 Tamra | 1R 20T | Ramuan ginseng gunung pengembali stamina jurus tempur. |
+| **#09** | **Max Stamina** | T3 | 1 Sekutu | Pulihkan **100% SP** | 1K 20R | 48 Rajata | Tonik purba pembakar stamina hingga kapasitas maksimal. |
+
+---
+
+## 4. Elixir Gabungan (All-in-One — 2 Tier) & Resureksi (Revival)
+
+| ID | Nama Item | Tier | Target | Efek Mekanik Tempur | Harga Beli | Harga Jual (40%) | Deskripsi In-Game |
+| :---: | :---| :---: | :---: | :---| :---: | :---: | :---|
+| **#10** | **Elixir** | T1 | 1 Sekutu | Pulihkan **50% HP, MP, dan SP** | 3 Kencana | 1K 20R | Ramuan gabungan yang menyegarkan separuh darah, mana, dan stamina. |
+| **#11** | **Max Elixir** | T2 | 1 Sekutu | Pulihkan **100% HP, MP, dan SP** | 8 Kencana | 3K 20R | Mukjizat surgawi yang memulihkan penuh seluruh HP, MP, dan SP. |
+| **#12** | **Phoenix Feather** | T1 | 1 Sekutu Gugur | Bangkitkan dengan **30% HP** | 500 Tamra | 2 Rajata | Bulu unggas api pemanggil sukma petualang yang gugur. |
+| **#13** | **Sacred Tear** | T2 | 1 Sekutu Gugur | Bangkitkan dengan **100% HP & SP** | 4 Kencana | 1K 60R | Air mata suci yang membangkitkan sekutu dengan kekuatan penuh. |
+
+---
+
+## 5. Penawar Status Negatif (Diselaraskan ke State Kanonikal)
+
+| ID | Nama Item | Target | Status yang Disembuhkan | Harga Beli | Harga Jual (40%) | Deskripsi In-Game |
+| :---: | :---| :---: | :---| :---: | :---: | :---|
+| **#14** | **Antidote** | 1 Sekutu | Racun *Poison* (#4) & Basah *Soaked* (#21) | 40 Tamra | 16 Tamra | Penawar herbal penetral bisa racun dalam aliran darah. |
+| **#15** | **Burn Salve** | 1 Sekutu | Luka bakar *Burn* (#5) | 50 Tamra | 20 Tamra | Salep dingin pereda perih luka bakar kobaran api. |
+| **#16** | **Bandage** | 1 Sekutu | Pendarahan *Bleed* (#6) | 40 Tamra | 16 Tamra | Perban kain steril penghenti pendarahan luka tebas. |
+| **#17** | **Paralyze Heal** | 1 Sekutu | Kebas *Paralyze* (#7), Jeratan *Root* (#17), & *Shock* (#22) | 60 Tamra | 24 Tamra | Ramuan pelemas otot kaku akibat kelumpuhan dan jeratan. |
+| **#18** | **Smelling Salts** | 1 Sekutu | Tidur *Sleep* (#8) & Bingung *Confuse* (#9) | 60 Tamra | 24 Tamra | Garam aroma tajam penyadar pikiran linglung dan kantuk. |
+| **#19** | **Warm Brew** | 1 Sekutu | Beku *Freeze* (#13) & Lambat *Slow* (#12) | 60 Tamra | 24 Tamra | Seduhan rempah penghangat tubuh kaku akibat hawa beku. |
+| **#20** | **Eye Drops** | 1 Sekutu | Kebutaan *Blind* (#14) | 40 Tamra | 16 Tamra | Tetes mata pembersih penglihatan dari debu dan kegelapan. |
+| **#21** | **Echo Herb** | 1 Sekutu | Bisu *Silence* (#16) | 50 Tamra | 20 Tamra | Daun aromatik pelega pita suara penyalur pelafalan mantra. |
+| **#22** | **Holy Water** | 1 Sekutu | Kutukan *Curse* (#10) & Takut *Fear* (#15) | 100 Tamra | 40 Tamra | Air suci berkah cahaya pengusir kutukan dan jeratan takut. |
+| **#23** | **Panacea** | 1 Sekutu | **Seluruh Status Ailment** (#4 s/d #17, #21, #22, #23) | 500 Tamra | 2 Rajata | Ramuan mukjizat pembersih segala jenis penyakit dan kutukan. |
+
+---
+
+## 6. Tonik Buff Tempur & Utilitas Taktis
+
+| ID | Nama Item | Target | Efek Mekanik Tempur (Durasi 4 Turn) | Harga Beli | Harga Jual (40%) | Deskripsi In-Game |
+| :---: | :---| :---: | :---| :---: | :---: | :---|
+| **#24** | **Might Tonic** | 1 Sekutu | Memberi buff *ATK Up* (+25% ATK) | 150 Tamra | 60 Tamra | Tonik penstimulasi kekuatan otot pemukul senjata. |
+| **#25** | **Iron Tonic** | 1 Sekutu | Memberi buff *DEF Up* (+30% DEF) | 150 Tamra | 60 Tamra | Tonik pengeras daya tahan kulit menahan benturan. |
+| **#26** | **Mystic Tonic** | 1 Sekutu | Memberi buff *MAT Up* (+25% MAT) | 150 Tamra | 60 Tamra | Tonik penajam fokus akal pelipatganda daya sihir. |
+| **#27** | **Ward Tonic** | 1 Sekutu | Memberi buff *MDF Up* (+30% MDF) | 150 Tamra | 60 Tamra | Tonik pelindung aura tubuh penangkal gelombang mantra. |
+| **#28** | **Swift Tonic** | 1 Sekutu | Memberi buff *Speed Up* (+35% Action Speed) | 180 Tamra | 72 Tamra | Tonik pelincah derap langkah pemacu inisiatif giliran. |
+| **#29** | **Smoke Bomb** | Seluruh Tim | Kabur 100% dari pertarungan biasa (*Non-Boss*) | 100 Tamra | 40 Tamra | Bom asap pekat pembuat tirai pelarian taktis seketika. |

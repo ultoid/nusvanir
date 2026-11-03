@@ -53,7 +53,7 @@ Sesuai urutan ID engine dan matriks efektivitas di [Mekanik_Efektivitas_Elemen.m
 
 ## 3. Weapon Types (10 Tipe Senjata Resmi)
 
-Katalog detail seluruh 66 senjata dapat dilihat di [01_Weapons.md](file:///mnt/DC9EA2C29EA29494/Nusvanir_Vault/06_Sistem%20Game%20&%20Ekonomi/Equipment/01_Weapons.md).
+Katalog detail seluruh 96 senjata dapat dilihat di [01_Weapons.md](file:///mnt/DC9EA2C29EA29494/Nusvanir_Vault/06_Sistem%20Game%20&%20Ekonomi/Equipment/01_Weapons.md).
 
 | ID | Tipe Senjata | Scaling Stat Utama | Pengguna Utama |
 | :---: | :--- | :--- | :--- |
@@ -72,7 +72,7 @@ Katalog detail seluruh 66 senjata dapat dilihat di [01_Weapons.md](file:///mnt/D
 
 ## 4. Armor Types (6 Tipe Zirah Resmi)
 
-Katalog detail seluruh 123 perlengkapan zirah, tameng, helm, boots, aksesoris, dan relik dapat dilihat di [02_Armors.md](file:///mnt/DC9EA2C29EA29494/Nusvanir_Vault/06_Sistem%20Game%20&%20Ekonomi/Equipment/02_Armors.md).
+Katalog detail seluruh 130 perlengkapan zirah, tameng, helm, boots, aksesoris, dan relik dapat dilihat di [02_Armors.md](file:///mnt/DC9EA2C29EA29494/Nusvanir_Vault/06_Sistem%20Game%20&%20Ekonomi/Equipment/02_Armors.md).
 
 | ID | Tipe Zirah | Karakteristik Stat | Pengguna Utama |
 | :---: | :--- | :--- | :--- |

@@ -6,9 +6,9 @@ tags:
   - Militer
 ---
 
-# Senopati Prabha (Panglima Cahaya Tertinggi)
+# Legio Aegis (Senopati Prabha)
 
-Karena kesetiaan mutlak ras [[Avesari]] terhadap keadilan dan kesucian, tidak ada faksi politik yang saling bersaing di dalam Avalerion. Institusi yang mengatur seluruh armada militer adalah **Senopati Prabha**. 
+Karena kesetiaan mutlak ras [[Avesari_(Demigod)|Avesari]] terhadap keadilan dan kesucian, tidak ada faksi politik yang saling bersaing di dalam Avalerion. Institusi yang mengatur seluruh armada militer adalah **Legio Aegis** (dikenal dalam eksonim Mandala sebagai **Senopati Prabha** / *Panglima Cahaya Tertinggi*). 
 
 ### Ikatan Kerjasama Global
 Institusi ini bertindak sebagai pusat komando militer tertinggi bagi seluruh wilayah Nusvanir. Mereka memiliki ikatan kerja sama pertahanan dengan seluruh wilayah tanpa terkecuali, termasuk wilayah yang kuat secara independen seperti [[Nusa Sayendra]] dan [[Agnitra]]. 
@@ -18,4 +18,4 @@ Hal yang paling mengejutkan dari Senopati Prabha adalah mereka memiliki jalur hu
 
 ## Markas dan penasihat
 
-Markas institusi berada di Avalerion Holy City. Lumina Wiraprabha berasal dari institusi ini dan memberi kebijaksanaan mengenai militer. Jabatan komando dan pendidikan merupakan pembagian tugas pelayanan dalam masyarakat Avesari yang setara.
+Markas institusi berada di Avalerion Holy City. **Lumina Invictus** berasal dari institusi ini dan memberi kebijaksanaan mengenai militer. Jabatan komando dan pendidikan merupakan pembagian tugas pelayanan dalam masyarakat Avesari yang setara.

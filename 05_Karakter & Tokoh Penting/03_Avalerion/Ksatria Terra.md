@@ -9,7 +9,7 @@ tags:
 
 # Ksatria Terra
 
-**Identitas**: Komandan Outpost Bumi.
+**Identitas**: Komandan Bastion Petra (*Eksonim Mandala: Outpost Bumi*).
 **Visual**: Wanita demigod berbadan kokoh seperti tebing batu. Ia menggunakan perisai menara (*tower shield*) yang mampu memantulkan kutukan sihir gelap.
 
 ### Latar Belakang & Lore
@@ -21,4 +21,4 @@ Terra adalah penahan garis pertahanan absolut. Posnya melindungi rute suplai pan
 
 ## Penempatan
 
-Outpost Bumi, sisi selatan Avalerion, menghadap Mandala. Berhadapan langsung dengan Valkindra. Calon prajurit Mandala dilatih di bawah komando Ksatria Terra; outpost ini menjadi penghubung diplomasi militer dengan Mandala.
+Bastion Petra (*Outpost Bumi*), sisi selatan Avalerion, menghadap Mandala. Berhadapan langsung dengan Valkindra. Calon prajurit Mandala dilatih di bawah komando Ksatria Terra; bastion ini menjadi penghubung diplomasi militer dengan Mandala.

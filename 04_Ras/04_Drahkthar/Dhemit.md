@@ -6,6 +6,8 @@ tags:
 
 # Dhemit
 
+> *Sebutan Bahasa Avesari:* **Dark Spirit** (Golongan: **Demons**)
+
 Entitas roh gelap yang menjadi budak kelas bawah bagi Sangrahal dan para panglima Bhuta.
 
 ### Jiwa yang Terbuang dan Ketiadaan Umur

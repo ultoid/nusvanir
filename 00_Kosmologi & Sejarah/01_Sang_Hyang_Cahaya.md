@@ -11,6 +11,13 @@ Dalam kitab-kitab suci, Sang Hyang diagungkan sebagai dewa yang kebijaksanaannya
 
 Untuk menyempurnakan ciptaannya yaitu Nusvanir, Sang Hyang Cahaya menciptakan ras dewata agung bernama Arkahyan. Ia menitahkan para Arkahyan untuk mengelola, membimbing, dan mempersiapkan umat manusia menyambut takdir agung di Hari Akhir kelak. Kini, dari singgasana nirwananya yang bercahaya, Sang Hyang mengawasi seluruh ciptaannya dengan penuh keagungan, senantiasa menanti saat dunia mencapai evolusi tertingginya.
 
+## Penamaan Lintas Bangsa
+
+* **Bahasa Manusya:** **Sang Hyang Cahaya**
+* **Bahasa Avesari:** **Eon — *The First Light***
+
+Lihat pula [[03_Era_Awal_Nusvanir|Era-Era Awal Nusvanir]] untuk kedudukan Eon bersama Kron dan tiga dewa pelindung ([[Vriskapala_(Roh_Alam)|Vriskapala]], [[Dewathian]], [[Langitara]]) sejak Era Penciptaan.
+
 ## Wahyu dalam Agama Surya
 
 Umat Agama Surya meyakini [[Serat_Prabhawa|Serat Prabhawa]] disusun langsung oleh Sang Hyang Cahaya dan diwahyukan kepada Maharsi Divakara. Matahari dipandang sebagai lambang, bukan Tuhan itu sendiri. Penafsiran Brahmana dicatat terpisah dalam Himpunan Suluh Dharma dan tidak dapat mengubah ayat kitab utama.

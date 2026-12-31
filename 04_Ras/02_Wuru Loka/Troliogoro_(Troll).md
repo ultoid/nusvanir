@@ -6,6 +6,8 @@ tags:
 
 # Troliogoro (Troll)
 
+> *Sebutan Bahasa Avesari:* **Troll** (Golongan: **Wildkin**)
+
 Bangsa humanoid raksasa berakal yang membangun pemukiman bawah tanah di Gua Agnigarba pada dataran tinggi Arkananta. Jaringan gua tersebut menjulur hingga mendekati pusat magma pegunungan. Di balik wujud kasarnya, Troliogoro adalah ras pandai besi (*blacksmith*) yang paling terampil di seluruh penjuru Nusvanir. Mereka sangat cakap dalam mengolah, melebur, dan menempa segala macam logam.
 
 ### Kutukan Matahari dan Evolusi Logam

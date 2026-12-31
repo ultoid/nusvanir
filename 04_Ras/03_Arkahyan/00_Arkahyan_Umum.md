@@ -6,6 +6,8 @@ tags:
 
 # Arkahyan
 
+> *Sebutan Bahasa Avesari:* **Celestials**
+
 Ras Arkahyan adalah entitas suci surgawi yang diciptakan langsung oleh *Sang Hyang Cahaya*. Berbeda dengan ras fana Suku Bumi yang harus mengalami siklus lahir, menua, dan mati, kaum Arkahyan pada dasarnya adalah manifestasi dari cahaya dan malaikat pelindung dunia.
 
 ### Keabadian (Immortality)

@@ -21,7 +21,7 @@ Aqua sabar dan penuh perhatian, terutama kepada orang yang berusaha menyembunyik
 
 ## Lokasi Benteng
 
-Outpost Tirta di pesisir Avalerion menjadi tempat tugas Aqua sebagai penjaga dengan kekuatan air suci. Pos ini menghadap perairan yang bermuara ke Laut Rangkaruna dan menampung pasukan maritim dengan kapal bersayap cahaya. Dermaga, geladak kapal patroli, serta tempat penerimaan prajurit terluka menjadi lingkungan tugasnya. Catatan lama menyebut pos barat; hubungan arah tersebut dengan Tirta belum dipastikan oleh peta regional.
+Bastion Maris (*Outpost Tirta*) di pesisir barat Avalerion menjadi tempat tugas Aqua sebagai penjaga dengan kekuatan air suci. Pos ini menghadap perairan barat Nusvanir dan menampung pasukan maritim dengan kapal bersayap cahaya. Dermaga, geladak kapal patroli, serta tempat penerimaan prajurit terluka menjadi lingkungan tugasnya.
 
 ## Kisah — Air yang Tetap Tenang
 
@@ -29,7 +29,7 @@ Sebuah kapal patroli kembali ke Tirta dengan geladak licin dan seorang prajurit 
 
 Air suci bergerak mengikuti tangannya, tidak mengikuti oleng kapal. Setelah luka cukup tertangani untuk pemindahan, ia memberi isyarat kepada pembawa tandu. Prajurit itu dibawa melewati dermaga tanpa harus memaksakan langkah. Aqua baru bangkit ketika tandu mencapai pijakan yang kokoh; baginya, pertolongan belum selesai hanya karena darah berhenti mengalir.
 
-> Acuan: [Outpost Tirta](../../03_Region/03_Avalerion/Cities%20%26%20Town/Outpost_Tirta.md); [Senopati Prabha](../../03_Region/03_Avalerion/Faksi%20%26%20Institusi/Senopati_Prabha.md); [Avalerion](../../03_Region/03_Avalerion/Avalerion.md).
+> Acuan: [Bastion Maris (Outpost Tirta)](../../03_Region/03_Avalerion/Cities%20%26%20Town/Outpost_Tirta.md); [Legio Aegis (Senopati Prabha)](../../03_Region/03_Avalerion/Faksi%20%26%20Institusi/Senopati_Prabha.md); [Avalerion](../../03_Region/03_Avalerion/Avalerion.md).
 
 ---
 

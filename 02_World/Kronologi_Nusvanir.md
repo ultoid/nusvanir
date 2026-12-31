@@ -8,6 +8,17 @@ Nusvanir belum mempunyai kalender lintas bangsa yang dapat menyatukan seluruh ca
 
 Sebagian besar masyarakat hanya mengenal sejarah keagamaan resmi. Peristiwa mengenai Uru, asal Kala Laksana, dan fungsi sejati Thalantira merupakan **Lore Tersembunyi** yang dihimpun penyusun kodex dari naskah, artefak, dan kesaksian yang tidak tersedia bagi masyarakat umum.
 
+## Kerangka Makro: Empat Era Besar Nusvanir
+
+Secara garis besar, sejarah semesta Nusvanir dibagi ke dalam **Empat Era Besar** (lihat rincian lengkap di [Era-Era Awal Nusvanir](../00_Kosmologi%20&%20Sejarah/03_Era_Awal_Nusvanir.md)):
+
+1. **Era 1 — Era Penciptaan:** Kehadiran **Eon (*The First Light* / Sang Hyang Cahaya)**, **Kron (*The Final Omen* / Kala Laksana)**, tiga dewa pelindung (**Vriskapala** pencipta alam, **Dewathian** pencipta Garuda, **Langitara** penjaga langit), serta lahirnya bangsa cahaya purba **Aveswara**.
+2. **Era 2 — Era Kekacauan:** Benturan kosmik purba yang nyaris memusnahkan Aveswara hingga hanya menyisakan 3 Aveswara terakhir (**Ademus**, **Evia**, **Valerius**). Sisa benturan (adamantium & silver) jatuh di **Agnitra** dan memapar kadal kecil purba hingga berevolusi menjadi **Nagarasven**.
+3. **Era 3 — Era Kebangkitan:** **Valerius** mengabdi pada Kron, menghapus sisi cahaya, dan menjadi **Sangrahal** (kehilangan jiwa abadi, menciptakan **Drahkthar** melalui kontrak absolut, serta membagi kekuatannya ke dalam **7 Dosa Besar**). Perang pecah; **Ademus** & **Evia** mengorbankan setengah cahaya untuk melawan Sangrahal hingga turun derajat menjadi **Avesari**, lalu menurunkan **Avesari** (penyerap sisa cahaya) dan **Manusya** (tanpa cahaya, umur normal, terbagi menjadi kasta **Wahanarsa** & **Pribumi**).
+4. **Era 4 — Era Modern:** Berdirinya wilayah dan peradaban besar (**Mandala**, **Avalerion**, **Agnitra**, **Astradipa**, **Nusa Sayendra**, **Cakrawala**), sementara **Sangrahal** terus memburu wadah baru dari era **Hector** hingga **Damian**.
+
+---
+
 ## I. Zaman Purba — Dunia sebelum peradaban
 
 - Dunia telah dihuni binatang purba ketika **Uru**, penjelajah Void, mendatanginya.

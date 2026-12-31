@@ -6,9 +6,9 @@ tags:
   - Elemen_Tanah
 ---
 
-# Outpost Bumi (Pos Pertahanan Tanah)
+# Bastion Petra (Outpost Bumi)
 
-Outpost Bumi berada di sisi **selatan** benteng Avalerion, menghadap langsung ke Mandala. Pos ini mewakili elemen **Tanah** dan dipimpin oleh [[Ksatria Terra]].
+**Bastion Petra** (dikenal dalam eksonim Mandala sebagai **Outpost Bumi** / *Pos Pertahanan Tanah*) berada di sisi **selatan** benteng Avalerion, menghadap langsung ke Mandala. Pos ini mewakili elemen **Tanah** dan dipimpin oleh [[Ksatria Terra]].
 
 ## Fungsi dan pasukan
 

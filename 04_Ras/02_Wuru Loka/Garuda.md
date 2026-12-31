@@ -6,6 +6,8 @@ tags:
 
 # Garuda
 
+> *Sebutan Bahasa Avesari:* **Avian** (Golongan: **Wildkin**)
+
 Ras manusia burung (*Avian/Beastmen*) bersayap emas yang menjadikan wilayah suci [[Nusa Sayendra]] sebagai tanah air mereka. Kekuatan mereka berasal dari cahaya Sang Hyang yang bersumber di Tirta Amarta. Mereka membantu Asevari dari [[Avalerion]] mempertahankan Nusvanir sebagai sekutu, bukan sebagai bawahan.
 
 ### Kekuatan Cahaya dan Penerbangan

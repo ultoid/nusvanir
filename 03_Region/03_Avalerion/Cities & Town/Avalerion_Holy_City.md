@@ -17,29 +17,37 @@ Kedekatan keluarga dan kepentingan pribadi masih dapat kuat pada Avesari muda se
 
 Peran penasihat, komandan, dan institusi merupakan pembagian tugas pelayanan, bukan kasta yang membuat seorang Avesari lebih tinggi nilainya daripada yang lain.
 
-## Arsitektur dan pertahanan
+## Arsitektur dan tata ruang
 
-Gedung-gedung suci dari marmer putih bercahaya dan kristal menjulang megah, dengan corak monumental menyerupai kota para dewa di Olympus. Jalan-jalan ramai oleh Avesari yang berlalu-lalang dengan sopan. Kesucian kota tidak berarti ketiadaan kehidupan sehari-hari.
+Avalerion Holy City berdiri sebagai kota benteng konsentris berbahan marmer putih gading, batu pualam, kristal cahaya, dan ornamen emas bersayap, dengan jalan-jalan ramai oleh Avesari yang berlalu-lalang dengan sopan. Kesucian kota tidak berarti ketiadaan kehidupan sehari-hari.
 
-Avalerion dilingkari benteng fisik tinggi sekaligus diselubungi pelindung sihir. Empat outpost berada pada sisi utara, timur, selatan, dan barat benteng. Perlindungan magis melengkapi tembok, bukan menggantikannya.
+Susunan kota dari pusat ke luar terdiri atas:
+
+1. **Kastil Agung Cahaya (*Arx Lucis*):** Berdiri di atas pulau tebing batu tinggi berair terjun di tengah kota. Di dalamnya terdapat **Front Gate (*Porta Lucis*)**, **Castle Main Venue (*Atrium Lucis*)** untuk upacara & sidang agung, **Singgasana Tiga Lumina**, **Inner Sanctum Courtyard** untuk meditasi *Resonantia*, serta **Tower Cahaya (*Turris Lucis*)** di pusat tertinggi yang memancarkan berkas *Holy Light* untuk merajut kubah pelindung sihir kota. Di kedalaman akar tebingnya tersembunyi penjara suci bawah tanah.
+2. **Sungai Lingkar (*Flumen Lucis*):** Sungai lebar berair jernih dari pegunungan timur yang melingkari penuh pulau *Arx Lucis* sebelum bermuara ke laut barat.
+3. **Empat Jembatan Agung:** Empat viaduk lengkung marmer (*Pons Flamma*, *Pons Ventus*, *Pons Petra*, *Pons Maris*) yang menyeberangi sungai lingkar tepat ke empat penjuru mata angin.
+4. **Empat Kuadran Distrik Peradaban Avesari:** Di sekeliling luar sungai membentang permukiman marmer bertingkat 2–3 tanpa pemisahan kasta, terbagi menurut fungsi pelayanan: **Utara** (*Legio Aegis*, barak, & Balai Tempa Suci), **Timur** (*Arcanum Sanctum*, perpustakaan kristal, & asrama murid luar), **Selatan** (permukiman utama, wisma diplomat, & lumbung *tribute*), serta **Barat** (permukiman pesisir berkanal & galangan kapal berlayar cahaya).
+5. **Tembok Benteng Luar & Empat Bastion:** Benteng fisik tinggi melingkari seluruh distrik luar, diperkuat empat bastion elemental di sisi utara, timur, selatan, dan barat, serta diselimuti kubah pelindung sihir.
+
+Rincian lengkap tata kota, ruang kastil, penerapan Emblem Resmi Avalerion, dan patokan visualnya terdapat pada [Arsitektur & Tata Kota Avalerion](../Arsitektur_dan_Tata_Kota.md) dan [Denah Avalerion Holy City](../../../09_Maps/Avalerion_Holy_City_Map.jpg).
 
 ## Institusi dan penasihat
 
-Holy City menjadi markas [[Pawiyatan_Prabha_Suci|Pawiyatan Prabha Suci]] dan [[Senopati_Prabha|Senopati Prabha]]. Pemimpin spiritual tertinggi disebut **Pendeta Agung Lumina**: Avesari yang mencapai transcendence, menjadi cahaya, dan meninggalkan nafsu kemanusiaannya.
+Holy City menjadi markas [[Pawiyatan_Prabha_Suci|Arcanum Sanctum]] (*Eksonim Mandala: Pawiyatan Prabha Suci*) dan [[Senopati_Prabha|Legio Aegis]] (*Eksonim Mandala: Senopati Prabha*). Pemimpin spiritual tertinggi disebut **Pendeta Agung Lumina**: Avesari yang mencapai transcendence, menjadi cahaya, dan meninggalkan nafsu serta nama lahir kemanusiaannya.
 
-Tiga Lumina saat ini melayani sebagai penasihat tertinggi:
+Tiga Lumina saat ini melayani sebagai penasihat tertinggi dengan gelar fungsional:
 
-| Nama | Asal dan peran |
+| Gelar | Asal dan peran |
 |---|---|
-| Lumina Adiprabha | Lumina pertama yang agung; penasihat utama spiritual dan pengabdian kepada Sang Hyang. |
-| Lumina Jnanaprabha | Berasal dari Pawiyatan Prabha Suci; memberi kebijaksanaan terkait sihir. |
-| Lumina Wiraprabha | Berasal dari Senopati Prabha; memberi kebijaksanaan terkait militer. |
+| **Lumina Primus** | Lumina pertama yang agung; penasihat utama spiritual dan pengabdian kepada Eon (*Sang Hyang Cahaya*). |
+| **Lumina Arcana** | Berasal dari Arcanum Sanctum (*Pawiyatan Prabha Suci*); memberi kebijaksanaan terkait sihir. |
+| **Lumina Invictus** | Berasal dari Legio Aegis (*Senopati Prabha*); memberi kebijaksanaan terkait militer. |
 
-Banyak Avesari yang telah mencapai transcendence memilih bertapa di Tirta Amarta agar lebih dekat dengan Sang Hyang. Sebagian lainnya bertapa di berbagai wilayah Nusvanir.
+Banyak Avesari yang telah mencapai transcendence memilih bertapa di **Fons Aeternus** (*Tirta Amarta*) agar lebih dekat dengan Eon. Sebagian lainnya bertapa di berbagai wilayah Nusvanir.
 
 ## Akses dari Mandala
 
-Avalerion berada di barat laut Mandala dan bersebelahan langsung dengan Valkindra. Outpost Bumi di sisi selatan menjadi hubungan pertahanan dan diplomasi militer dengan Mandala. Akses orang luar ke Holy City tetap memerlukan izin.
+Avalerion berada di barat laut Mandala dan bersebelahan langsung dengan Valkindra. **Bastion Petra** (*Outpost Bumi*) di sisi selatan menjadi hubungan pertahanan dan diplomasi militer dengan Mandala. Akses orang luar ke Holy City tetap memerlukan izin.
 
 ## Lore
 

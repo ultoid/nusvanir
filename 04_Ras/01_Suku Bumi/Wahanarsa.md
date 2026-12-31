@@ -6,6 +6,8 @@ tags:
 
 # Wahanarsa
 
+> *Sebutan Bahasa Avesari:* **Human** — kelas sosial **Noble** (Golongan: **Mortal Races**; Avesari tidak memandang kasta sebagai ras terpisah)
+
 Golongan bangsawan manusia dalam Suku Bumi. Status Wahanarsa diperoleh melalui keturunan, Anugerah Wahanarsa atas jasa kepada kerajaan, atau pengangkatan keluarga sesuai aturan perkawinan. Keluarga-keluarga lamanya berasal dari garis pemimpin sejak pendirian kota. Mereka memegang kendali atas birokrasi, sistem peradilan, dan militer elit di Kerajaan [[Mandala]].
 
 Wahanarsa umumnya memiliki akses pendidikan penggunaan media sihir dari Loka Cakra. Mereka tidak memiliki sihir bawaan; seperti Pribumi, mereka mengonversi energi kehidupan menjadi mana melalui media. Peluang umur yang lebih panjang berasal dari kondisi hidup, bukan perbedaan biologis. Meski ada sebagian faksi bangsawan Wahanarsa yang korup dan membiayai operasi ilegal Faksi Polisi di [[Cakrawala]] atau bernegosiasi dengan agen [[Raksamala]] demi kekuasaan, ras ini pada dasarnya tidak seburuk itu. Mayoritas Wahanarsa masih memegang teguh kebijaksanaan dan keadilan. Mereka bahkan tidak ragu untuk mengangkat sosok Pribumi fana yang memiliki kapabilitas dan pengaruh luar biasa—seperti Laksamana Bharata dan Nyai Tani—untuk menduduki jabatan tertinggi di Dewan Candra Nawa.

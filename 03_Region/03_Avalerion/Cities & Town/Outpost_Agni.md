@@ -6,9 +6,9 @@ tags:
   - Elemen_Api
 ---
 
-# Outpost Agni (Pos Pertahanan Api)
+# Bastion Flamma (Outpost Agni)
 
-Outpost Agni berada di sisi **utara** benteng Avalerion, menghadap langsung ke Arkananta. Pos ini mewakili elemen **Api** dan dipimpin oleh [[Ksatria Solarius]].
+**Bastion Flamma** (dikenal dalam eksonim Mandala sebagai **Outpost Agni** / *Pos Pertahanan Api*) berada di sisi **utara** benteng Avalerion, menghadap langsung ke Arkananta. Pos ini mewakili elemen **Api** dan dipimpin oleh [[Ksatria Solarius]].
 
 ## Fungsi dan pasukan
 

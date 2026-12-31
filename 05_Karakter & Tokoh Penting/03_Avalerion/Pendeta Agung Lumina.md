@@ -9,19 +9,19 @@ tags:
 
 # Pendeta Agung Lumina
 
-**Pendeta Agung Lumina** adalah sebutan pemimpin spiritual tertinggi Avalerion yang telah mencapai transcendence. Mereka berasal dari Avesari, telah menjadi cahaya, dan meninggalkan nafsu kemanusiaan. Sebutan ini tidak menunjuk hanya satu individu.
+**Pendeta Agung Lumina** adalah sebutan pemimpin spiritual tertinggi Avalerion yang telah mencapai transcendence. Mereka berasal dari Avesari, telah menjadi cahaya, dan meninggalkan nafsu serta nama lahir kemanusiaannya—sehingga dikenal melalui gelar fungsional Eropa/Latin tanpa eksonim. Sebutan ini tidak menunjuk hanya satu individu.
 
 ## Tiga penasihat Avalerion saat ini
 
-- **Lumina Adiprabha:** Lumina pertama yang agung. Memberikan kebijaksanaan utama dalam pengabdian kepada Sang Hyang dan tugas suci Avalerion.
-- **Lumina Jnanaprabha:** Berasal dari Pawiyatan Prabha Suci. Memberikan kebijaksanaan terkait sihir.
-- **Lumina Wiraprabha:** Berasal dari Senopati Prabha. Memberikan kebijaksanaan terkait militer.
+- **Lumina Primus:** Lumina pertama yang agung. Memberikan kebijaksanaan utama dalam pengabdian kepada **Eon** (*Sang Hyang Cahaya*) dan tugas suci Avalerion.
+- **Lumina Arcana:** Berasal dari **Arcanum Sanctum** (*Pawiyatan Prabha Suci*). Memberikan kebijaksanaan terkait sihir.
+- **Lumina Invictus:** Berasal dari **Legio Aegis** (*Senopati Prabha*). Memberikan kebijaksanaan terkait militer.
 
 Ketiganya melayani sebagai penasihat tertinggi, bukan kasta penguasa yang menempatkan nilai diri mereka di atas Avesari lain. Mekanisme keputusan bersama belum dirinci.
 
 ## Avesari yang memilih pertapaan
 
-Banyak Avesari transcendence memilih bertapa di Tirta Amarta agar lebih dekat dengan Sang Hyang Cahaya; sebagian lainnya bertapa di berbagai wilayah Nusvanir. Tidak semua yang mencapai transcendence bertugas sebagai penasihat di Holy City.
+Banyak Avesari transcendence memilih bertapa di **Fons Aeternus** (*Tirta Amarta*) agar lebih dekat dengan Eon (*Sang Hyang Cahaya*); sebagian lainnya bertapa di berbagai wilayah Nusvanir. Tidak semua yang mencapai transcendence bertugas sebagai penasihat di Holy City.
 
 ## Acuan Prologue
 

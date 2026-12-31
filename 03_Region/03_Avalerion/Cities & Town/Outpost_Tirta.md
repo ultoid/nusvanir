@@ -6,9 +6,9 @@ tags:
   - Elemen_Air
 ---
 
-# Outpost Tirta (Pos Pertahanan Air)
+# Bastion Maris (Outpost Tirta)
 
-Outpost Tirta berada di sisi **barat** benteng Avalerion, menghadap langsung ke perairan barat Nusvanir. Pos ini mewakili elemen **Air** dan dipimpin oleh [[Ksatria Aqua]].
+**Bastion Maris** (dikenal dalam eksonim Mandala sebagai **Outpost Tirta** / *Pos Pertahanan Air*) berada di sisi **barat** benteng Avalerion, menghadap langsung ke perairan barat Nusvanir. Pos ini mewakili elemen **Air** dan dipimpin oleh [[Ksatria Aqua]].
 
 ## Fungsi dan pasukan
 

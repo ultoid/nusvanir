@@ -6,6 +6,8 @@ tags:
 
 # Pribumi
 
+> *Sebutan Bahasa Avesari:* **Human** — kelas sosial **Commoner** (Golongan: **Mortal Races**)
+
 Ras manusia biasa yang membentuk tulang punggung peradaban daratan utama. Sebagian besar bermukim di [[Mandala]] sebagai kelas pekerja, petani, pandai besi, dan prajurit biasa.
 
 Pribumi juga merupakan kelompok pengembara terbesar. Banyak dari mereka pergi ke [[Cakrawala]] untuk mencari peruntungan di pasar bebas, baik sebagai pedagang sah maupun bergabung dengan Faksi Bandit Buangan. Para petualang pribumi yang paling berani sering melakukan ekspedisi bunuh diri ke [[Agnitra]] dengan harapan dapat memenangkan senjata legendaris dari naga penjaga sarang. Karena tidak memiliki ketahanan fisik maupun sihir bawaan, mereka adalah target tumbal paling rentan dari serangan [[Jenggala]].

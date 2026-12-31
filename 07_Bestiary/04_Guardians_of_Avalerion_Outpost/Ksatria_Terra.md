@@ -21,7 +21,7 @@ Terra pendiam, sabar, dan lebih suka mendengarkan sampai seseorang selesai berbi
 
 ## Lokasi Benteng
 
-Outpost Bumi di perbatasan darat Avalerion dan Mandala menjadi tempat tugas Terra. Pos ini merupakan gerbang diplomatik sekaligus pertahanan utama dengan infanteri berat dan perisai suci besar. Ambang gerbang serta jalur pemeriksaan merupakan lingkungan tugas yang masuk akal bagi Terra. Catatan pos utara dipertahankan sebagai lokasi historis yang arah pastinya belum dicocokkan; penempatan ini tidak menjadikannya penguasa gerbang atau komandan tanpa sumber.
+Bastion Petra (*Outpost Bumi*) di perbatasan darat Avalerion dan Mandala menjadi tempat tugas Terra. Pos ini merupakan gerbang diplomatik sekaligus pertahanan utama dengan infanteri berat dan perisai suci besar. Ambang gerbang serta jalur pemeriksaan merupakan lingkungan tugas yang masuk akal bagi Terra.
 
 ## Kisah — Ruang untuk Satu Gerobak
 
@@ -29,7 +29,7 @@ Roda sebuah gerobak patah di jalur pemeriksaan Bumi. Orang-orang di belakang mul
 
 Dengan ruang yang kini kosong, para pengangkut dapat memindahkan peti satu per satu. Seorang pelintas mengeluh bahwa penjaga batu itu hanya memperlambat perjalanan. Lalu ikatan terakhir terlepas dan peti jatuh tepat di tempat kerumunan tadi berdiri. Terra menunggu serpihan disingkirkan sebelum membuka jalan kembali. Tidak ada musuh yang dikalahkan hari itu, tetapi tak seorang pun tertindih.
 
-> Acuan: [Outpost Bumi](../../03_Region/03_Avalerion/Cities%20%26%20Town/Outpost_Bumi.md); [Senopati Prabha](../../03_Region/03_Avalerion/Faksi%20%26%20Institusi/Senopati_Prabha.md); [Avalerion](../../03_Region/03_Avalerion/Avalerion.md).
+> Acuan: [Bastion Petra (Outpost Bumi)](../../03_Region/03_Avalerion/Cities%20%26%20Town/Outpost_Bumi.md); [Legio Aegis (Senopati Prabha)](../../03_Region/03_Avalerion/Faksi%20%26%20Institusi/Senopati_Prabha.md); [Avalerion](../../03_Region/03_Avalerion/Avalerion.md).
 
 ---
 

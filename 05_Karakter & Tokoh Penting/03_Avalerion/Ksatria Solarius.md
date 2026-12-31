@@ -9,11 +9,11 @@ tags:
 
 # Ksatria Solarius
 
-**Identitas**: Komandan Outpost Agni.
+**Identitas**: Komandan Bastion Flamma (*Eksonim Mandala: Outpost Agni*).
 **Visual**: Demigod yang selalu diliputi aura panas membara. Menggunakan pedang dua tangan (claymore) yang bisa membelah batu dengan api.
 
 ### Latar Belakang & Lore
-Solarius memimpin Outpost Agni di utara Avalerion, menghadap Pegunungan Arkananta. Ia menjadi komandan pada benteng yang paling sering menahan serangan makhluk dari pegunungan.
+Solarius memimpin Bastion Flamma (*Outpost Agni*) di utara Avalerion, menghadap Pegunungan Arkananta. Ia menjadi komandan pada benteng yang paling sering menahan serangan makhluk dari pegunungan.
 
 ### Relasi Faksi
 - Loyalis **Ksatria Agung Galathius**.
@@ -21,4 +21,4 @@ Solarius memimpin Outpost Agni di utara Avalerion, menghadap Pegunungan Arkanant
 
 ## Penempatan
 
-Outpost Agni, sisi utara Avalerion, menghadap Arkananta. Benteng yang paling sering menahan serangan makhluk dari Pegunungan Arkananta. Pasukan api mempertahankan sisi utara Avalerion.
+Bastion Flamma (*Outpost Agni*), sisi utara Avalerion, menghadap Arkananta. Benteng yang paling sering menahan serangan makhluk dari Pegunungan Arkananta. Pasukan api mempertahankan sisi utara Avalerion.

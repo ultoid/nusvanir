@@ -6,6 +6,8 @@ tags:
 
 # Hanorok (Kera)
 
+> *Sebutan Bahasa Avesari:* **Apefolk** (Golongan: **Wildkin**)
+
 Ras *Beastmen* berwujud kera yang perkasa, lincah, dan cerdas. Mereka hidup berdampingan sekaligus beraliansi dengan kaum Asrivana di lebatnya Hutan [[Astradipa]]. 
 
 ### Asal-Usul dan *The Monkey King*
